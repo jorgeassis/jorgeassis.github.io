@@ -65,7 +65,7 @@
 		<link href="/assets/plugins/simple-line-icons/css/simple-line-icons.css" rel="stylesheet">
 
 
-<!-- Hover effect shared across the site: linked images grow slightly (about 7.5 px), buttons a little less (about 5.6 px), and both gain a soft shadow -->
+<!-- Hover effect shared across the site: linked images grow slightly (about 7.5 px), buttons a little less (about 4.2 px), and both gain a soft shadow -->
 <style>
 	.button,
 	a:not([href="#"]) > img,
@@ -93,7 +93,7 @@
 	a:hover > .button,
 	a:focus-visible > .button {
 		z-index: 2;
-		transform: scale(var(--lift-scale, 1.0375));
+		transform: scale(var(--lift-scale, 1.028));
 		box-shadow: 0 8px 18px -6px rgba(24, 27, 30, 0.35);
 	}
 
@@ -103,6 +103,26 @@
 		a:hover > img, a:focus-visible > img, a:hover > .bg-image, a:focus-visible > .bg-image,
 		a:hover > .tag-tile, a:focus-visible > .tag-tile { transform: none; }
 	}
+	/* Main menu items (except Data Science Academy): rounded box on hover, like the dropdown items */
+	@media (min-width: 992px) {
+		.header-menu .m-link.m-link-box { position: relative; z-index: 0; }
+		.header-menu .m-link.m-link-box::before {
+			content: "";
+			position: absolute;
+			left: -12px;
+			right: -12px;
+			top: 50%;
+			height: 36px;
+			transform: translateY(-50%);
+			background: #e8ecf1;
+			border-radius: 0.375em;
+			opacity: 0;
+			transition: opacity 0.14s ease-out;
+			z-index: -1;
+		}
+		.header-menu .m-link.m-link-box:hover::before,
+		.header-menu .m-link.m-link-box:focus-visible::before { opacity: 1; }
+	}
 </style>
 
 <script>
@@ -110,7 +130,7 @@
 	(function () {
 		var SEL = '.button, a:not([href="#"]) > img, a:not([href="#"]) > .bg-image, a > .tag-tile';
 		var GROW = 7.5;          // linked images and tiles
-		var GROW_BUTTON = 5.625; // buttons (25% less)
+		var GROW_BUTTON = 4.22;  // buttons
 		function prep(el) {
 			var w = el.offsetWidth;
 			var g = el.classList.contains('button') ? GROW_BUTTON : GROW;
@@ -152,18 +172,21 @@
 					<div class="header-menu-wrapper">
 						<ul class="header-menu">
 							<li class="m-item">
-								<a class="m-link" href="/about/">About</a>
+								<a class="m-link m-link-box" href="/about/">About</a>
 							</li>
 							<li class="m-item">
-								<a class="m-link" href="/projects/">Projects</a>
+								<a class="m-link m-link-box" href="/services/">Services</a>
+							</li>
+							<li class="m-item">
+								<a class="m-link m-link-box" href="/projects/">Projects</a>
 							</li>
 
 							<li class="m-item">
-								<a class="m-link" href="/publications/">Publications</a>
+								<a class="m-link m-link-box" href="/publications/">Publications</a>
 							</li>
 
 							<li class="m-item">
-								<a class="m-link" href="/podcast/" >Podcast</a>
+								<a class="m-link m-link-box" href="/podcast/" >Podcast</a>
 							</li>
 
 							<li class="m-item">
@@ -418,6 +441,7 @@
 
 					<h5>Team</h5>
 					<a href="/about">About</a><br>
+					<a href="/services/">Services</a><br>
 					<a href="/our-team">Who we are</a><br>
 					<a href="/our-team#opportunities">Opportunities</a><br>
 					</p>

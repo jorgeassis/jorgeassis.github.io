@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+		<meta name="google-site-verification" content="bk_G_7OoYI8N9v856DPvFsz4-FtC0ahvjuZJXRyYHnU" />
+
+		<!-- SEO -->
+		<title>Biodiversity Data Science | Data science services for biodiversity</title>
+		<meta name="description" content="Data science services for marine and terrestrial biodiversity: ocean climate analyses, species distribution modelling, connectivity, spatial planning, blue carbon, AI and more, backed by published work.">
+		<link rel="canonical" href="https://www.biodiversitydatascience.com/services/">
+		<meta property="og:site_name" content="Biodiversity Data Science" />
+		<meta property="og:title" content="Biodiversity Data Science | Data science services for biodiversity" />
+		<meta property="og:description" content="Data science services for marine and terrestrial biodiversity: ocean climate analyses, species distribution modelling, connectivity, spatial planning, blue carbon, AI and more, backed by published work." />
+		<meta property="og:url" content="https://www.biodiversitydatascience.com/services/" />
+		<meta property="og:type" content="website" />
+		<meta property="og:image" content="https://www.biodiversitydatascience.com/assets/images/posts/20.jpg" />
+		<meta property="og:locale" content="en_US" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:site" content="@jorgemfassis" />
+		<meta name="twitter:title" content="Biodiversity Data Science | Data science services for biodiversity" />
+		<meta name="twitter:description" content="Data science services for marine and terrestrial biodiversity: ocean climate analyses, species distribution modelling, connectivity, spatial planning, blue carbon, AI and more, backed by published work." />
+		<meta name="twitter:image" content="https://www.biodiversitydatascience.com/assets/images/posts/20.jpg" />
+		<meta name="keywords" content="Biodiversity Data Science, Conservation Data Analysis, UN 2030 Sustainable Development, Marine Biodiversity Conservation, Environmental Data Science">
+		<meta name="author" content="Jorge Assis">
+		<meta name="generator" content="Jekyll v4.3.3" />
+		<link rel="alternate" type="application/rss+xml" title="Biodiversity Data Science" href="https://www.biodiversitydatascience.com/feed.xml">
+		
+		<!-- End SEO -->
+
+		<!-- Favicon -->
+    	<link href="/assets/images/bears.png" rel="shortcut icon">
+
+		<!-- CSS -->
+		<link href="/assets/plugins/bootstrap/bootstrap.min.css" rel="stylesheet">
+		<link href="/assets/plugins/magnific-popup/magnific-popup.min.css" rel="stylesheet">
+		<link href="/assets/plugins/owl-carousel/owl.carousel.min.css" rel="stylesheet">
+		<link href="/assets/plugins/owl-carousel/owl.theme.default.min.css" rel="stylesheet">
+		<link href="/assets/plugins/justified-gallery/justified-gallery.min.css" rel="stylesheet">
+		<link href="/assets/plugins/sal/sal.min.css" rel="stylesheet">
+		<link href="/assets/css/main.css" rel="stylesheet">
+
+		<!-- Fonts/Icons -->
+		<link href="/assets/plugins/font-awesome/css/all.css" rel="stylesheet">
+		<link href="/assets/plugins/themify/themify-icons.min.css" rel="stylesheet">
+		<link href="/assets/plugins/simple-line-icons/css/simple-line-icons.css" rel="stylesheet">
+
+
+<!-- Hover effect shared across the site: linked images grow slightly (about 7.5 px), buttons a little less (about 4.2 px), and both gain a soft shadow -->
+<style>
+	.button,
+	a:not([href="#"]) > img,
+	a:not([href="#"]) > .bg-image,
+	a > .tag-tile {
+		position: relative;
+		transition: transform 0.11s ease-out, box-shadow 0.11s ease-out, background-color 0.14s ease-out, color 0.14s ease-out;
+	}
+
+	/* Linked images and tiles */
+	a:not([href="#"]):hover > img,
+	a:not([href="#"]):focus-visible > img,
+	a:not([href="#"]):hover > .bg-image,
+	a:not([href="#"]):focus-visible > .bg-image,
+	a:hover > .tag-tile,
+	a:focus-visible > .tag-tile {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.03));
+		box-shadow: 0 18px 40px -8px rgba(24, 27, 30, 0.35);
+	}
+
+	/* Buttons (smaller shadow to suit their size) */
+	.button:hover,
+	.button:focus-visible,
+	a:hover > .button,
+	a:focus-visible > .button {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.028));
+		box-shadow: 0 8px 18px -6px rgba(24, 27, 30, 0.35);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.button, a > img, a > .bg-image, a > .tag-tile { transition: box-shadow 0.11s ease-out; }
+		.button:hover, .button:focus-visible, a:hover > .button, a:focus-visible > .button,
+		a:hover > img, a:focus-visible > img, a:hover > .bg-image, a:focus-visible > .bg-image,
+		a:hover > .tag-tile, a:focus-visible > .tag-tile { transform: none; }
+	}
+	/* Main menu items (except Data Science Academy): rounded box on hover, like the dropdown items */
+	@media (min-width: 992px) {
+		.header-menu .m-link.m-link-box { position: relative; z-index: 0; }
+		.header-menu .m-link.m-link-box::before {
+			content: "";
+			position: absolute;
+			left: -12px;
+			right: -12px;
+			top: 50%;
+			height: 36px;
+			transform: translateY(-50%);
+			background: #e8ecf1;
+			border-radius: 0.375em;
+			opacity: 0;
+			transition: opacity 0.14s ease-out;
+			z-index: -1;
+		}
+		.header-menu .m-link.m-link-box:hover::before,
+		.header-menu .m-link.m-link-box:focus-visible::before { opacity: 1; }
+	}
+</style>
+
+<script>
+	// Size the zoom of each element so it grows by a fixed amount in width, whatever its size
+	(function () {
+		var SEL = '.button, a:not([href="#"]) > img, a:not([href="#"]) > .bg-image, a > .tag-tile';
+		var GROW = 7.5;          // linked images and tiles
+		var GROW_BUTTON = 4.22;  // buttons
+		function prep(el) {
+			var w = el.offsetWidth;
+			var g = el.classList.contains('button') ? GROW_BUTTON : GROW;
+			if (w > 0) el.style.setProperty('--lift-scale', ((w + g) / w).toFixed(4));
+		}
+		function handle(e) {
+			var t = e.target;
+			if (!t || !t.closest) return;
+			var el = t.closest(SEL);
+			if (el) prep(el);
+			if (t.tagName === 'A') {
+				var kids = t.querySelectorAll(SEL);
+				for (var i = 0; i < kids.length; i++) prep(kids[i]);
+			}
+		}
+		document.addEventListener('mouseover', handle);
+		document.addEventListener('focusin', handle);
+	})();
+</script>
+
+</head>
+
+
+	<body data-preloader="4">
+		<div class="wrapper">
+
+			<!-- Header // sticky -->
+
+			
+
+			<div class="header">
+
+				<div class="container margin-top-10">
+
+					<div class="logo">
+						<h4><a href="/">biodiversityDS</a><span style="color: #A22A2A">.</span></h4>
+					</div>
+
+					<div class="header-menu-wrapper">
+						<ul class="header-menu">
+							<li class="m-item">
+								<a class="m-link m-link-box" href="/about/">About</a>
+							</li>
+							<li class="m-item">
+								<a class="m-link m-link-box" href="/services/">Services</a>
+							</li>
+							<li class="m-item">
+								<a class="m-link m-link-box" href="/projects/">Projects</a>
+							</li>
+
+							<li class="m-item">
+								<a class="m-link m-link-box" href="/publications/">Publications</a>
+							</li>
+
+							<li class="m-item">
+								<a class="m-link m-link-box" href="/podcast/" >Podcast</a>
+							</li>
+
+							<li class="m-item">
+								<!-- <a class="m-link" href="/data-science-academy/">Data Science Academy</a> -->
+								<a class="m-link" href="#">Data Science Academy</a>
+								<ul class="m-dropdown">
+
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/code/">R and Python code</a></li>
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/courses/">Data science courses</a></li>
+
+									<hr>
+
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/bio-oracle-climate-layers-ecological-distribution-modelling/">Climate data</a></li>
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/biodiversity-data/">Biodiversity data</a></li>
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/global-estimates-ocean-current-connectivity/">Connectivity data</a></li>
+
+
+
+
+								</ul>
+							</li>
+						</ul>
+
+						<!-- Close Button -->
+						<button class="close-button">
+							<span></span>
+						</button>
+					</div>
+
+					<!-- Menu Toggle on Mobile -->
+					<button class="m-toggle">
+						<span></span>
+					</button>
+
+				</div>
+			</div>
+
+			<!-- end Header -->
+
+
+<style>
+	.svc-hero h1 { font-size: 2.4em; }
+
+	/* Overview tiles, in the colours of the home page blocks */
+	.svc-nav-col > a { display: block; height: 100%; }
+	.svc-tile { display: flex; align-items: flex-end; height: 100%; min-height: 150px; padding: 18px 20px; border-radius: 0.5em; }
+	.svc-tile .svc-tile-title { font-family: "Poppins", sans-serif; font-weight: 600; font-size: 1.25em; line-height: 1.3; letter-spacing: -0.2px; }
+	.svc-tile.bg-purple .svc-tile-title { color: #fff; }
+	.svc-tile.bg-yellow .svc-tile-title, .svc-tile.bg-pink .svc-tile-title { color: #141618; }
+
+	.svc-section { scroll-margin-top: 110px; }
+	.svc-section h2 { font-size: 1.7em; margin: 0; }
+
+	.svc-img { height: 300px; border-radius: 0.5em; background-position: center; background-size: cover; }
+	.svc-placeholder { height: 300px; border-radius: 0.5em; border: 2px dashed #b9b2d6; background: repeating-linear-gradient(45deg, #f1effa, #f1effa 12px, #e9e6f6 12px, #e9e6f6 24px); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 20px; color: #5b4a86; }
+	.svc-placeholder i { font-size: 2.2em; margin-bottom: 10px; opacity: 0.7; }
+	.svc-placeholder .svc-ph-title { font-family: "Poppins", sans-serif; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; font-size: 0.8em; }
+	.svc-placeholder .svc-ph-text { font-size: 0.85em; margin-top: 6px; max-width: 340px; }
+
+	.svc-app { background: #fff; border-radius: 0.5em; padding: 18px 20px; height: 100%; box-shadow: 0 6px 24px -8px rgba(24, 27, 30, 0.12); }
+	.svc-app h3 { font-size: 1.02em; line-height: 1.35; margin-bottom: 10px; }
+	.svc-label { font-size: 0.72em; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: #7e4abe; margin-bottom: 2px; }
+	.svc-who { font-size: 0.9em; margin-bottom: 10px; }
+
+	.svc-cta { border-radius: 10px; padding: 45px 30px; }
+	@media (max-width: 767px) { .svc-img, .svc-placeholder { height: 220px; margin-bottom: 20px; } }
+</style>
+
+<div class="section">
+
+	<!-- Intro -->
+	<div class="container">
+		<div class="row margin-top-40">
+			<div class="col-12 col-lg-10 offset-lg-1 text-center svc-hero" data-sal="fade" data-sal-duration="800">
+				<h1 class="font-weight-semi-bold">Data science services for biodiversity</h1>
+				<p class="font-family-primary margin-top-10">We turn global datasets, climate-ready models and high-performance computing into answers for public agencies, companies, NGOs and research partners.</p>
+				<a class="button button-sm button-font-2 button-yellow button-radius mt-3" href="/contact/">Discuss a project</a>
+			</div>
+		</div>
+	</div>
+
+	<!-- Overview tiles -->
+	<div class="container svc-section" id="services-overview">
+		<div class="row margin-top-60">
+			<div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<a href="#ocean-climate">
+					<div class="tag-tile svc-tile box-shadow bg-purple">
+						<div class="svc-tile-title">Ocean climate analyses</div>
+					</div>
+				</a>
+			</div>
+			<div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="80">
+				<a href="#biodiversity-data">
+					<div class="tag-tile svc-tile box-shadow bg-yellow">
+						<div class="svc-tile-title">Biodiversity data</div>
+					</div>
+				</a>
+			</div>
+			<div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="160">
+				<a href="#species-distribution-modelling">
+					<div class="tag-tile svc-tile box-shadow bg-pink">
+						<div class="svc-tile-title">Species distribution modelling and climate projections</div>
+					</div>
+				</a>
+			</div>
+			<div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="240">
+				<a href="#earth-observation-ai">
+					<div class="tag-tile svc-tile box-shadow bg-purple">
+						<div class="svc-tile-title">Earth observation, AI and digital twins</div>
+					</div>
+				</a>
+			</div>
+			<div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<a href="#marine-spatial-planning">
+					<div class="tag-tile svc-tile box-shadow bg-pink">
+						<div class="svc-tile-title">Marine spatial planning and conservation prioritisation</div>
+					</div>
+				</a>
+			</div>
+			<div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="80">
+				<a href="#blue-carbon">
+					<div class="tag-tile svc-tile box-shadow bg-purple">
+						<div class="svc-tile-title">Blue carbon and ecosystem services</div>
+					</div>
+				</a>
+			</div>
+			<div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="160">
+				<a href="#genetic-diversity">
+					<div class="tag-tile svc-tile box-shadow bg-yellow">
+						<div class="svc-tile-title">Genetic diversity analytics</div>
+					</div>
+				</a>
+			</div>
+			<div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="240">
+				<a href="#food-webs">
+					<div class="tag-tile svc-tile box-shadow bg-pink">
+						<div class="svc-tile-title">Ecological networks and food webs</div>
+					</div>
+				</a>
+			</div>
+			<div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<a href="#restoration">
+					<div class="tag-tile svc-tile box-shadow bg-yellow">
+						<div class="svc-tile-title">Restoration and climate adaptation planning</div>
+					</div>
+				</a>
+			</div>
+			<div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="80">
+				<a href="#invasive-species">
+					<div class="tag-tile svc-tile box-shadow bg-pink">
+						<div class="svc-tile-title">Invasive and bloom species risk</div>
+					</div>
+				</a>
+			</div>
+			<div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="160">
+				<a href="#fisheries-agriculture-forestry">
+					<div class="tag-tile svc-tile box-shadow bg-purple">
+						<div class="svc-tile-title">Fisheries, agriculture and forestry under climate change</div>
+					</div>
+				</a>
+			</div>
+			<div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="240">
+				<a href="#high-performance-computing">
+					<div class="tag-tile svc-tile box-shadow bg-yellow">
+						<div class="svc-tile-title">High-performance computing and research infrastructure</div>
+					</div>
+				</a>
+			</div>
+		</div>
+	</div>
+
+	<!-- One section per service -->
+	<div class="container svc-section" id="ocean-climate">
+		<div class="row d-flex align-items-center" style="margin-top: 130px">
+			<div class="col-12 col-md-5" data-sal="slide-right" data-sal-duration="700">
+				<div class="bg-image svc-img box-shadow" data-bg-src="/assets/images/posts/sea-surface-temperature.png" role="img" aria-label="Global map of sea surface temperature"></div>
+			</div>
+			<div class="col-12 col-md-7" data-sal="slide-up" data-sal-duration="700" data-sal-delay="100">
+				<h2>Ocean climate analyses</h2>
+				<p class="font-family-primary margin-top-20">Climate exposure, marine heatwaves and environmental change assessed from the sea surface to the seafloor, for species, economic sectors and maritime areas.</p>
+				<a class="button button-xs button-font-2 button-yellow button-radius mt-2" href="/contact/">Ask about this service</a>
+			</div>
+		</div>
+
+		<div class="row margin-top-30">
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<div class="svc-app">
+					<h3>Aquaculture farmed species under climate change</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Aquaculture producers and investors (species and site choice); licensing authorities and regional planners</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
+				<div class="svc-app">
+					<h3>Parasite risk for salmon farming (sea lice)</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Salmon farming companies and fish-health authorities (disease planning); feed and veterinary firms</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
+				<div class="svc-app">
+					<h3>Subsurface marine heatwaves and biodiversity exposure</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Ocean and meteorological agencies and MPA managers (early warning); aquaculture (mortality risk); municipalities (climate action plans)</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<div class="svc-app">
+					<h3>Climate exposure of species inside European MPAs</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">MPA managers and conservation agencies (management plans); national MPA network planners; NGOs</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
+				<div class="svc-app">
+					<h3>Projected environmental change in a national EEZ</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Maritime spatial planning authorities; foundations</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
+				<div class="svc-app">
+					<h3>Ready-to-use climate layers for modelling</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Consultancies, universities, insurers and technology firms (input data for their own models)</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="container svc-section" id="biodiversity-data">
+		<div class="row d-flex align-items-center" style="margin-top: 130px">
+			<div class="col-12 col-md-5 order-md-2" data-sal="slide-left" data-sal-duration="700">
+				<div class="bg-image svc-img box-shadow" data-bg-src="/assets/images/posts/marineforests-adopt-map.png" role="img" aria-label="Map of marine forest records on marineforests.com"></div>
+			</div>
+			<div class="col-12 col-md-7 order-md-1" data-sal="slide-up" data-sal-duration="700" data-sal-delay="100">
+				<h2>Biodiversity data</h2>
+				<p class="font-family-primary margin-top-20">Curated, standardised and openly published species occurrence data, from citizen science records to global distribution datasets and data portals.</p>
+				<a class="button button-xs button-font-2 button-yellow button-radius mt-2" href="/contact/">Ask about this service</a>
+			</div>
+		</div>
+
+		<div class="row margin-top-30">
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<div class="svc-app">
+					<h3>Automatic aggregation of citizen science and major biodiversity facility data</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Municipalities (local biodiversity atlases); schools and NGOs (citizen science campaigns); conservation agencies</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
+				<div class="svc-app">
+					<h3>Curated global distribution datasets</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Agencies reporting under EU directives; environmental consultancies (baselines); research groups</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
+				<div class="svc-app">
+					<h3>Range maps of ecosystem-structuring species</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Planners and consultancies (early screening of projects); OSPAR and EU reporting</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<div class="svc-app">
+					<h3>Biodiversity data portals for protected areas</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Park and MPA managers (portals for natural parks and reserves); tourism boards</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
+				<div class="svc-app">
+					<h3>National data publishing to global facilities</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Any organisation with field data (monitoring programmes, consultancies) that must publish it as open data</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="container svc-section" id="species-distribution-modelling">
+		<div class="row d-flex align-items-center" style="margin-top: 130px">
+			<div class="col-12 col-md-5" data-sal="slide-right" data-sal-duration="700">
+				<div class="bg-image svc-img box-shadow" data-bg-src="/assets/images/posts/garibaldiia-ryba-vodorosli-okean.jpg" role="img" aria-label="Projected changes in kelp forest distribution under climate change"></div>
+			</div>
+			<div class="col-12 col-md-7" data-sal="slide-up" data-sal-duration="700" data-sal-delay="100">
+				<h2>Species distribution modelling and climate projections</h2>
+				<p class="font-family-primary margin-top-20">Machine learning distribution models that project where species and habitats can persist, expand or disappear under future climate scenarios.</p>
+				<a class="button button-xs button-font-2 button-yellow button-radius mt-2" href="/contact/">Ask about this service</a>
+			</div>
+		</div>
+
+		<div class="row margin-top-30">
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<div class="svc-app">
+					<h3>Habitat-forming species under end-of-century climate</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Conservation agencies (Natura 2000 and Habitats Directive reporting); coastal municipalities (climate adaptation)</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
+				<div class="svc-app">
+					<h3>Model transferability and community reorganisation</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Agencies and funders that need robust projections (quality assurance of models)</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
+				<div class="svc-app">
+					<h3>Deep-sea habitats</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Offshore industry and cable operators (impact screening); maritime authorities; high-seas negotiators</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<div class="svc-app">
+					<h3>Fisheries targets under the Paris Agreement</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Fisheries authorities, fish auctions and producers' organisations (planning future landings)</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
+				<div class="svc-app">
+					<h3>Marine mammals</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Offshore wind developers and their impact assessment consultants; whale-watching operators</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
+				<div class="svc-app">
+					<h3>Threatened species of local concern</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Municipalities and conservation agencies in lagoons and estuaries; aquariums</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<div class="svc-app">
+					<h3>Regional biodiversity reshuffling</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Regional and island governments; coastal municipalities (adaptation plans)</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
+				<div class="svc-app">
+					<h3>Better models with traits and physiology</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Agencies and consultancies that need defensible models for permits</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
+				<div class="svc-app">
+					<h3>Terrestrial transfer of methods</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Municipalities, forest owners and farming associations (species and forest planning)</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="container svc-section" id="earth-observation-ai">
+		<div class="row d-flex align-items-center" style="margin-top: 130px">
+			<div class="col-12 col-md-5 order-md-2" data-sal="slide-left" data-sal-duration="700">
+				<div class="bg-image svc-img box-shadow" data-bg-src="/assets/images/posts/landsat-nasa.jpg" role="img" aria-label="Satellite image of a coastline used to map kelp forests"></div>
+			</div>
+			<div class="col-12 col-md-7 order-md-1" data-sal="slide-up" data-sal-duration="700" data-sal-delay="100">
+				<h2>Earth observation, AI and digital twins</h2>
+				<p class="font-family-primary margin-top-20">Satellite imagery, deep learning and citizen science combined to monitor coastal habitats and build digital twins of marine ecosystems.</p>
+				<a class="button button-xs button-font-2 button-yellow button-radius mt-2" href="/contact/">Ask about this service</a>
+			</div>
+		</div>
+
+		<div class="row margin-top-30">
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<div class="svc-app">
+					<h3>Mapping kelp forests from satellite imagery with deep learning</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">MPA managers and conservation agencies (habitat monitoring); coastal municipalities; restoration projects</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
+				<div class="svc-app">
+					<h3>Citizen science on satellite imagery</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Schools, NGOs and science centres (public engagement); municipalities (participatory monitoring)</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
+				<div class="svc-app">
+					<h3>Multimodal AI with citizen science for coral reef monitoring</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">NGOs and dive centres (volunteer monitoring); MPA managers</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<div class="svc-app">
+					<h3>eDNA, remote sensing and AI for algal biodiversity</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Port authorities and aquaculture (early detection of non-native species); environmental agencies</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
+				<div class="svc-app">
+					<h3>Digital twins of coastal ecosystems</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">MPA managers, municipalities and ports (monitoring and testing scenarios)</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="container svc-section" id="marine-spatial-planning">
+		<div class="row d-flex align-items-center" style="margin-top: 130px">
+			<div class="col-12 col-md-5" data-sal="slide-right" data-sal-duration="700">
+				<div class="bg-image svc-img box-shadow" data-bg-src="/assets/images/posts/1.jpg" role="img" aria-label="Fishing boat at sea"></div>
+			</div>
+			<div class="col-12 col-md-7" data-sal="slide-up" data-sal-duration="700" data-sal-delay="100">
+				<h2>Marine spatial planning and conservation prioritisation</h2>
+				<p class="font-family-primary margin-top-20">Spatial prioritisation to design representative, connected and climate-smart networks of marine protected areas.</p>
+				<a class="button button-xs button-font-2 button-yellow button-radius mt-2" href="/contact/">Ask about this service</a>
+			</div>
+		</div>
+
+		<div class="row margin-top-30">
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<div class="svc-app">
+					<h3>Science-based maritime spatial planning and MPA identification</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Maritime spatial planning authorities; regional governments</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
+				<div class="svc-app">
+					<h3>Tools to design MPA networks</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Municipalities proposing marine reserves; NGOs</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
+				<div class="svc-app">
+					<h3>Climate refugia under fishing pressure</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Fisheries authorities and fishers' associations (spatial fishing measures); NGOs</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<div class="svc-app">
+					<h3>Conflict zones between human use and megafauna</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Port administrations and shipping companies (routing and speed measures)</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
+				<div class="svc-app">
+					<h3>Global policy synthesis</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Ministries and intergovernmental bodies (setting policy targets)</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
+				<div class="svc-app">
+					<h3>Regional assessments for conventions</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Environmental and maritime agencies (OSPAR and Marine Strategy Framework Directive reporting)</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<div class="svc-app">
+					<h3>High-seas area-based management</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Foreign affairs and ocean ministries (BBNJ proposals); NGOs</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="container svc-section" id="blue-carbon">
+		<div class="row d-flex align-items-center" style="margin-top: 130px">
+			<div class="col-12 col-md-5 order-md-2" data-sal="slide-left" data-sal-duration="700">
+				<div class="bg-image svc-img box-shadow" data-bg-src="/assets/images/posts/seaweedproductivity.jpg" role="img" aria-label="Global map of seaweed productivity"></div>
+			</div>
+			<div class="col-12 col-md-7 order-md-1" data-sal="slide-up" data-sal-duration="700" data-sal-delay="100">
+				<h2>Blue carbon and ecosystem services</h2>
+				<p class="font-family-primary margin-top-20">Maps and projections of seagrass, mangrove and seaweed carbon stocks, and of the carbon they export to the deep ocean.</p>
+				<a class="button button-xs button-font-2 button-yellow button-radius mt-2" href="/contact/">Ask about this service</a>
+			</div>
+		</div>
+
+		<div class="row margin-top-30">
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<div class="svc-app">
+					<h3>Seagrass biomass under climate change</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Municipalities and companies seeking blue-carbon or nature-based projects; carbon project developers</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
+				<div class="svc-app">
+					<h3>Mangrove extent and biomass</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Development agencies and NGOs (international cooperation projects)</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
+				<div class="svc-app">
+					<h3>Seaweed productivity and extent</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Seaweed farming companies (production potential); blue bioeconomy clusters</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<div class="svc-app">
+					<h3>Carbon export to the deep ocean</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Carbon credit standards and developers (credibility of seaweed carbon claims)</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
+				<div class="svc-app">
+					<h3>Sediment carbon in European seas</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Environmental and fisheries agencies (trawling and carbon policy); companies with seabed works (impact on carbon stocks)</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="container svc-section" id="genetic-diversity">
+		<div class="row d-flex align-items-center" style="margin-top: 130px">
+			<div class="col-12 col-md-5" data-sal="slide-right" data-sal-duration="700">
+				<div class="bg-image svc-img box-shadow" data-bg-src="/assets/images/posts/altumcodeunsplash.jpg" role="img" aria-label="Laptop showing computer code"></div>
+			</div>
+			<div class="col-12 col-md-7" data-sal="slide-up" data-sal-duration="700" data-sal-delay="100">
+				<h2>Genetic diversity analytics</h2>
+				<p class="font-family-primary margin-top-20">Spatial analyses of genetic diversity that identify refugia, donor populations and signatures of exploitation.</p>
+				<a class="button button-xs button-font-2 button-yellow button-radius mt-2" href="/contact/">Ask about this service</a>
+			</div>
+		</div>
+
+		<div class="row margin-top-30">
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<div class="svc-app">
+					<h3>Global maps of genetic diversity from past climate</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Conservation agencies and restoration projects (choosing donor populations); nurseries and seed producers</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
+				<div class="svc-app">
+					<h3>Connectivity as a driver of genetic diversity</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Restoration programmes and aquaculture (avoiding harmful genetic mixing); agencies</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
+				<div class="svc-app">
+					<h3>Genetic signatures of exploitation</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Fisheries managers and certification bodies (stock health indicators)</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="container svc-section" id="food-webs">
+		<div class="row d-flex align-items-center" style="margin-top: 130px">
+			<div class="col-12 col-md-5 order-md-2" data-sal="slide-left" data-sal-duration="700">
+				<div class="bg-image svc-img box-shadow" data-bg-src="/assets/images/posts/graph.png" role="img" aria-label="Network of marine fish trophic interactions"></div>
+			</div>
+			<div class="col-12 col-md-7 order-md-1" data-sal="slide-up" data-sal-duration="700" data-sal-delay="100">
+				<h2>Ecological networks and food webs</h2>
+				<p class="font-family-primary margin-top-20">Networks of trophic interactions that reveal how marine communities are structured and how change propagates through them.</p>
+				<a class="button button-xs button-font-2 button-yellow button-radius mt-2" href="/contact/">Ask about this service</a>
+			</div>
+		</div>
+
+		<div class="row margin-top-30">
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<div class="svc-app">
+					<h3>Global structure of marine vertebrate food webs</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Fisheries managers (ecosystem-based management); offshore wind impact assessments (cumulative effects)</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="container svc-section" id="restoration">
+		<div class="row d-flex align-items-center" style="margin-top: 130px">
+			<div class="col-12 col-md-5" data-sal="slide-right" data-sal-duration="700">
+				<div class="bg-image svc-img box-shadow" data-bg-src="/assets/images/posts/seagrass.jpg" role="img" aria-label="Seagrass meadow"></div>
+			</div>
+			<div class="col-12 col-md-7" data-sal="slide-up" data-sal-duration="700" data-sal-delay="100">
+				<h2>Restoration and climate adaptation planning</h2>
+				<p class="font-family-primary margin-top-20">Evidence to decide where, what and how to restore, from thermal tolerance of stock to the refugia that keep genetic diversity.</p>
+				<a class="button button-xs button-font-2 button-yellow button-radius mt-2" href="/contact/">Ask about this service</a>
+			</div>
+		</div>
+
+		<div class="row margin-top-30">
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<div class="svc-app">
+					<h3>Large-scale seagrass restoration</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Municipalities, environmental agencies and port authorities (compensation measures)</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
+				<div class="svc-app">
+					<h3>Nature-based tools to protect and restore marine forests</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Municipalities and NGOs (coastal protection and restoration projects)</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
+				<div class="svc-app">
+					<h3>Thermal tolerance as an adaptation lever</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Restoration programmes and seaweed farms (selecting heat-resilient stock)</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<div class="svc-app">
+					<h3>Refugia that keep genetic diversity</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Conservation agencies and MPA managers (deciding where to protect first)</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="container svc-section" id="invasive-species">
+		<div class="row d-flex align-items-center" style="margin-top: 130px">
+			<div class="col-12 col-md-5 order-md-2" data-sal="slide-left" data-sal-duration="700">
+				<div class="bg-image svc-img box-shadow" data-bg-src="/assets/images/posts/Dead_Portuguese_man.jpg" role="img" aria-label="Portuguese man o&#39; war stranded on a beach"></div>
+			</div>
+			<div class="col-12 col-md-7 order-md-1" data-sal="slide-up" data-sal-duration="700" data-sal-delay="100">
+				<h2>Invasive and bloom species risk</h2>
+				<p class="font-family-primary margin-top-20">Models of the environmental drivers and oceanographic pathways behind harmful blooms and biological invasions.</p>
+				<a class="button button-xs button-font-2 button-yellow button-radius mt-2" href="/contact/">Ask about this service</a>
+			</div>
+		</div>
+
+		<div class="row margin-top-30">
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<div class="svc-app">
+					<h3>Environmental drivers of jellyfish-like blooms</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Municipalities, lifeguards and tourism boards (beach warnings); health authorities</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
+				<div class="svc-app">
+					<h3>Oceanographic limits to an invader's spread</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Port administrations and environmental agencies (ballast water and biosecurity); aquaculture</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
+				<div class="svc-app">
+					<h3>Physiology plus niche models for bioinvasion management</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Municipalities and conservation agencies (control plans, e.g. invasive algae washing onto beaches); aquaculture</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="container svc-section" id="fisheries-agriculture-forestry">
+		<div class="row d-flex align-items-center" style="margin-top: 130px">
+			<div class="col-12 col-md-5" data-sal="slide-right" data-sal-duration="700">
+				<div class="bg-image svc-img box-shadow" data-bg-src="/assets/images/posts/school-of-gray-fish.jpg" role="img" aria-label="School of fish"></div>
+			</div>
+			<div class="col-12 col-md-7" data-sal="slide-up" data-sal-duration="700" data-sal-delay="100">
+				<h2>Fisheries, agriculture and forestry under climate change</h2>
+				<p class="font-family-primary margin-top-20">Climate-ready models and socio-ecological analytics for the sectors that produce food and materials, from fish landings and fishing communities to crops, pests, forests and farmed seaweed and shellfish.</p>
+				<a class="button button-xs button-font-2 button-yellow button-radius mt-2" href="/contact/">Ask about this service</a>
+			</div>
+		</div>
+
+		<div class="row margin-top-30">
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<div class="svc-app">
+					<h3>Trends and drivers of national fish landings</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Fish auctions, producers' organisations and fishing towns (economic planning)</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
+				<div class="svc-app">
+					<h3>Fishers' profiles and attitudes to management</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Fisheries authorities and MPA managers (co-management and acceptance of rules)</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
+				<div class="svc-app">
+					<h3>Social vulnerability of fishers to climate change</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Municipalities and regional bodies (support for fishing communities); fisheries funding programmes</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<div class="svc-app">
+					<h3>Crop and variety suitability under climate scenarios</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Producers' associations and cooperatives, e.g. wine growers (variety and site choice); regional agriculture services; crop insurers</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
+				<div class="svc-app">
+					<h3>Pests and invasive species expanding with climate</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Plant health authorities (surveillance); cooperatives and municipalities (control plans)</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
+				<div class="svc-app">
+					<h3>Forest carbon under warming</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Forest agencies, forest owners' associations and carbon project developers (carbon stocks and climate risk)</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<div class="svc-app">
+					<h3>Farmed seaweed and shellfish under climate change</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Seaweed and shellfish producers (site and stock choice); licensing authorities</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="container svc-section" id="high-performance-computing">
+		<div class="row d-flex align-items-center" style="margin-top: 130px">
+			<div class="col-12 col-md-5 order-md-2" data-sal="slide-left" data-sal-duration="700">
+				<div class="bg-image svc-img box-shadow" data-bg-src="/assets/images/posts/High_Performance_Computers.2.webp" role="img" aria-label="High-performance computing servers"></div>
+			</div>
+			<div class="col-12 col-md-7 order-md-1" data-sal="slide-up" data-sal-duration="700" data-sal-delay="100">
+				<h2>High-performance computing and research infrastructure</h2>
+				<p class="font-family-primary margin-top-20">National supercomputing and open data infrastructures that run analyses at global scale and deliver the results to users worldwide.</p>
+				<a class="button button-xs button-font-2 button-yellow button-radius mt-2" href="/contact/">Ask about this service</a>
+			</div>
+		</div>
+
+		<div class="row margin-top-30">
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+				<div class="svc-app">
+					<h3>Global-scale biodiversity modelling on national supercomputers</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Agencies and companies that need large scenario runs</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
+				<div class="svc-app">
+					<h3>Research infrastructure services for climate risk</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Insurers and infrastructure operators (climate-risk services)</div>
+				</div>
+			</div>
+			<div class="col-12 col-md-6 col-lg-4 margin-bottom-30" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
+				<div class="svc-app">
+					<h3>Open data infrastructure used worldwide</h3>
+					<div class="svc-label">Who it serves</div>
+					<div class="svc-who">Public and private users that need ready-to-use ocean data</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<!-- Call to action -->
+	<div class="container">
+		<div class="row margin-top-80 margin-bottom-50">
+			<div class="col-12 col-lg-10 offset-lg-1 text-center bg-light-purple svc-cta" data-sal="zoom-in" data-sal-duration="700">
+				<h3>Have a question that needs data?</h3>
+				<p class="font-family-primary margin-top-10">Tell us about your species, habitat, region or sector. We will tell you which data, models and analyses can answer it.</p>
+				<a class="button button-sm button-font-2 button-yellow button-radius mt-3" href="/contact/">Get in touch</a>
+				<a class="button button-sm button-font-2 button-purple button-radius mt-3" style="margin-left: 10px" href="/publications/">See all publications</a>
+			</div>
+		</div>
+	</div>
+
+</div>
+
+<script>
+	// Give the overview tiles random home-page colours, never repeating the colour of the tile to the left or above
+	(function () {
+		var COLOURS = ['purple', 'yellow', 'pink'];
+		var tiles = document.querySelectorAll('.svc-tile');
+		if (!tiles.length) return;
+		var cols = Math.max(1, Math.round(tiles[0].closest('.row').offsetWidth / tiles[0].closest('.svc-nav-col').offsetWidth));
+		var picked = [];
+		for (var i = 0; i < tiles.length; i++) {
+			var options = COLOURS.filter(function (c) {
+				return !(i % cols > 0 && picked[i - 1] === c) && !(i >= cols && picked[i - cols] === c);
+			});
+			var c = options[Math.floor(Math.random() * options.length)] || COLOURS[i % 3];
+			picked.push(c);
+			COLOURS.forEach(function (k) { tiles[i].classList.remove('bg-' + k); });
+			tiles[i].classList.add('bg-' + c);
+		}
+	})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Biodiversity Data Science services",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Service",
+        "name": "Ocean climate analyses",
+        "description": "Climate exposure, marine heatwaves and environmental change assessed from the sea surface to the seafloor, for species, economic sectors and maritime areas.",
+        "url": "https://www.biodiversitydatascience.com/services/#ocean-climate",
+        "provider": { "@id": "https://www.biodiversitydatascience.com/#organization" }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Service",
+        "name": "Biodiversity data",
+        "description": "Curated, standardised and openly published species occurrence data, from citizen science records to global distribution datasets and data portals.",
+        "url": "https://www.biodiversitydatascience.com/services/#biodiversity-data",
+        "provider": { "@id": "https://www.biodiversitydatascience.com/#organization" }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Service",
+        "name": "Species distribution modelling and climate projections",
+        "description": "Machine learning distribution models that project where species and habitats can persist, expand or disappear under future climate scenarios.",
+        "url": "https://www.biodiversitydatascience.com/services/#species-distribution-modelling",
+        "provider": { "@id": "https://www.biodiversitydatascience.com/#organization" }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "Service",
+        "name": "Earth observation, AI and digital twins",
+        "description": "Satellite imagery, deep learning and citizen science combined to monitor coastal habitats and build digital twins of marine ecosystems.",
+        "url": "https://www.biodiversitydatascience.com/services/#earth-observation-ai",
+        "provider": { "@id": "https://www.biodiversitydatascience.com/#organization" }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "Service",
+        "name": "Marine spatial planning and conservation prioritisation",
+        "description": "Spatial prioritisation to design representative, connected and climate-smart networks of marine protected areas.",
+        "url": "https://www.biodiversitydatascience.com/services/#marine-spatial-planning",
+        "provider": { "@id": "https://www.biodiversitydatascience.com/#organization" }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "Service",
+        "name": "Blue carbon and ecosystem services",
+        "description": "Maps and projections of seagrass, mangrove and seaweed carbon stocks, and of the carbon they export to the deep ocean.",
+        "url": "https://www.biodiversitydatascience.com/services/#blue-carbon",
+        "provider": { "@id": "https://www.biodiversitydatascience.com/#organization" }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "item": {
+        "@type": "Service",
+        "name": "Genetic diversity analytics",
+        "description": "Spatial analyses of genetic diversity that identify refugia, donor populations and signatures of exploitation.",
+        "url": "https://www.biodiversitydatascience.com/services/#genetic-diversity",
+        "provider": { "@id": "https://www.biodiversitydatascience.com/#organization" }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "item": {
+        "@type": "Service",
+        "name": "Ecological networks and food webs",
+        "description": "Networks of trophic interactions that reveal how marine communities are structured and how change propagates through them.",
+        "url": "https://www.biodiversitydatascience.com/services/#food-webs",
+        "provider": { "@id": "https://www.biodiversitydatascience.com/#organization" }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "item": {
+        "@type": "Service",
+        "name": "Restoration and climate adaptation planning",
+        "description": "Evidence to decide where, what and how to restore, from thermal tolerance of stock to the refugia that keep genetic diversity.",
+        "url": "https://www.biodiversitydatascience.com/services/#restoration",
+        "provider": { "@id": "https://www.biodiversitydatascience.com/#organization" }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "item": {
+        "@type": "Service",
+        "name": "Invasive and bloom species risk",
+        "description": "Models of the environmental drivers and oceanographic pathways behind harmful blooms and biological invasions.",
+        "url": "https://www.biodiversitydatascience.com/services/#invasive-species",
+        "provider": { "@id": "https://www.biodiversitydatascience.com/#organization" }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "item": {
+        "@type": "Service",
+        "name": "Fisheries, agriculture and forestry under climate change",
+        "description": "Climate-ready models and socio-ecological analytics for the sectors that produce food and materials, from fish landings and fishing communities to crops, pests, forests and farmed seaweed and shellfish.",
+        "url": "https://www.biodiversitydatascience.com/services/#fisheries-agriculture-forestry",
+        "provider": { "@id": "https://www.biodiversitydatascience.com/#organization" }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "item": {
+        "@type": "Service",
+        "name": "High-performance computing and research infrastructure",
+        "description": "National supercomputing and open data infrastructures that run analyses at global scale and deliver the results to users worldwide.",
+        "url": "https://www.biodiversitydatascience.com/services/#high-performance-computing",
+        "provider": { "@id": "https://www.biodiversitydatascience.com/#organization" }
+      }
+    }
+  ]
+}
+</script>
+
+
+
+	<!-- Google Analytics -->
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-4HVK8ZJMY6"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'G-4HVK8ZJMY6');
+	</script>
+	<!-- End Google Analytics -->
+
+
+	<!-- Footer -->
+	<div class="section" style="margin-top: -60px">
+
+		<div class="container">
+			<div class="row">
+				<div class="col-12 col-lg-12 col-xl-12 text-center">
+
+					<hr>
+					
+				</div>
+			</div>
+
+			<div class="row margin-top-40">
+				<div class="col-3">
+
+					<h5>biodiversityDS<span style="color: #A22A2A">.</span></h5>
+					Centre of Marine Sciences<br>
+					Faro, Portugal
+				</div>
+				<div class="col-3">
+
+					<h5>Team</h5>
+					<a href="/about">About</a><br>
+					<a href="/services/">Services</a><br>
+					<a href="/our-team">Who we are</a><br>
+					<a href="/our-team#opportunities">Opportunities</a><br>
+					</p>
+
+				</div>
+				<div class="col-3">
+
+					<p>
+					<h5>Outreach</h5>
+					<a href="/publications">Publications</a><br>
+					<a href="/podcast">Podcast</a><br>
+					<a href="/code">R and Python code</a><br>
+					<a href="/bio-oracle-climate-layers-ecological-distribution-modelling/">Climate data</a><br>
+					<a href="/biodiversity-data">Biodiversity data</a><br>
+					</p>
+					
+				</div>				
+				<div class="col-3">
+
+					<h5>Connect with us</h5>			
+					<a href="/contact">Send an email</a><br>
+					<a href="https://bsky.app/profile/biodiversityds.bsky.social" target="_blank">Follow on Bluesky</a><br>
+					<a href="https://x.com/jorgemfassis" target="_blank">Follow on X</a>
+
+					
+
+					</p>
+
+				</div>
+
+			</div>
+		</div>
+
+	</div>
+
+<!-- end wrapper of header -->
+
+<div class="scrolltotop">
+  <a class="button-circle button-circle-md button-circle-dark" href="#">
+    <i class="fa fa-angle-up"></i>
+  </a>
+</div>
+
+<!-- JAVASCRIPTS -->
+<script src="/assets/plugins/jquery.min.js"></script>
+<script src="/assets/plugins/plugins.js"></script>
+<script src="/assets/js/functions.js"></script>
+</body>
+</html>
+

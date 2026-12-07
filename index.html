@@ -90,7 +90,7 @@
 		<link href="/assets/plugins/simple-line-icons/css/simple-line-icons.css" rel="stylesheet">
 
 
-<!-- Hover effect shared across the site: linked images grow slightly (about 7.5 px), buttons a little less (about 5.6 px), and both gain a soft shadow -->
+<!-- Hover effect shared across the site: linked images grow slightly (about 7.5 px), buttons a little less (about 4.2 px), and both gain a soft shadow -->
 <style>
 	.button,
 	a:not([href="#"]) > img,
@@ -118,7 +118,7 @@
 	a:hover > .button,
 	a:focus-visible > .button {
 		z-index: 2;
-		transform: scale(var(--lift-scale, 1.0375));
+		transform: scale(var(--lift-scale, 1.028));
 		box-shadow: 0 8px 18px -6px rgba(24, 27, 30, 0.35);
 	}
 
@@ -128,6 +128,26 @@
 		a:hover > img, a:focus-visible > img, a:hover > .bg-image, a:focus-visible > .bg-image,
 		a:hover > .tag-tile, a:focus-visible > .tag-tile { transform: none; }
 	}
+	/* Main menu items (except Data Science Academy): rounded box on hover, like the dropdown items */
+	@media (min-width: 992px) {
+		.header-menu .m-link.m-link-box { position: relative; z-index: 0; }
+		.header-menu .m-link.m-link-box::before {
+			content: "";
+			position: absolute;
+			left: -12px;
+			right: -12px;
+			top: 50%;
+			height: 36px;
+			transform: translateY(-50%);
+			background: #e8ecf1;
+			border-radius: 0.375em;
+			opacity: 0;
+			transition: opacity 0.14s ease-out;
+			z-index: -1;
+		}
+		.header-menu .m-link.m-link-box:hover::before,
+		.header-menu .m-link.m-link-box:focus-visible::before { opacity: 1; }
+	}
 </style>
 
 <script>
@@ -135,7 +155,7 @@
 	(function () {
 		var SEL = '.button, a:not([href="#"]) > img, a:not([href="#"]) > .bg-image, a > .tag-tile';
 		var GROW = 7.5;          // linked images and tiles
-		var GROW_BUTTON = 5.625; // buttons (25% less)
+		var GROW_BUTTON = 4.22;  // buttons
 		function prep(el) {
 			var w = el.offsetWidth;
 			var g = el.classList.contains('button') ? GROW_BUTTON : GROW;
@@ -177,18 +197,21 @@
 					<div class="header-menu-wrapper">
 						<ul class="header-menu">
 							<li class="m-item">
-								<a class="m-link" href="/about/">About</a>
+								<a class="m-link m-link-box" href="/about/">About</a>
 							</li>
 							<li class="m-item">
-								<a class="m-link" href="/projects/">Projects</a>
+								<a class="m-link m-link-box" href="/services/">Services</a>
+							</li>
+							<li class="m-item">
+								<a class="m-link m-link-box" href="/projects/">Projects</a>
 							</li>
 
 							<li class="m-item">
-								<a class="m-link" href="/publications/">Publications</a>
+								<a class="m-link m-link-box" href="/publications/">Publications</a>
 							</li>
 
 							<li class="m-item">
-								<a class="m-link" href="/podcast/" >Podcast</a>
+								<a class="m-link m-link-box" href="/podcast/" >Podcast</a>
 							</li>
 
 							<li class="m-item">
@@ -229,26 +252,44 @@
 			<!-- end Header -->
 
 
+<!-- Intro animation: headline words turn from grey to their normal colour one by one, then the subtitle, buttons and topic tiles fade in together -->
+<style>
+	.js-intro .intro-word { color: #c3c7cd; transition: color 0.25s ease-out; }
+	.js-intro .intro-word.on { color: inherit; }
+	.js-intro .intro-fade { opacity: 0.2; transition: opacity 0.8s ease-out; }
+	.js-intro.intro-done .intro-fade { opacity: 1; }
+	.js-intro #intro-sub { transition: color 0.8s ease-out; }
+	.js-intro:not(.intro-done) #intro-sub { color: #c3c7cd; }
+	@media (prefers-reduced-motion: reduce) {
+		.js-intro .intro-word { color: inherit; transition: none; }
+		.js-intro .intro-fade { opacity: 1; transition: none; }
+		.js-intro:not(.intro-done) #intro-sub { color: inherit; }
+	}
+</style>
+<script>document.documentElement.classList.add('js-intro');</script>
+
 <div class="section">
 
 	<div class="container">
 		<div class="row margin-top-40">
 			<div class="col-12 col-lg-12 col-xl-12 text-center">
 
-				<h1 class="display-6 font-weight-semi-bold">We use data science tools to aid biodiversity conservation and management.</h1>
-				<p class="font-family-primary margin-top-10 margin-bottom-10">In support of the United Nations 2030 Agenda for Sustainable Development.</p>
+				<h1 id="intro-title" class="display-6 font-weight-semi-bold">We use data science tools to aid biodiversity conservation and management.</h1>
+				<p id="intro-sub" class="font-family-primary margin-top-10 margin-bottom-10">In support of the United Nations 2030 Agenda for Sustainable Development.</p>
 
+				<div class="intro-fade">
 				<a class="button button-sm button-font-2 button-purple button-radius mt-2" href="/about/">About our team</a>
 				<span class="long-text"><a style="margin-left: 10px" class="button button-sm button-font-2 button-yellow button-radius mt-2" href="https://x.com/jorgemfassis" target="_blank">Follow on X</a></span>
 				<span class="short-text"><a style="margin-left: 10px" class="button button-sm button-font-2 button-yellow button-radius mt-2" href="https://x.com/jorgemfassis" target="_blank">Follow on X</a></span>
 				<span class="long-text"><a style="margin-left: 10px" class="button button-sm button-font-2 button-yellow button-radius mt-2" href="https://bsky.app/profile/biodiversityds.bsky.social" target="_blank">Follow on Bluesky</a></span>
 				<span class="short-text"><a style="margin-left: 10px" class="button button-sm button-font-2 button-yellow button-radius mt-2 short-text" href="https://bsky.app/profile/biodiversityds.bsky.social" target="_blank">Bluesky</a></span>
+				</div>
 
 			</div>
 		</div>
 	</div>
 
-	<div class="container">
+	<div class="container intro-fade">
 		<div class="row margin-top-100">
 
 			<div class="col-12 col-md-6 margin-bottom-30">
@@ -599,6 +640,55 @@
 
 </div>
 
+<script>
+	// Intro animation: reveal the headline word by word at a speaking pace, then fade in the subtitle, buttons and topic tiles
+	(function () {
+		var root = document.documentElement;
+		if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+			root.classList.add('intro-done'); return;
+		}
+		var BASE_MS = 119, PER_LETTER_MS = 15.4, PAUSE_MS = 210, START_DELAY_MS = 400;
+		var words = [];
+		['intro-title'].forEach(function (id) {
+			var el = document.getElementById(id);
+			if (!el) return;
+			var parts = el.textContent.trim().split(/\s+/);
+			el.textContent = '';
+			parts.forEach(function (w, i) {
+				var span = document.createElement('span');
+				span.className = 'intro-word';
+				span.textContent = w;
+				el.appendChild(span);
+				if (i < parts.length - 1) el.appendChild(document.createTextNode(' '));
+				words.push(span);
+			});
+		});
+		var started = false;
+		function finish() {
+			for (var k = 0; k < words.length; k++) words[k].classList.add('on');
+			root.classList.add('intro-done');
+		}
+		function run() {
+			if (started) return;
+			started = true;
+			var i = 0;
+			(function next() {
+				if (i >= words.length) { setTimeout(finish, 150); return; }
+				var w = words[i++], t = w.textContent;
+				w.classList.add('on');
+				var d = BASE_MS + PER_LETTER_MS * t.replace(/[^A-Za-z0-9]/g, '').length;
+				if (/[.,;:]$/.test(t)) d += PAUSE_MS;
+				setTimeout(next, d);
+			})();
+		}
+		// Start once the page (and its preloader) has finished loading
+		if (document.readyState === 'complete') setTimeout(run, START_DELAY_MS);
+		else window.addEventListener('load', function () { setTimeout(run, START_DELAY_MS); });
+		setTimeout(run, 6000);     // start anyway if loading is slow
+		setTimeout(finish, 20000); // never leave content hidden
+	})();
+</script>
+
 
 
 	<!-- Google Analytics -->
@@ -637,6 +727,7 @@
 
 					<h5>Team</h5>
 					<a href="/about">About</a><br>
+					<a href="/services/">Services</a><br>
 					<a href="/our-team">Who we are</a><br>
 					<a href="/our-team#opportunities">Opportunities</a><br>
 					</p>
