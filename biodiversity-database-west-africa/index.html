@@ -52,6 +52,72 @@
 		<link href="/assets/plugins/simple-line-icons/css/simple-line-icons.css" rel="stylesheet">
 
 
+<!-- Hover effect shared across the site: linked images grow slightly (about 7.5 px), buttons a little less (about 5.6 px), and both gain a soft shadow -->
+<style>
+	.button,
+	a:not([href="#"]) > img,
+	a:not([href="#"]) > .bg-image,
+	a > .tag-tile {
+		position: relative;
+		transition: transform 0.11s ease-out, box-shadow 0.11s ease-out, background-color 0.14s ease-out, color 0.14s ease-out;
+	}
+
+	/* Linked images and tiles */
+	a:not([href="#"]):hover > img,
+	a:not([href="#"]):focus-visible > img,
+	a:not([href="#"]):hover > .bg-image,
+	a:not([href="#"]):focus-visible > .bg-image,
+	a:hover > .tag-tile,
+	a:focus-visible > .tag-tile {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.03));
+		box-shadow: 0 18px 40px -8px rgba(24, 27, 30, 0.35);
+	}
+
+	/* Buttons (smaller shadow to suit their size) */
+	.button:hover,
+	.button:focus-visible,
+	a:hover > .button,
+	a:focus-visible > .button {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.0375));
+		box-shadow: 0 8px 18px -6px rgba(24, 27, 30, 0.35);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.button, a > img, a > .bg-image, a > .tag-tile { transition: box-shadow 0.11s ease-out; }
+		.button:hover, .button:focus-visible, a:hover > .button, a:focus-visible > .button,
+		a:hover > img, a:focus-visible > img, a:hover > .bg-image, a:focus-visible > .bg-image,
+		a:hover > .tag-tile, a:focus-visible > .tag-tile { transform: none; }
+	}
+</style>
+
+<script>
+	// Size the zoom of each element so it grows by a fixed amount in width, whatever its size
+	(function () {
+		var SEL = '.button, a:not([href="#"]) > img, a:not([href="#"]) > .bg-image, a > .tag-tile';
+		var GROW = 7.5;          // linked images and tiles
+		var GROW_BUTTON = 5.625; // buttons (25% less)
+		function prep(el) {
+			var w = el.offsetWidth;
+			var g = el.classList.contains('button') ? GROW_BUTTON : GROW;
+			if (w > 0) el.style.setProperty('--lift-scale', ((w + g) / w).toFixed(4));
+		}
+		function handle(e) {
+			var t = e.target;
+			if (!t || !t.closest) return;
+			var el = t.closest(SEL);
+			if (el) prep(el);
+			if (t.tagName === 'A') {
+				var kids = t.querySelectorAll(SEL);
+				for (var i = 0; i < kids.length; i++) prep(kids[i]);
+			}
+		}
+		document.addEventListener('mouseover', handle);
+		document.addEventListener('focusin', handle);
+	})();
+</script>
+
 </head>
 
 
@@ -189,7 +255,7 @@
       <div class="row" style="margin-top: 25px">
 			  <div class="col-12 col-lg-10 offset-lg-1 post-content text-justify">
           
-          <p>The biodiversity database of West Africa is a service provided to Project Marafrica with the main aim of developing a stable, straightforward and flexible framework for sharing biodiversity data, making publicly available all the biodiversity records of the Banc D’Arguin National Park and the Bijagós archipelago to inform managers, scientists and the general public.</p>
+          <p>The biodiversity database of West Africa is a service provided to Project Marafrica with the main aim of developing a stable, straightforward and flexible framework for sharing biodiversity data, making publicly available all the biodiversity records of the <a href="https://whc.unesco.org/en/list/506/" target="_blank" rel="noopener">Banc D’Arguin National Park</a> and the <a href="https://whc.unesco.org/en/list/1431" target="_blank" rel="noopener">Bijagós archipelago</a> to inform managers, scientists and the general public.</p>
 
 <div style="padding: 20px" class="border-radius-05 bg-light-purple font-family-secondary font-small text-dark">
 Explore the webpage at: <a target="_black" href="https://www.marafrica.net">https://www.marafrica.net</a>
@@ -198,7 +264,7 @@ Explore the webpage at: <a target="_black" href="https://www.marafrica.net">http
 
 <p><img src="/assets/images/posts/project-9-3.png" alt="Graphical interface" style="max-height: 525px;" /></p>
 
-<p>Project Marafrica is a network for monitoring, integrating and assessing marine biodiversity data along the west africa to understand, predict and mitigate climatic / oceanographic changes. It is funded by the Aga-Khan Foundation and FCT-Portugal and Project STM - Survi des Tortues Marines.</p>
+<p>Project Marafrica is a network for monitoring, integrating and assessing marine biodiversity data along the west africa to understand, predict and mitigate climatic / oceanographic changes. It is funded by the Aga-Khan Foundation and <a href="https://www.fct.pt/en/" target="_blank" rel="noopener">FCT-Portugal</a> and Project STM - Survi des Tortues Marines.</p>
 
 
         </div>

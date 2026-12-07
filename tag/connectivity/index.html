@@ -52,6 +52,72 @@
 		<link href="/assets/plugins/simple-line-icons/css/simple-line-icons.css" rel="stylesheet">
 
 
+<!-- Hover effect shared across the site: linked images grow slightly (about 7.5 px), buttons a little less (about 5.6 px), and both gain a soft shadow -->
+<style>
+	.button,
+	a:not([href="#"]) > img,
+	a:not([href="#"]) > .bg-image,
+	a > .tag-tile {
+		position: relative;
+		transition: transform 0.11s ease-out, box-shadow 0.11s ease-out, background-color 0.14s ease-out, color 0.14s ease-out;
+	}
+
+	/* Linked images and tiles */
+	a:not([href="#"]):hover > img,
+	a:not([href="#"]):focus-visible > img,
+	a:not([href="#"]):hover > .bg-image,
+	a:not([href="#"]):focus-visible > .bg-image,
+	a:hover > .tag-tile,
+	a:focus-visible > .tag-tile {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.03));
+		box-shadow: 0 18px 40px -8px rgba(24, 27, 30, 0.35);
+	}
+
+	/* Buttons (smaller shadow to suit their size) */
+	.button:hover,
+	.button:focus-visible,
+	a:hover > .button,
+	a:focus-visible > .button {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.0375));
+		box-shadow: 0 8px 18px -6px rgba(24, 27, 30, 0.35);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.button, a > img, a > .bg-image, a > .tag-tile { transition: box-shadow 0.11s ease-out; }
+		.button:hover, .button:focus-visible, a:hover > .button, a:focus-visible > .button,
+		a:hover > img, a:focus-visible > img, a:hover > .bg-image, a:focus-visible > .bg-image,
+		a:hover > .tag-tile, a:focus-visible > .tag-tile { transform: none; }
+	}
+</style>
+
+<script>
+	// Size the zoom of each element so it grows by a fixed amount in width, whatever its size
+	(function () {
+		var SEL = '.button, a:not([href="#"]) > img, a:not([href="#"]) > .bg-image, a > .tag-tile';
+		var GROW = 7.5;          // linked images and tiles
+		var GROW_BUTTON = 5.625; // buttons (25% less)
+		function prep(el) {
+			var w = el.offsetWidth;
+			var g = el.classList.contains('button') ? GROW_BUTTON : GROW;
+			if (w > 0) el.style.setProperty('--lift-scale', ((w + g) / w).toFixed(4));
+		}
+		function handle(e) {
+			var t = e.target;
+			if (!t || !t.closest) return;
+			var el = t.closest(SEL);
+			if (el) prep(el);
+			if (t.tagName === 'A') {
+				var kids = t.querySelectorAll(SEL);
+				for (var i = 0; i < kids.length; i++) prep(kids[i]);
+			}
+		}
+		document.addEventListener('mouseover', handle);
+		document.addEventListener('focusin', handle);
+	})();
+</script>
+
 </head>
 
 
@@ -264,6 +330,58 @@
 
 	
 	
+
+	
+
+	<div class="container">
+		<div class="row margin-top-70">
+			<div class="col-12 col-lg-12 col-xl-12 text-center">
+
+				<hr>
+				
+			</div>
+		</div>
+	</div>
+
+	<div class="container">
+		<div class="row margin-top-40">
+			<div class="col-12 col-lg-12 col-xl-12 text-center">
+
+				<h3>Projects in the scope of connectivity</h3>
+
+			</div>
+
+			
+			
+			 
+
+			<div class="col-12 col-md-4 margin-bottom-30">
+				<a href="/ocean-currents-reachable-future-habitats/">
+
+					<div class="bg-image box-shadow border-radius-05" data-bg-src="/assets/images/posts/erick-morales-oyola-vHDLjO-iW8k-unsplash.jpg" style="height: 250px; background-position: center">
+					</div>
+
+				</a>
+				<div class="mt-3">
+					<h5 class="mt-1"><a href="/ocean-currents-reachable-future-habitats/">Ocean currents and the redistribution of marine life</a></h5>
+					<p class="mt-2">We combine climate projections with ocean current connectivity to reveal which future habitats marine species can actually...</p>
+				</div>
+			</div>
+
+     	   
+
+		</div>
+	</div>
+
+	<div class="container">
+		<div class="row margin-top-30">
+			<div class="col-12 col-lg-12 col-xl-12 text-center">
+
+				<a class="button button-sm button-font-2 button-yellow button-radius mt-3" href="/projects">Explore all research projects</a>
+
+			</div>
+		</div>
+	</div>
 
 	
 

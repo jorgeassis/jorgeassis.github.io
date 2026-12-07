@@ -52,6 +52,72 @@
 		<link href="/assets/plugins/simple-line-icons/css/simple-line-icons.css" rel="stylesheet">
 
 
+<!-- Hover effect shared across the site: linked images grow slightly (about 7.5 px), buttons a little less (about 5.6 px), and both gain a soft shadow -->
+<style>
+	.button,
+	a:not([href="#"]) > img,
+	a:not([href="#"]) > .bg-image,
+	a > .tag-tile {
+		position: relative;
+		transition: transform 0.11s ease-out, box-shadow 0.11s ease-out, background-color 0.14s ease-out, color 0.14s ease-out;
+	}
+
+	/* Linked images and tiles */
+	a:not([href="#"]):hover > img,
+	a:not([href="#"]):focus-visible > img,
+	a:not([href="#"]):hover > .bg-image,
+	a:not([href="#"]):focus-visible > .bg-image,
+	a:hover > .tag-tile,
+	a:focus-visible > .tag-tile {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.03));
+		box-shadow: 0 18px 40px -8px rgba(24, 27, 30, 0.35);
+	}
+
+	/* Buttons (smaller shadow to suit their size) */
+	.button:hover,
+	.button:focus-visible,
+	a:hover > .button,
+	a:focus-visible > .button {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.0375));
+		box-shadow: 0 8px 18px -6px rgba(24, 27, 30, 0.35);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.button, a > img, a > .bg-image, a > .tag-tile { transition: box-shadow 0.11s ease-out; }
+		.button:hover, .button:focus-visible, a:hover > .button, a:focus-visible > .button,
+		a:hover > img, a:focus-visible > img, a:hover > .bg-image, a:focus-visible > .bg-image,
+		a:hover > .tag-tile, a:focus-visible > .tag-tile { transform: none; }
+	}
+</style>
+
+<script>
+	// Size the zoom of each element so it grows by a fixed amount in width, whatever its size
+	(function () {
+		var SEL = '.button, a:not([href="#"]) > img, a:not([href="#"]) > .bg-image, a > .tag-tile';
+		var GROW = 7.5;          // linked images and tiles
+		var GROW_BUTTON = 5.625; // buttons (25% less)
+		function prep(el) {
+			var w = el.offsetWidth;
+			var g = el.classList.contains('button') ? GROW_BUTTON : GROW;
+			if (w > 0) el.style.setProperty('--lift-scale', ((w + g) / w).toFixed(4));
+		}
+		function handle(e) {
+			var t = e.target;
+			if (!t || !t.closest) return;
+			var el = t.closest(SEL);
+			if (el) prep(el);
+			if (t.tagName === 'A') {
+				var kids = t.querySelectorAll(SEL);
+				for (var i = 0; i < kids.length; i++) prep(kids[i]);
+			}
+		}
+		document.addEventListener('mouseover', handle);
+		document.addEventListener('focusin', handle);
+	})();
+</script>
+
 </head>
 
 
@@ -193,9 +259,9 @@
 
 <p>Our research team is poised to address these challenges comprehensively. We will employ high-performance computing and advanced algorithms to develop an innovative approach that combines climate change exposure assessments with oceanographic connectivity estimates. This approach will help us identify regions where marine biodiversity faces potential extinction, regions of persistence, and ocean-accessible climatic corridors.</p>
 
-<p>Experiments will span from the year 2020 to 2100, examining various scenarios of global change. We will consider multiple environmental predictors, including sea surface temperature, oxygen levels, productivity, and pH, while factoring in the direction and intensity of ocean currents. By identifying analogs in climate conditions through time, we aim to pinpoint sites where conditions will resemble those of current habitats. Oceanographic connectivity will be incorporated into our analysis, allowing us to account for the dispersal limitations of marine species. We will use advanced mathematical techniques, including sigma dissimilarity and anisotropic resistance surfaces, parameterized with ocean current data.</p>
+<p>Experiments will span from the year 2020 to 2100, examining various scenarios of global change. We will consider multiple environmental predictors, including sea surface temperature, oxygen levels, productivity, and pH, while factoring in the direction and intensity of <a href="https://marine.copernicus.eu/" target="_blank" rel="noopener">ocean currents</a>. By identifying analogs in climate conditions through time, we aim to pinpoint sites where conditions will resemble those of current habitats. Oceanographic connectivity will be incorporated into our analysis, allowing us to account for the dispersal limitations of marine species. We will use advanced mathematical techniques, including sigma dissimilarity and anisotropic resistance surfaces, parameterized with ocean current data.</p>
 
-<p>In summary, our project aims to provide valuable insights into the future of marine biodiversity under the influence of climate change. Our findings will contribute to informed conservation and management policies, aligning with the Sustainable Development Goals 9, 13, and 14 of the 2030 Agenda and aiding the IPCC’s impact assessments.</p>
+<p>In summary, our project aims to provide valuable insights into the future of marine biodiversity under the influence of climate change. Our findings will contribute to informed conservation and management policies, aligning with the <a href="https://sdgs.un.org/goals" target="_blank" rel="noopener">Sustainable Development Goals 9, 13, and 14</a> of the 2030 Agenda and aiding the <a href="https://www.ipcc.ch/report/ar6/wg2/" target="_blank" rel="noopener">IPCC’s impact assessments</a>.</p>
 
 
         </div>

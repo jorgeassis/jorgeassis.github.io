@@ -52,6 +52,72 @@
 		<link href="/assets/plugins/simple-line-icons/css/simple-line-icons.css" rel="stylesheet">
 
 
+<!-- Hover effect shared across the site: linked images grow slightly (about 7.5 px), buttons a little less (about 5.6 px), and both gain a soft shadow -->
+<style>
+	.button,
+	a:not([href="#"]) > img,
+	a:not([href="#"]) > .bg-image,
+	a > .tag-tile {
+		position: relative;
+		transition: transform 0.11s ease-out, box-shadow 0.11s ease-out, background-color 0.14s ease-out, color 0.14s ease-out;
+	}
+
+	/* Linked images and tiles */
+	a:not([href="#"]):hover > img,
+	a:not([href="#"]):focus-visible > img,
+	a:not([href="#"]):hover > .bg-image,
+	a:not([href="#"]):focus-visible > .bg-image,
+	a:hover > .tag-tile,
+	a:focus-visible > .tag-tile {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.03));
+		box-shadow: 0 18px 40px -8px rgba(24, 27, 30, 0.35);
+	}
+
+	/* Buttons (smaller shadow to suit their size) */
+	.button:hover,
+	.button:focus-visible,
+	a:hover > .button,
+	a:focus-visible > .button {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.0375));
+		box-shadow: 0 8px 18px -6px rgba(24, 27, 30, 0.35);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.button, a > img, a > .bg-image, a > .tag-tile { transition: box-shadow 0.11s ease-out; }
+		.button:hover, .button:focus-visible, a:hover > .button, a:focus-visible > .button,
+		a:hover > img, a:focus-visible > img, a:hover > .bg-image, a:focus-visible > .bg-image,
+		a:hover > .tag-tile, a:focus-visible > .tag-tile { transform: none; }
+	}
+</style>
+
+<script>
+	// Size the zoom of each element so it grows by a fixed amount in width, whatever its size
+	(function () {
+		var SEL = '.button, a:not([href="#"]) > img, a:not([href="#"]) > .bg-image, a > .tag-tile';
+		var GROW = 7.5;          // linked images and tiles
+		var GROW_BUTTON = 5.625; // buttons (25% less)
+		function prep(el) {
+			var w = el.offsetWidth;
+			var g = el.classList.contains('button') ? GROW_BUTTON : GROW;
+			if (w > 0) el.style.setProperty('--lift-scale', ((w + g) / w).toFixed(4));
+		}
+		function handle(e) {
+			var t = e.target;
+			if (!t || !t.closest) return;
+			var el = t.closest(SEL);
+			if (el) prep(el);
+			if (t.tagName === 'A') {
+				var kids = t.querySelectorAll(SEL);
+				for (var i = 0; i < kids.length; i++) prep(kids[i]);
+			}
+		}
+		document.addEventListener('mouseover', handle);
+		document.addEventListener('focusin', handle);
+	})();
+</script>
+
 </head>
 
 
@@ -197,9 +263,9 @@
       <div class="row" style="margin-top: 25px">
 			  <div class="col-12 col-lg-10 offset-lg-1 post-content text-justify">
           
-          <p>Empirical evidence shows global environmental changes producing poleward distributional expansions, equatorward contractions and depth migrations across marine biodiversity. As greenhouse gas emissions increase over time, so does the vulnerability of biodiversity. To timely address potential changes and accomplish the Sustainable Development Goals (2030 Agenda for Sustainable Development; UN), the Paris Agreement (UN Framework Convention on Climate Change) was outlined to provide a roadmap to limit global warming below 2°C above preindustrial levels. This major objective was based on climate change impact assessments (e.g., Intergovernmental Panel on Climate Change; IPCC) considering policy-relevant research quantifying biodiversity distributional shifts. Such quantifications have been mostly performed with Species Distribution Modelling, as established by our team, which allows comparing the distribution of species for present-day conditions with projections (future) made through time.</p>
+          <p>Empirical evidence shows global environmental changes producing poleward distributional expansions, equatorward contractions and depth migrations across marine biodiversity. As greenhouse gas emissions increase over time, so does the vulnerability of biodiversity. To timely address potential changes and accomplish the Sustainable Development Goals (<a href="https://sdgs.un.org/2030agenda" target="_blank" rel="noopener">2030 Agenda for Sustainable Development</a>; UN), the <a href="https://unfccc.int/process-and-meetings/the-paris-agreement" target="_blank" rel="noopener">Paris Agreement</a> (UN Framework Convention on Climate Change) was outlined to provide a roadmap to limit global warming below 2°C above preindustrial levels. This major objective was based on climate change impact assessments (e.g., <a href="https://www.ipcc.ch/" target="_blank" rel="noopener">Intergovernmental Panel on Climate Change</a>; IPCC) considering policy-relevant research quantifying biodiversity distributional shifts. Such quantifications have been mostly performed with Species Distribution Modelling, as established by our team, which allows comparing the distribution of species for present-day conditions with projections (future) made through time.</p>
 
-<p>SDM projections rely of standardized environmental data from atmosphere-ocean general circulation models (AOGCMs) estimating environmental conditions under different concentrations of greenhouse gases. However, <b> standardized data for SDM projections are not yet available under the new mitigation scenarios in line with the Paris Agreement</b>, undermining policy-relevant assessments and up-to-date guidelines. Also, <b> data for SDM projections miss important drivers beyond thermal, salinity and sea ice conditions </b>. This might have produced misleading SDM quantifications since the distribution of marine organisms is strongly influenced by additional drivers like oxygen and nutrients. Most importantly, <b> SDM projections have recurrently overlooked the crucial role of population connectivity / isolation through time, beyond environmentally suitable areas</b>. Range expansions and contractions are highly determined by the ability of populations / individuals / genes to migrate (latitudinally or vertically) to new suitable areas. This is particularly important for low dispersive ecosystem structuring species, for which global changes coupled with strong isolation might strongly compress distributional ranges, erode entire genetic lineages (i.e., intraspecific biodiversity), and trigger cascading effects to the entire ecosystem.</p>
+<p>SDM projections rely of standardized environmental data from <a href="https://pcmdi.llnl.gov/CMIP6/" target="_blank" rel="noopener">atmosphere-ocean general circulation models</a> (AOGCMs) estimating environmental conditions under different concentrations of greenhouse gases. However, <b> standardized data for SDM projections are not yet available under the new mitigation scenarios in line with the Paris Agreement</b>, undermining policy-relevant assessments and up-to-date guidelines. Also, <b> data for SDM projections miss important drivers beyond thermal, salinity and sea ice conditions </b>. This might have produced misleading SDM quantifications since the distribution of marine organisms is strongly influenced by additional drivers like oxygen and nutrients. Most importantly, <b> SDM projections have recurrently overlooked the crucial role of population connectivity / isolation through time, beyond environmentally suitable areas</b>. Range expansions and contractions are highly determined by the ability of populations / individuals / genes to migrate (latitudinally or vertically) to new suitable areas. This is particularly important for low dispersive ecosystem structuring species, for which global changes coupled with strong isolation might strongly compress distributional ranges, erode entire genetic lineages (i.e., intraspecific biodiversity), and trigger cascading effects to the entire ecosystem.</p>
 
 <p>The current proposal aims to address these limitations that might have strongly precluded previous conclusions and quantifications of marine biodiversity distributional shifts under global changes. Our main tasks are:</p>
 

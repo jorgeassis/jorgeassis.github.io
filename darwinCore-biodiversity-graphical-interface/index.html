@@ -52,6 +52,72 @@
 		<link href="/assets/plugins/simple-line-icons/css/simple-line-icons.css" rel="stylesheet">
 
 
+<!-- Hover effect shared across the site: linked images grow slightly (about 7.5 px), buttons a little less (about 5.6 px), and both gain a soft shadow -->
+<style>
+	.button,
+	a:not([href="#"]) > img,
+	a:not([href="#"]) > .bg-image,
+	a > .tag-tile {
+		position: relative;
+		transition: transform 0.11s ease-out, box-shadow 0.11s ease-out, background-color 0.14s ease-out, color 0.14s ease-out;
+	}
+
+	/* Linked images and tiles */
+	a:not([href="#"]):hover > img,
+	a:not([href="#"]):focus-visible > img,
+	a:not([href="#"]):hover > .bg-image,
+	a:not([href="#"]):focus-visible > .bg-image,
+	a:hover > .tag-tile,
+	a:focus-visible > .tag-tile {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.03));
+		box-shadow: 0 18px 40px -8px rgba(24, 27, 30, 0.35);
+	}
+
+	/* Buttons (smaller shadow to suit their size) */
+	.button:hover,
+	.button:focus-visible,
+	a:hover > .button,
+	a:focus-visible > .button {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.0375));
+		box-shadow: 0 8px 18px -6px rgba(24, 27, 30, 0.35);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.button, a > img, a > .bg-image, a > .tag-tile { transition: box-shadow 0.11s ease-out; }
+		.button:hover, .button:focus-visible, a:hover > .button, a:focus-visible > .button,
+		a:hover > img, a:focus-visible > img, a:hover > .bg-image, a:focus-visible > .bg-image,
+		a:hover > .tag-tile, a:focus-visible > .tag-tile { transform: none; }
+	}
+</style>
+
+<script>
+	// Size the zoom of each element so it grows by a fixed amount in width, whatever its size
+	(function () {
+		var SEL = '.button, a:not([href="#"]) > img, a:not([href="#"]) > .bg-image, a > .tag-tile';
+		var GROW = 7.5;          // linked images and tiles
+		var GROW_BUTTON = 5.625; // buttons (25% less)
+		function prep(el) {
+			var w = el.offsetWidth;
+			var g = el.classList.contains('button') ? GROW_BUTTON : GROW;
+			if (w > 0) el.style.setProperty('--lift-scale', ((w + g) / w).toFixed(4));
+		}
+		function handle(e) {
+			var t = e.target;
+			if (!t || !t.closest) return;
+			var el = t.closest(SEL);
+			if (el) prep(el);
+			if (t.tagName === 'A') {
+				var kids = t.querySelectorAll(SEL);
+				for (var i = 0; i < kids.length; i++) prep(kids[i]);
+			}
+		}
+		document.addEventListener('mouseover', handle);
+		document.addEventListener('focusin', handle);
+	})();
+</script>
+
 </head>
 
 
@@ -185,11 +251,11 @@
       <div class="row" style="margin-top: 25px">
 			  <div class="col-12 col-lg-10 offset-lg-1 post-content text-justify">
           
-          <p>Biodiversity data comes from a variety of sources and is stored in a variety of formats and software platforms. To promote interoperability, a consistent perspective of these varied data sources is a necessary step toward comprehending global patterns of biodiversity. This led to the development of <b>Darwin Core Archive, a data standard for publishing and integrating biodiversity data definitions with a common terminology</b>. It offers a dictionary of terminology designed to make biological diversity information easier by giving IDs, labels, and definitions. The Darwin Core is mostly based on taxa and their natural occurrence as evidenced by observations, specimens, samples, and other data.</p>
+          <p>Biodiversity data comes from a variety of sources and is stored in a variety of formats and software platforms. To promote interoperability, a consistent perspective of these varied data sources is a necessary step toward comprehending <a href="https://www.gbif.org/" target="_blank" rel="noopener">global patterns of biodiversity</a>. This led to the development of <b><a href="https://dwc.tdwg.org/" target="_blank" rel="noopener">Darwin Core Archive</a>, a data standard for publishing and integrating biodiversity data definitions with a common terminology</b>. It offers a dictionary of terminology designed to make biological diversity information easier by giving IDs, labels, and definitions. The Darwin Core is mostly based on taxa and their natural occurrence as evidenced by observations, specimens, samples, and other data.</p>
 
 <p><img src="/assets/images/posts/darwincore.webp" alt="Graphical interface for biodiversity data" style="max-height: 925px;" /></p>
 
-<p>DWC-GUI (Darwin Core Archive Graphical Interface Made Easy) is a <b>tool developed in Django (Pyhton) to help biologists, citizens and politicians query and visualise biodiversity data in a easy and fashion way</b>.</p>
+<p>DWC-GUI (Darwin Core Archive Graphical Interface Made Easy) is a <b>tool developed in <a href="https://www.djangoproject.com/" target="_blank" rel="noopener">Django</a> (Pyhton) to help biologists, citizens and politicians query and visualise biodiversity data in a easy and fashion way</b>.</p>
 
 <div style="padding: 20px" class="border-radius-05 bg-gray font-family-secondary font-small text-dark">
 Open source code (Django, Pyhton) can be accessed at <a target="_black" href="https://github.com/jorgeassis/DWC-GUI/">github.com/jorgeassis/DWC-GUI/</a>.

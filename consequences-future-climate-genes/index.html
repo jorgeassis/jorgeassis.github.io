@@ -52,6 +52,72 @@
 		<link href="/assets/plugins/simple-line-icons/css/simple-line-icons.css" rel="stylesheet">
 
 
+<!-- Hover effect shared across the site: linked images grow slightly (about 7.5 px), buttons a little less (about 5.6 px), and both gain a soft shadow -->
+<style>
+	.button,
+	a:not([href="#"]) > img,
+	a:not([href="#"]) > .bg-image,
+	a > .tag-tile {
+		position: relative;
+		transition: transform 0.11s ease-out, box-shadow 0.11s ease-out, background-color 0.14s ease-out, color 0.14s ease-out;
+	}
+
+	/* Linked images and tiles */
+	a:not([href="#"]):hover > img,
+	a:not([href="#"]):focus-visible > img,
+	a:not([href="#"]):hover > .bg-image,
+	a:not([href="#"]):focus-visible > .bg-image,
+	a:hover > .tag-tile,
+	a:focus-visible > .tag-tile {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.03));
+		box-shadow: 0 18px 40px -8px rgba(24, 27, 30, 0.35);
+	}
+
+	/* Buttons (smaller shadow to suit their size) */
+	.button:hover,
+	.button:focus-visible,
+	a:hover > .button,
+	a:focus-visible > .button {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.0375));
+		box-shadow: 0 8px 18px -6px rgba(24, 27, 30, 0.35);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.button, a > img, a > .bg-image, a > .tag-tile { transition: box-shadow 0.11s ease-out; }
+		.button:hover, .button:focus-visible, a:hover > .button, a:focus-visible > .button,
+		a:hover > img, a:focus-visible > img, a:hover > .bg-image, a:focus-visible > .bg-image,
+		a:hover > .tag-tile, a:focus-visible > .tag-tile { transform: none; }
+	}
+</style>
+
+<script>
+	// Size the zoom of each element so it grows by a fixed amount in width, whatever its size
+	(function () {
+		var SEL = '.button, a:not([href="#"]) > img, a:not([href="#"]) > .bg-image, a > .tag-tile';
+		var GROW = 7.5;          // linked images and tiles
+		var GROW_BUTTON = 5.625; // buttons (25% less)
+		function prep(el) {
+			var w = el.offsetWidth;
+			var g = el.classList.contains('button') ? GROW_BUTTON : GROW;
+			if (w > 0) el.style.setProperty('--lift-scale', ((w + g) / w).toFixed(4));
+		}
+		function handle(e) {
+			var t = e.target;
+			if (!t || !t.closest) return;
+			var el = t.closest(SEL);
+			if (el) prep(el);
+			if (t.tagName === 'A') {
+				var kids = t.querySelectorAll(SEL);
+				for (var i = 0; i < kids.length; i++) prep(kids[i]);
+			}
+		}
+		document.addEventListener('mouseover', handle);
+		document.addEventListener('focusin', handle);
+	})();
+</script>
+
 </head>
 
 
@@ -197,9 +263,9 @@
       <div class="row" style="margin-top: 25px">
 			  <div class="col-12 col-lg-10 offset-lg-1 post-content text-justify">
           
-          <p>Climate change is driving the redistribution of marine biodiversity, altering the stability and functionality of marine ecosystems. Its impacts are particularly striking for marine forest species, the structural basis of coastal ecosystems, with cascading effects that reduce local biodiversity and disrupt ecosystem services. For the low dispersive and sessile marine forest species, the key to their persistence through changing climates may be held in their ability to adapt to new conditions. Evolutionary theory supports that populations with higher genetic diversity show higher adaptive capacities and plasticity, increasing their probabilities of persistence. Thus, identifying the drivers of genetic diversity and the populations holding higher diversity is crucial for conservation and effective management.</p>
+          <p>Climate change is driving the redistribution of marine biodiversity, altering the stability and functionality of marine ecosystems. Its impacts are particularly striking for <a href="https://www.marineforests.com/" target="_blank" rel="noopener">marine forest species</a>, the structural basis of coastal ecosystems, with cascading effects that reduce local biodiversity and disrupt <a href="https://www.ipbes.net/" target="_blank" rel="noopener">ecosystem services</a>. For the low dispersive and sessile marine forest species, the key to their persistence through changing climates may be held in their ability to adapt to new conditions. Evolutionary theory supports that populations with higher genetic diversity show higher adaptive capacities and plasticity, increasing their probabilities of persistence. Thus, identifying the drivers of genetic diversity and the populations holding higher diversity is crucial for conservation and effective management.</p>
 
-<p>At the ecosystem level, species richness and endemism are fundamental metrics of biodiversity and are used as indicators of high conservation value. Yet, such biodiversity estimates and their drivers are limited for the marine environment and especially for marine forest species, precluding effective conservation and prioritization.</p>
+<p>At the ecosystem level, species richness and endemism are fundamental metrics of biodiversity and are used as indicators of high conservation value. Yet, such biodiversity estimates and their drivers are limited for the marine environment and especially for marine forest species, precluding <a href="https://www.cbd.int/gbf" target="_blank" rel="noopener">effective conservation and prioritization</a>.</p>
 
 <p>Understanding how biodiversity patterns, from genes to ecosystems, have been shaped through fluctuating past climates, can help us hindcast future patterns that can inform conservation strategies. This project aims to study the drivers of marine forest biodiversity, from genes to ecosystems, and provide stakeholders and scientists with quantitative measurements of present-day gene diversity, species richness and endemicity, as well as future estimates, in the form of climate change impact assessments.</p>
 

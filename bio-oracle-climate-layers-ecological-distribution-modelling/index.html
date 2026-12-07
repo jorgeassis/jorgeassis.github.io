@@ -9,18 +9,18 @@
 		<!-- SEO -->
 
 		
-			<title>Biodiversity Data Science | Bio-ORACLE, data layers for distribution modelling</title>
-			<meta property="og:title" content="Biodiversity Data Science | Bio-ORACLE, data layers for distribution modelling" />
-			<meta property="og:site_name" content="Biodiversity Data Science | Bio-ORACLE, data layers for distribution modelling" />
-			<meta property="twitter:title" content="Biodiversity Data Science | Bio-ORACLE, data layers for distribution modelling" />
+			<title>Biodiversity Data Science | Ocean data layers across depths and time for biodiversity modelling</title>
+			<meta property="og:title" content="Biodiversity Data Science | Ocean data layers across depths and time for biodiversity modelling" />
+			<meta property="og:site_name" content="Biodiversity Data Science | Ocean data layers across depths and time for biodiversity modelling" />
+			<meta property="twitter:title" content="Biodiversity Data Science | Ocean data layers across depths and time for biodiversity modelling" />
 
 		
 
 		
 
-			<meta name="description" content="Bio-ORACLE is a project aimed to provide high-resolution geophysical, biotic and environmental data for distribution modelling.">
-			<meta property="og:description" content="Bio-ORACLE is a project aimed to provide high-resolution geophysical, biotic and environmental data for distribution modelling." />
-			<meta name="twitter:card" content="Bio-ORACLE is a project aimed to provide high-resolution geophysical, biotic and environmental data for distribution modelling." />
+			<meta name="description" content="Standardized data layers resolving ocean conditions from the surface to the deep sea, for present and future climates.">
+			<meta property="og:description" content="Standardized data layers resolving ocean conditions from the surface to the deep sea, for present and future climates." />
+			<meta name="twitter:card" content="Standardized data layers resolving ocean conditions from the surface to the deep sea, for present and future climates." />
 
 		
 
@@ -51,6 +51,72 @@
 		<link href="/assets/plugins/themify/themify-icons.min.css" rel="stylesheet">
 		<link href="/assets/plugins/simple-line-icons/css/simple-line-icons.css" rel="stylesheet">
 
+
+<!-- Hover effect shared across the site: linked images grow slightly (about 7.5 px), buttons a little less (about 5.6 px), and both gain a soft shadow -->
+<style>
+	.button,
+	a:not([href="#"]) > img,
+	a:not([href="#"]) > .bg-image,
+	a > .tag-tile {
+		position: relative;
+		transition: transform 0.11s ease-out, box-shadow 0.11s ease-out, background-color 0.14s ease-out, color 0.14s ease-out;
+	}
+
+	/* Linked images and tiles */
+	a:not([href="#"]):hover > img,
+	a:not([href="#"]):focus-visible > img,
+	a:not([href="#"]):hover > .bg-image,
+	a:not([href="#"]):focus-visible > .bg-image,
+	a:hover > .tag-tile,
+	a:focus-visible > .tag-tile {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.03));
+		box-shadow: 0 18px 40px -8px rgba(24, 27, 30, 0.35);
+	}
+
+	/* Buttons (smaller shadow to suit their size) */
+	.button:hover,
+	.button:focus-visible,
+	a:hover > .button,
+	a:focus-visible > .button {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.0375));
+		box-shadow: 0 8px 18px -6px rgba(24, 27, 30, 0.35);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.button, a > img, a > .bg-image, a > .tag-tile { transition: box-shadow 0.11s ease-out; }
+		.button:hover, .button:focus-visible, a:hover > .button, a:focus-visible > .button,
+		a:hover > img, a:focus-visible > img, a:hover > .bg-image, a:focus-visible > .bg-image,
+		a:hover > .tag-tile, a:focus-visible > .tag-tile { transform: none; }
+	}
+</style>
+
+<script>
+	// Size the zoom of each element so it grows by a fixed amount in width, whatever its size
+	(function () {
+		var SEL = '.button, a:not([href="#"]) > img, a:not([href="#"]) > .bg-image, a > .tag-tile';
+		var GROW = 7.5;          // linked images and tiles
+		var GROW_BUTTON = 5.625; // buttons (25% less)
+		function prep(el) {
+			var w = el.offsetWidth;
+			var g = el.classList.contains('button') ? GROW_BUTTON : GROW;
+			if (w > 0) el.style.setProperty('--lift-scale', ((w + g) / w).toFixed(4));
+		}
+		function handle(e) {
+			var t = e.target;
+			if (!t || !t.closest) return;
+			var el = t.closest(SEL);
+			if (el) prep(el);
+			if (t.tagName === 'A') {
+				var kids = t.querySelectorAll(SEL);
+				for (var i = 0; i < kids.length; i++) prep(kids[i]);
+			}
+		}
+		document.addEventListener('mouseover', handle);
+		document.addEventListener('focusin', handle);
+	})();
+</script>
 
 </head>
 
@@ -131,10 +197,10 @@
 		<div class="row margin-top-40">
 			<div class="col-10 col-lg-10 col-xl-10 offset-lg-1 text-left">
 
-        <h3>Bio-ORACLE, data layers for distribution modelling</h3>
+        <h3>Ocean data layers across depths and time for biodiversity modelling</h3>
 
         <div class="margin-top-10">
-          <p class="font-family-secondary text-dark">Bio-ORACLE is a project aimed to provide high-resolution geophysical, biotic and environmental data for distribution modelling.</p>
+          <p class="font-family-secondary text-dark">Standardized data layers resolving ocean conditions from the surface to the deep sea, for present and future climates.</p>
         </div>
 
         <div class="margin-bottom-10">
@@ -191,40 +257,29 @@
       <div class="row" style="margin-top: 25px">
 			  <div class="col-12 col-lg-10 offset-lg-1 post-content text-justify">
           
-          <p><br /></p>
+          <p>Marine life is distributed in three dimensions, yet most of the environmental data used to study it describe only two: the sea surface and the seafloor. Between them lies the water column, the largest habitat on Earth, which remains largely absent from the data layers that inform biodiversity research and conservation.</p>
 
-<p>Understanding the relationship between marine species and their environment is key to biodiversity research and conservation. For years, terrestrial scientists have relied on WorldClim for high-resolution environmental data. Now, marine researchers have their equivalent: Bio-ORACLE.</p>
+<h5>The knowledge gap</h5>
+<p>Standardized data layers describing the physical, chemical and biological conditions of the global ocean underpin a broad range of research, from species distribution modelling to climate velocity, exposure assessments, climate refugia and conservation planning. Two limitations constrain their use. First, available layers collapse the ocean into two dimensions, leaving the conditions experienced by pelagic, mesopelagic and deep-sea organisms unresolved. Second, future projections are distributed exclusively as multi-model ensembles, averaging across <a href="https://pcmdi.llnl.gov/CMIP6/" target="_blank" rel="noopener">Earth System Models</a> and concealing the structural uncertainty that arises from how each model represents ocean physics and biogeochemistry. Together, these limitations misrepresent the environments marine organisms actually inhabit and understate the uncertainty of biodiversity projections.</p>
 
-<p>Originally launched in 2012, Bio-ORACLE provides crucial data on ecologically important ocean variables. Our latest update significantly expands this resource, incorporating:</p>
+<h5>Our approach</h5>
+<p>This project develops data layers that resolve the ocean across depths and time periods. Biologically relevant variables are delivered globally at 0.05° resolution, across fifteen depth levels from the sea surface to 5000 m, and along the seafloor for three benthic realms capturing the minimum, average and maximum depth within each cell. Layers describe present-day conditions (2010-2019) and decadal future conditions (2040-2049 and 2090-2099) under six <a href="https://www.ipcc.ch/report/ar6/wg1/" target="_blank" rel="noopener">Shared Socioeconomic Pathways</a>, from SSP1-1.9 to SSP5-8.5. Future projections are provided both as a multi-model ensemble and individually for each available Earth System Model, so that climate model uncertainty can be carried through to biodiversity assessments. The variables cover:</p>
 
-<ol>
-  <li>Future Climate Scenarios: The newest IPCC climate models, including Shared Socioeconomic Pathways, for long-term projections.<br /></li>
-  <li>Enhanced Data: New variables such as sea ice thickness, dissolved iron, phytoplankton, and light at the seafloor.<br /></li>
-  <li>Ocean Depths: Near-bottom data layers to model the rich biodiversity of deeper marine habitats. The importance of these additions is evident in the vast temperature differences between surface and bottom waters (sometimes exceeding 28°C!). We’ve rigorously tested our new data against quality-controlled sources, ensuring accuracy.</li>
-</ol>
+<p><i class="fas fa-angle-double-right"></i> Physical conditions: sea-water temperature, salinity, and eastward and northward velocity, from which current speed and direction are derived.<br />
+<i class="fas fa-angle-double-right"></i> Chemical conditions: dissolved oxygen, pH, nitrate, phosphate, silicate and dissolved iron.<br />
+<i class="fas fa-angle-double-right"></i> Biological conditions: chlorophyll-a and total phytoplankton.<br />
+<i class="fas fa-angle-double-right"></i> Surface conditions: mixed-layer depth, sea-ice concentration and sea-ice thickness.</p>
 
-<p><br /></p>
+<h5>The technological challenge</h5>
+<p>Earth System Models resolve the ocean on coarse grids with depth levels that differ among models. Bringing them onto a common high-resolution, depth-resolved grid without smoothing away steep vertical gradients, such as thermoclines, nutriclines and oxygen minimum zones, requires more than standard spatial interpolation. We developed a depth-constrained interpolation that preserves the vertical structure of the source fields. Applying it across a dozen variables, fifteen depth levels, three benthic realms, multiple models, six scenarios and three time periods generates a very large volume of data, processed through a fully automated workflow. Layers are distributed as GeoTIFF rasters, together with an <a href="https://www.r-project.org/" target="_blank" rel="noopener">R package</a> that supports their access and integration into modelling and analytical workflows.</p>
 
-<h5>Easy to Use</h5>
+<h5>Why it matters</h5>
+<p>Describing the ocean as organisms experience it opens new ground for marine biodiversity research and management:</p>
 
-<p>Our accompanying R and Python packages offer easy access, management, and integration of Bio-ORACLE data into your existing research workflows.</p>
-
-<div style="padding: 20px" class="border-radius-05 bg-gray font-family-secondary font-small text-dark">
-Data can be downloaded at <a target="_black" href="https://www.bio-oracle.org">bio-oracle.org</a> using the interactive download page, while R and Python packages are available at <a target="_black" href="https://github.com/bio-oracle">github.com/bio-oracle</a>.
-</div>
-
-<p><br /></p>
-
-<h5>Why This Matters</h5>
-
-<p>Bio-ORACLE is an indispensable tool for marine scientists, conservationists, and anyone interested in the ocean’s future. Use this powerful dataset in Species Distribution Modelling (SDM) to predict the distribution of species at the global scale, including non-­native species, address niche-­based questions and phylogeographic hypotheses, identify biodiversity hotspots and support the conservation and
-management of marine biodiversity. Moreover, the development of biologically meaningful variables for future climate change scenarios (e.g. dissolved oxygen, primary productivity and pH) allows more realistic estimates of the anthropogenic pressures that may lead to extinction and turnover of populations.</p>
-
-<p><br /></p>
-
-<h5>Rationale</h5>
-
-<p>Impacts of climate change on marine biodiversity are often projected with species distribution modelling using standardized data layers representing physical, chemical and biological conditions of the global ocean. Yet, the available data layers (1) have not been updated to incorporate data of the Sixth Phase of the Coupled Model Intercomparison Project (CMIP6), which comprise the Shared Socioeconomic Pathway (SSP) scenarios; (2) consider a limited number of Earth System Models (ESMs), and (3) miss important variables expected to influence future biodiversity distributions. These limitations might undermine biodiversity impact assessments, by failing to integrate them within the context of the most up-to-date climate change projections, raising the uncertainty in estimates and misinterpreting the exposure of biodiversity to extreme conditions.</p>
+<p><i class="fas fa-angle-double-right"></i> Modelling species distributions across surface, pelagic, mesopelagic, bathypelagic and epibenthic habitats with environmental conditions matched to where species live.<br />
+<i class="fas fa-angle-double-right"></i> Quantifying climate exposure, climate velocity and refugia in three dimensions, revealing where deeper waters may buffer or amplify change.<br />
+<i class="fas fa-angle-double-right"></i> Propagating Earth System Model uncertainty into biodiversity projections, rather than hiding it within ensemble means.<br />
+<i class="fas fa-angle-double-right"></i> Informing ocean conservation and management, from climate-smart marine protected area networks to the protection of biodiversity in the <a href="https://www.protectedplanet.net/en/thematic-areas/marine-protected-areas" target="_blank" rel="noopener">high seas</a>.</p>
 
 
         </div>

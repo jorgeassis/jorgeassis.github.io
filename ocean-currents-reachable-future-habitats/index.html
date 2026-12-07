@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+		<meta name="google-site-verification" content="bk_G_7OoYI8N9v856DPvFsz4-FtC0ahvjuZJXRyYHnU" />
+
+		<!-- SEO -->
+
+		
+			<title>Biodiversity Data Science | Ocean currents and the redistribution of marine life</title>
+			<meta property="og:title" content="Biodiversity Data Science | Ocean currents and the redistribution of marine life" />
+			<meta property="og:site_name" content="Biodiversity Data Science | Ocean currents and the redistribution of marine life" />
+			<meta property="twitter:title" content="Biodiversity Data Science | Ocean currents and the redistribution of marine life" />
+
+		
+
+		
+
+			<meta name="description" content="We combine climate projections with ocean current connectivity to reveal which future habitats marine species can actually reach.">
+			<meta property="og:description" content="We combine climate projections with ocean current connectivity to reveal which future habitats marine species can actually reach." />
+			<meta name="twitter:card" content="We combine climate projections with ocean current connectivity to reveal which future habitats marine species can actually reach." />
+
+		
+
+		<meta name="keywords" content="Biodiversity Data Science, Conservation Data Analysis, UN 2030 Sustainable Development, Marine Biodiversity Conservation, Environmental Data Science">
+		<meta name="author" content="Jorge Assis">
+
+		<meta name="generator" content="Jekyll v4.3.3" />
+		<meta property="og:locale" content="en_US" />
+
+		<meta property="og:type" content="https://www.biodiversitydatascience.com" />
+
+		<!-- End SEO -->
+
+		<!-- Favicon -->
+    	<link href="/assets/images/bears.png" rel="shortcut icon">
+
+		<!-- CSS -->
+		<link href="/assets/plugins/bootstrap/bootstrap.min.css" rel="stylesheet">
+		<link href="/assets/plugins/magnific-popup/magnific-popup.min.css" rel="stylesheet">
+		<link href="/assets/plugins/owl-carousel/owl.carousel.min.css" rel="stylesheet">
+		<link href="/assets/plugins/owl-carousel/owl.theme.default.min.css" rel="stylesheet">
+		<link href="/assets/plugins/justified-gallery/justified-gallery.min.css" rel="stylesheet">
+		<link href="/assets/plugins/sal/sal.min.css" rel="stylesheet">
+		<link href="/assets/css/main.css" rel="stylesheet">
+
+		<!-- Fonts/Icons -->
+		<link href="/assets/plugins/font-awesome/css/all.css" rel="stylesheet">
+		<link href="/assets/plugins/themify/themify-icons.min.css" rel="stylesheet">
+		<link href="/assets/plugins/simple-line-icons/css/simple-line-icons.css" rel="stylesheet">
+
+
+<!-- Hover effect shared across the site: linked images grow slightly (about 7.5 px), buttons a little less (about 5.6 px), and both gain a soft shadow -->
+<style>
+	.button,
+	a:not([href="#"]) > img,
+	a:not([href="#"]) > .bg-image,
+	a > .tag-tile {
+		position: relative;
+		transition: transform 0.11s ease-out, box-shadow 0.11s ease-out, background-color 0.14s ease-out, color 0.14s ease-out;
+	}
+
+	/* Linked images and tiles */
+	a:not([href="#"]):hover > img,
+	a:not([href="#"]):focus-visible > img,
+	a:not([href="#"]):hover > .bg-image,
+	a:not([href="#"]):focus-visible > .bg-image,
+	a:hover > .tag-tile,
+	a:focus-visible > .tag-tile {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.03));
+		box-shadow: 0 18px 40px -8px rgba(24, 27, 30, 0.35);
+	}
+
+	/* Buttons (smaller shadow to suit their size) */
+	.button:hover,
+	.button:focus-visible,
+	a:hover > .button,
+	a:focus-visible > .button {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.0375));
+		box-shadow: 0 8px 18px -6px rgba(24, 27, 30, 0.35);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.button, a > img, a > .bg-image, a > .tag-tile { transition: box-shadow 0.11s ease-out; }
+		.button:hover, .button:focus-visible, a:hover > .button, a:focus-visible > .button,
+		a:hover > img, a:focus-visible > img, a:hover > .bg-image, a:focus-visible > .bg-image,
+		a:hover > .tag-tile, a:focus-visible > .tag-tile { transform: none; }
+	}
+</style>
+
+<script>
+	// Size the zoom of each element so it grows by a fixed amount in width, whatever its size
+	(function () {
+		var SEL = '.button, a:not([href="#"]) > img, a:not([href="#"]) > .bg-image, a > .tag-tile';
+		var GROW = 7.5;          // linked images and tiles
+		var GROW_BUTTON = 5.625; // buttons (25% less)
+		function prep(el) {
+			var w = el.offsetWidth;
+			var g = el.classList.contains('button') ? GROW_BUTTON : GROW;
+			if (w > 0) el.style.setProperty('--lift-scale', ((w + g) / w).toFixed(4));
+		}
+		function handle(e) {
+			var t = e.target;
+			if (!t || !t.closest) return;
+			var el = t.closest(SEL);
+			if (el) prep(el);
+			if (t.tagName === 'A') {
+				var kids = t.querySelectorAll(SEL);
+				for (var i = 0; i < kids.length; i++) prep(kids[i]);
+			}
+		}
+		document.addEventListener('mouseover', handle);
+		document.addEventListener('focusin', handle);
+	})();
+</script>
+
+</head>
+
+
+	<body data-preloader="4">
+		<div class="wrapper">
+
+			<!-- Header // sticky -->
+
+			
+
+			<div class="header">
+
+				<div class="container margin-top-10">
+
+					<div class="logo">
+						<h4><a href="/">biodiversityDS</a><span style="color: #A22A2A">.</span></h4>
+					</div>
+
+					<div class="header-menu-wrapper">
+						<ul class="header-menu">
+							<li class="m-item">
+								<a class="m-link" href="/about/">About</a>
+							</li>
+							<li class="m-item">
+								<a class="m-link" href="/projects/">Projects</a>
+							</li>
+
+							<li class="m-item">
+								<a class="m-link" href="/publications/">Publications</a>
+							</li>
+
+							<li class="m-item">
+								<a class="m-link" href="/podcast/" >Podcast</a>
+							</li>
+
+							<li class="m-item">
+								<!-- <a class="m-link" href="/data-science-academy/">Data Science Academy</a> -->
+								<a class="m-link" href="#">Data Science Academy</a>
+								<ul class="m-dropdown">
+
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/code/">R and Python code</a></li>
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/courses/">Data science courses</a></li>
+
+									<hr>
+
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/bio-oracle-climate-layers-ecological-distribution-modelling/">Climate data</a></li>
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/biodiversity-data/">Biodiversity data</a></li>
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/global-estimates-ocean-current-connectivity/">Connectivity data</a></li>
+
+
+
+
+								</ul>
+							</li>
+						</ul>
+
+						<!-- Close Button -->
+						<button class="close-button">
+							<span></span>
+						</button>
+					</div>
+
+					<!-- Menu Toggle on Mobile -->
+					<button class="m-toggle">
+						<span></span>
+					</button>
+
+				</div>
+			</div>
+
+			<!-- end Header -->
+
+
+<div class="section">
+
+  	<div class="container">
+		<div class="row margin-top-40">
+			<div class="col-10 col-lg-10 col-xl-10 offset-lg-1 text-left">
+
+        <h3>Ocean currents and the redistribution of marine life</h3>
+
+        <div class="margin-top-10">
+          <p class="font-family-secondary text-dark">We combine climate projections with ocean current connectivity to reveal which future habitats marine species can actually reach.</p>
+        </div>
+
+        <div class="margin-bottom-10">
+
+         
+          <span style="margin-right: 7px" class="button button-xs button-font-2 button-yellow button-radius mt-4">
+            
+            scientific project
+            
+          </span>
+          
+
+          
+          
+          
+          
+          
+          
+			  	<a href="/tag/connectivity"><span style="margin-right: 7px" class="button button-xs button-font-2 button-yellow button-radius mt-4">connectivity</span></a>
+			    
+          
+          
+			  	<a href="/tag/climate-change"><span style="margin-right: 7px" class="button button-xs button-font-2 button-yellow button-radius mt-4">climate change</span></a>
+			    
+          
+          
+			  	<a href="/tag/biodiversity"><span style="margin-right: 7px" class="button button-xs button-font-2 button-yellow button-radius mt-4">biodiversity</span></a>
+			    
+          
+
+        </div>
+
+			</div>
+		</div>
+
+		<div class="row" style="margin-top: 30px">
+			<div class="col-12 col-lg-10 offset-lg-1">
+
+          <div class="bg-image box-shadow border-radius-05 margin-bottom-10" data-bg-src="/assets/images/posts/erick-morales-oyola-vHDLjO-iW8k-unsplash.jpg" style="height: 425px; background-position: center"></div>
+
+          <div class="margin-top-20">
+
+            
+            <p class="font-small">Picture credits: Erick Morales Oyola on unsplash</p>
+            
+
+            
+
+            
+
+          </div>
+
+        </div>
+      </div>
+
+      <div class="row" style="margin-top: 25px">
+			  <div class="col-12 col-lg-10 offset-lg-1 post-content text-justify">
+          
+          <p>A warming ocean is opening new suitable habitat for many species at higher latitudes and in deeper waters. Yet a habitat that becomes suitable is not necessarily a habitat that will be colonized. For most marine species, getting there depends on a journey shaped by ocean currents, and that journey is still missing from the maps we use to anticipate the future of marine biodiversity.</p>
+
+<h5>The knowledge gap</h5>
+<p>Species distribution models have become the standard tool to forecast how climate change will reshape marine biodiversity. They relate where species occur to the environmental conditions that define their ecological niche, and project those relationships onto <a href="https://www.ipcc.ch/report/ar6/wg1/" target="_blank" rel="noopener">future climate scenarios</a>. The outcome is a map of where conditions are expected to be favorable, not of where species will actually be. In the ocean, this distinction is critical. Most fishes, invertebrates and seaweeds move between populations only during brief pelagic phases, as eggs, larvae, spores or drifting fragments carried by currents for days to weeks. Whether a newly suitable coastline is colonized therefore depends on whether circulation links it to existing populations within that time window. Climate-only projections implicitly assume that species can reach any suitable area, an assumption that may inflate expected range expansions and conceal where species will be held back by oceanographic barriers.</p>
+
+<h5>Our approach</h5>
+<p>This project couples climate-driven habitat suitability with ocean-driven dispersal. Starting from present-day distributions, we trace how far propagules can travel given species-specific dispersal durations, using our standardized <a href="/global-estimates-ocean-current-connectivity/">global estimates of ocean current connectivity</a> derived from biophysical modelling. Every area projected to become suitable under future climate is then assigned to one of three classes:</p>
+
+<p><i class="fas fa-angle-double-right"></i> Directly reachable, when currents connect it to present-day populations within a single dispersal event.<br />
+<i class="fas fa-angle-double-right"></i> Reachable through stepping stones, when it can be colonized progressively through a chain of intermediate suitable habitats.<br />
+<i class="fas fa-angle-double-right"></i> Inaccessible, when no oceanographic pathway links it to present-day populations within the dispersal capacity of the species.</p>
+
+<p>Contrasting these dispersal-constrained projections with conventional climate-only projections reveals how much of the forecasted redistribution of marine life is physically achievable.</p>
+
+<h5>The technological challenge</h5>
+<p>Linking climate and circulation at global scale is computationally demanding. Connectivity must be resolved among millions of pairs of habitat cells, across dispersal durations ranging from hours to months, and then combined with distribution models for many species and multiple climate scenarios. Stepping-stone colonization adds a further layer of complexity, as it requires following dispersal across successive generations rather than single events. We tackle this by treating the ocean as a directed network, where habitat cells are nodes and current-driven transport defines the links, so that reachability can be computed efficiently for any species, region or emission scenario within a fully automated workflow.</p>
+
+<h5>What we expect to deliver</h5>
+<p>The project will produce dispersal-constrained projections of future distributions across taxa with contrasting dispersal strategies and under multiple greenhouse gas emission scenarios. These projections will separate environmentally suitable habitat from physically accessible habitat, pinpoint the oceanographic barriers most likely to halt range shifts, and quantify the gap between the redistribution predicted by climate alone and the redistribution the ocean actually allows.</p>
+
+<h5>Why it matters</h5>
+<p>Knowing where species can arrive, and not only where conditions will suit them, changes how we plan for a warming ocean:</p>
+
+<p><i class="fas fa-angle-double-right"></i> Designing climate-smart networks of <a href="https://www.protectedplanet.net/en/thematic-areas/marine-protected-areas" target="_blank" rel="noopener">marine protected areas</a> that safeguard the stepping stones species will need to track their climatic niche.<br />
+<i class="fas fa-angle-double-right"></i> Identifying populations at risk of becoming trapped as conditions deteriorate, where range contractions are unlikely to be compensated by expansions elsewhere.<br />
+<i class="fas fa-angle-double-right"></i> Anticipating where non-indigenous species may establish once climate and currents align, supporting early detection and management.<br />
+<i class="fas fa-angle-double-right"></i> Delivering more realistic biodiversity projections for global assessments and for the targets of the <a href="https://www.cbd.int/gbf" target="_blank" rel="noopener">Kunming-Montreal Global Biodiversity Framework</a>.</p>
+
+
+        </div>
+      </div>
+
+      
+
+
+    
+    
+
+    
+
+    	<div class="container">
+		<div class="row margin-top-50">
+			<div class="col-12 col-lg-12 col-xl-12 text-center">
+
+				<hr>
+				
+			</div>
+		</div>
+	</div>
+
+    <div class="container">
+      <div class="row margin-top-40">
+        <div class="col-12 col-lg-12 col-xl-12 text-center">
+
+        <h3>Related publications</h3>
+				<p class="font-family-primary margin-top-10">Recent related publications in the scope of connectivity</p>
+
+        </div>
+
+        
+        
+         
+
+				<div class="col-12 col-md-4" style="margin-bottom: 50px;">
+          <a href="/ocean-currents-restricting-future-range-expansions/">
+
+            <div class="bg-image box-shadow border-radius-05" data-bg-src="/assets/images/posts/photo-1593984002507-b8ec91e6f62f.avif" style="height: 250px; background-position: center">
+            </div>
+
+          </a>
+          <div class="mt-3">
+            <h5 class="mt-1"><a href="/ocean-currents-restricting-future-range-expansions/">Ocean currents restrict future range expansions</a></h5>
+            <p class="mt-2">Ocean currents create strong dispersal barriers, restricting future range expansions of critical marine forest species by ...</p>
+          </div>
+        </div>
+
+           
+
+				<div class="col-12 col-md-4" style="margin-bottom: 50px;">
+          <a href="/ocean-transport-vertical-mixing-macroalgae-deep-ocean-carbon-sinks/">
+
+            <div class="bg-image box-shadow border-radius-05" data-bg-src="/assets/images/posts/sylvain-cleymans-V-biVQBCL6g-unsplash.jpg" style="height: 250px; background-position: center">
+            </div>
+
+          </a>
+          <div class="mt-3">
+            <h5 class="mt-1"><a href="/ocean-transport-vertical-mixing-macroalgae-deep-ocean-carbon-sinks/">Ocean currents connecting macroalgae to deep carbon sinks</a></h5>
+            <p class="mt-2">Greenland's floating seaweed mats travel via surface currents to deep ocean sinks, where winter mixing forces them to sink...</p>
+          </div>
+        </div>
+
+           
+
+				<div class="col-12 col-md-4" style="margin-bottom: 50px;">
+          <a href="/role-ocean-currents-marine-forests-differentiation/">
+
+            <div class="bg-image box-shadow border-radius-05" data-bg-src="/assets/images/posts/francisco-kemeny-tBQkEB4Njas-unsplash.jpg" style="height: 250px; background-position: center">
+            </div>
+
+          </a>
+          <div class="mt-3">
+            <h5 class="mt-1"><a href="/role-ocean-currents-marine-forests-differentiation/">Ocean currents shape genetic differentiation of marine forests</a></h5>
+            <p class="mt-2">Oceanographic connectivity driven by water transport plays a crucial role in shaping the genetic makeup of marine forests ...</p>
+          </div>
+        </div>
+
+          
+
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row margin-top-30">
+        <div class="col-12 col-lg-12 col-xl-12 text-center">
+
+          <a class="button button-sm button-font-2 button-yellow button-radius mt-3" href="/publications">Explore all publications</a>
+
+        </div>
+      </div>
+    </div>
+
+    
+
+</div>
+
+
+
+	<!-- Google Analytics -->
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-4HVK8ZJMY6"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'G-4HVK8ZJMY6');
+	</script>
+	<!-- End Google Analytics -->
+
+
+	<!-- Footer -->
+	<div class="section" style="margin-top: -60px">
+
+		<div class="container">
+			<div class="row">
+				<div class="col-12 col-lg-12 col-xl-12 text-center">
+
+					<hr>
+					
+				</div>
+			</div>
+
+			<div class="row margin-top-40">
+				<div class="col-3">
+
+					<h5>biodiversityDS<span style="color: #A22A2A">.</span></h5>
+					Centre of Marine Sciences<br>
+					Faro, Portugal
+				</div>
+				<div class="col-3">
+
+					<h5>Team</h5>
+					<a href="/about">About</a><br>
+					<a href="/our-team">Who we are</a><br>
+					<a href="/our-team#opportunities">Opportunities</a><br>
+					</p>
+
+				</div>
+				<div class="col-3">
+
+					<p>
+					<h5>Outreach</h5>
+					<a href="/publications">Publications</a><br>
+					<a href="/podcast">Podcast</a><br>
+					<a href="/code">R and Python code</a><br>
+					<a href="/bio-oracle-climate-layers-ecological-distribution-modelling/">Climate data</a><br>
+					<a href="/biodiversity-data">Biodiversity data</a><br>
+					</p>
+					
+				</div>				
+				<div class="col-3">
+
+					<h5>Connect with us</h5>			
+					<a href="/contact">Send an email</a><br>
+					<a href="https://bsky.app/profile/biodiversityds.bsky.social" target="_blank">Follow on Bluesky</a><br>
+					<a href="https://x.com/jorgemfassis" target="_blank">Follow on X</a>
+
+					
+
+					</p>
+
+				</div>
+
+			</div>
+		</div>
+
+	</div>
+
+<!-- end wrapper of header -->
+
+<div class="scrolltotop">
+  <a class="button-circle button-circle-md button-circle-dark" href="#">
+    <i class="fa fa-angle-up"></i>
+  </a>
+</div>
+
+<!-- JAVASCRIPTS -->
+<script src="/assets/plugins/jquery.min.js"></script>
+<script src="/assets/plugins/plugins.js"></script>
+<script src="/assets/js/functions.js"></script>
+</body>
+</html>
+
