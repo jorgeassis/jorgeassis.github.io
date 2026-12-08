@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+		<meta name="google-site-verification" content="bk_G_7OoYI8N9v856DPvFsz4-FtC0ahvjuZJXRyYHnU" />
+
+		<!-- SEO -->
+		<title>Biodiversity Data Science | Global biogeography of marine sponges under climate change</title>
+		<meta name="description" content="A first global baseline of demosponge biodiversity, and an assessment of how climate change may reshape sponge assemblages by the end of the century.">
+		<link rel="canonical" href="https://www.biodiversitydatascience.com/global-biogeography-marine-sponges-climate-change/">
+		<meta property="og:site_name" content="Biodiversity Data Science" />
+		<meta property="og:title" content="Biodiversity Data Science | Global biogeography of marine sponges under climate change" />
+		<meta property="og:description" content="A first global baseline of demosponge biodiversity, and an assessment of how climate change may reshape sponge assemblages by the end of the century." />
+		<meta property="og:url" content="https://www.biodiversitydatascience.com/global-biogeography-marine-sponges-climate-change/" />
+		<meta property="og:type" content="article" />
+		<meta property="og:image" content="https://www.biodiversitydatascience.com/assets/images/posts/27094924625_e4ce9a408d_o.jpg" />
+		<meta property="og:locale" content="en_US" />
+		<meta property="article:published_time" content="2026-12-08T02:20:00+00:00" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:site" content="@jorgemfassis" />
+		<meta name="twitter:title" content="Biodiversity Data Science | Global biogeography of marine sponges under climate change" />
+		<meta name="twitter:description" content="A first global baseline of demosponge biodiversity, and an assessment of how climate change may reshape sponge assemblages by the end of the century." />
+		<meta name="twitter:image" content="https://www.biodiversitydatascience.com/assets/images/posts/27094924625_e4ce9a408d_o.jpg" />
+		<meta name="keywords" content="Biodiversity Data Science, Conservation Data Analysis, UN 2030 Sustainable Development, Marine Biodiversity Conservation, Environmental Data Science">
+		<meta name="author" content="Jorge Assis">
+		<meta name="generator" content="Jekyll v4.3.3" />
+		<link rel="alternate" type="application/rss+xml" title="Biodiversity Data Science" href="https://www.biodiversitydatascience.com/feed.xml">
+		
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ResearchProject",
+  "name": "Global biogeography of marine sponges under climate change",
+  "description": "A first global baseline of demosponge biodiversity, and an assessment of how climate change may reshape sponge assemblages by the end of the century.",
+  "url": "https://www.biodiversitydatascience.com/global-biogeography-marine-sponges-climate-change/",
+  "image": "https://www.biodiversitydatascience.com/assets/images/posts/27094924625_e4ce9a408d_o.jpg",
+  "parentOrganization": { "@id": "https://www.biodiversitydatascience.com/#organization" },
+  "keywords": ["macroecology","climate change","machine learning","biodiversity"],
+  "mainEntityOfPage": "https://www.biodiversitydatascience.com/global-biogeography-marine-sponges-climate-change/"
+}
+</script>
+		<!-- End SEO -->
+
+		<!-- Favicon -->
+    	<link href="/assets/images/bears.png" rel="shortcut icon">
+
+		<!-- CSS -->
+		<link href="/assets/plugins/bootstrap/bootstrap.min.css" rel="stylesheet">
+		<link href="/assets/plugins/magnific-popup/magnific-popup.min.css" rel="stylesheet">
+		<link href="/assets/plugins/owl-carousel/owl.carousel.min.css" rel="stylesheet">
+		<link href="/assets/plugins/owl-carousel/owl.theme.default.min.css" rel="stylesheet">
+		<link href="/assets/plugins/justified-gallery/justified-gallery.min.css" rel="stylesheet">
+		<link href="/assets/plugins/sal/sal.min.css" rel="stylesheet">
+		<link href="/assets/css/main.css" rel="stylesheet">
+
+		<!-- Fonts/Icons -->
+		<link href="/assets/plugins/font-awesome/css/all.css" rel="stylesheet">
+		<link href="/assets/plugins/themify/themify-icons.min.css" rel="stylesheet">
+		<link href="/assets/plugins/simple-line-icons/css/simple-line-icons.css" rel="stylesheet">
+
+
+<!-- Hover effect shared across the site: linked images grow slightly (about 7.5 px), buttons a little less (about 4.2 px), and both gain a soft shadow -->
+<style>
+	.button,
+	a:not([href="#"]) > img,
+	a:not([href="#"]) > .bg-image,
+	a > .tag-tile {
+		position: relative;
+		transition: transform 0.11s ease-out, box-shadow 0.11s ease-out, background-color 0.14s ease-out, color 0.14s ease-out;
+	}
+
+	/* Linked images and tiles */
+	a:not([href="#"]):hover > img,
+	a:not([href="#"]):focus-visible > img,
+	a:not([href="#"]):hover > .bg-image,
+	a:not([href="#"]):focus-visible > .bg-image,
+	a:hover > .tag-tile,
+	a:focus-visible > .tag-tile {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.03));
+		box-shadow: 0 18px 40px -8px rgba(24, 27, 30, 0.35);
+	}
+
+	/* Buttons (smaller shadow to suit their size) */
+	.button:hover,
+	.button:focus-visible,
+	a:hover > .button,
+	a:focus-visible > .button {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.028));
+		box-shadow: 0 8px 18px -6px rgba(24, 27, 30, 0.35);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.button, a > img, a > .bg-image, a > .tag-tile { transition: box-shadow 0.11s ease-out; }
+		.button:hover, .button:focus-visible, a:hover > .button, a:focus-visible > .button,
+		a:hover > img, a:focus-visible > img, a:hover > .bg-image, a:focus-visible > .bg-image,
+		a:hover > .tag-tile, a:focus-visible > .tag-tile { transform: none; }
+	}
+	/* Main menu items (except Data Science Academy): rounded box on hover, like the dropdown items */
+	@media (min-width: 992px) {
+		.header-menu .m-link.m-link-box { position: relative; z-index: 0; }
+		.header-menu .m-link.m-link-box::before {
+			content: "";
+			position: absolute;
+			left: -12px;
+			right: -12px;
+			top: 50%;
+			height: 36px;
+			transform: translateY(-50%);
+			background: #e8ecf1;
+			border-radius: 0.375em;
+			opacity: 0;
+			transition: opacity 0.14s ease-out;
+			z-index: -1;
+		}
+		.header-menu .m-link.m-link-box:hover::before,
+		.header-menu .m-link.m-link-box:focus-visible::before { opacity: 1; }
+	}
+</style>
+
+<script>
+	// Size the zoom of each element so it grows by a fixed amount in width, whatever its size
+	(function () {
+		var SEL = '.button, a:not([href="#"]) > img, a:not([href="#"]) > .bg-image, a > .tag-tile';
+		var GROW = 7.5;          // linked images and tiles
+		var GROW_BUTTON = 4.22;  // buttons
+		function prep(el) {
+			var w = el.offsetWidth;
+			var g = el.classList.contains('button') ? GROW_BUTTON : GROW;
+			if (w > 0) el.style.setProperty('--lift-scale', ((w + g) / w).toFixed(4));
+		}
+		function handle(e) {
+			var t = e.target;
+			if (!t || !t.closest) return;
+			var el = t.closest(SEL);
+			if (el) prep(el);
+			if (t.tagName === 'A') {
+				var kids = t.querySelectorAll(SEL);
+				for (var i = 0; i < kids.length; i++) prep(kids[i]);
+			}
+		}
+		document.addEventListener('mouseover', handle);
+		document.addEventListener('focusin', handle);
+	})();
+</script>
+
+</head>
+
+
+	<body data-preloader="4">
+		<div class="wrapper">
+
+			<!-- Header // sticky -->
+
+			
+
+			<div class="header">
+
+				<div class="container margin-top-10">
+
+					<div class="logo">
+						<h4><a href="/">biodiversityDS</a><span style="color: #A22A2A">.</span></h4>
+					</div>
+
+					<div class="header-menu-wrapper">
+						<ul class="header-menu">
+							<li class="m-item">
+								<a class="m-link m-link-box" href="/about/">About</a>
+							</li>
+							<li class="m-item">
+								<a class="m-link m-link-box" href="/services/">Services</a>
+							</li>
+							<li class="m-item">
+								<a class="m-link m-link-box" href="/projects/">Projects</a>
+							</li>
+
+							<li class="m-item">
+								<a class="m-link m-link-box" href="/publications/">Publications</a>
+							</li>
+
+							<li class="m-item">
+								<a class="m-link m-link-box" href="/podcast/" >Podcast</a>
+							</li>
+
+							<li class="m-item">
+								<!-- <a class="m-link" href="/data-science-academy/">Data Science Academy</a> -->
+								<a class="m-link" href="#">Data Science Academy</a>
+								<ul class="m-dropdown">
+
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/code/">R and Python code</a></li>
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/courses/">Data science courses</a></li>
+
+									<hr>
+
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/bio-oracle-climate-layers-ecological-distribution-modelling/">Climate data</a></li>
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/biodiversity-data/">Biodiversity data</a></li>
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/global-estimates-ocean-current-connectivity/">Connectivity data</a></li>
+
+
+
+
+								</ul>
+							</li>
+						</ul>
+
+						<!-- Close Button -->
+						<button class="close-button">
+							<span></span>
+						</button>
+					</div>
+
+					<!-- Menu Toggle on Mobile -->
+					<button class="m-toggle">
+						<span></span>
+					</button>
+
+				</div>
+			</div>
+
+			<!-- end Header -->
+
+
+<div class="section">
+
+  	<div class="container">
+		<div class="row margin-top-40">
+			<div class="col-10 col-lg-10 col-xl-10 offset-lg-1 text-left">
+
+        <h3>Global biogeography of marine sponges under climate change</h3>
+
+        <div class="margin-top-10">
+          <p class="font-family-secondary text-dark">A first global baseline of demosponge biodiversity, and an assessment of how climate change may reshape sponge assemblages by the end of the century.</p>
+        </div>
+
+        <div class="margin-bottom-10">
+
+         
+          <span style="margin-right: 7px" class="button button-xs button-font-2 button-yellow button-radius mt-4">
+            
+            scientific project
+            
+          </span>
+          
+
+          
+          
+          
+          
+          
+          
+			  	<a href="/tag/macroecology"><span style="margin-right: 7px" class="button button-xs button-font-2 button-yellow button-radius mt-4">macroecology</span></a>
+			    
+          
+          
+			  	<a href="/tag/climate-change"><span style="margin-right: 7px" class="button button-xs button-font-2 button-yellow button-radius mt-4">climate change</span></a>
+			    
+          
+          
+			  	<a href="/tag/machine-learning"><span style="margin-right: 7px" class="button button-xs button-font-2 button-yellow button-radius mt-4">machine learning</span></a>
+			    
+          
+          
+			  	<a href="/tag/biodiversity"><span style="margin-right: 7px" class="button button-xs button-font-2 button-yellow button-radius mt-4">biodiversity</span></a>
+			    
+          
+
+        </div>
+
+			</div>
+		</div>
+
+		<div class="row" style="margin-top: 30px">
+			<div class="col-12 col-lg-10 offset-lg-1">
+
+          <div class="bg-image box-shadow border-radius-05 margin-bottom-10" data-bg-src="/assets/images/posts/27094924625_e4ce9a408d_o.jpg" style="height: 425px; background-position: center"></div>
+
+          <div class="margin-top-20">
+
+            
+            <p class="font-small">Picture credits: Flickr</p>
+            
+
+            
+
+            
+
+          </div>
+
+        </div>
+      </div>
+
+      <div class="row" style="margin-top: 25px">
+			  <div class="col-12 col-lg-10 offset-lg-1 post-content text-justify">
+          
+          <p>Sponges have filtered the ocean for more than 500 million years. From the intertidal to the abyss, they build three-dimensional habitats that shelter a wealth of other species and pump pelagic production into benthic food webs. Yet for one of the oldest and most widespread groups of animals on Earth, we still lack a global picture of where its diversity lies, and of how a changing climate will rearrange it.</p>
+
+<h5>The knowledge gap</h5>
+<p>Knowledge of sponge biodiversity remains fragmented across regions, depth ranges and a few well-studied species, and the only global estimate of the phylum relies on historical records that are increasingly outdated. At the same time, sponges are already responding to climate change, with poleward range shifts on temperate reefs and mass mortalities in shallow waters pushing attention towards deeper refugia. Without a resolved global baseline, such shifts can be neither attributed nor anticipated. This gap matters for policy: sponge grounds are recognised as Vulnerable Marine Ecosystems, and the 30x30 target of the <a href="https://www.cbd.int/gbf" target="_blank" rel="noopener">Global Biodiversity Framework</a> and the new high-seas treaty both depend on knowing where benthic foundation species occur.</p>
+
+<h5>Our approach</h5>
+<p>We model the global distribution of demosponges, the class that holds around 83% of all sponge species, using our <a href="/dataset-marine-sponges-distribution-records/">curated global dataset of demosponge occurrence records</a>, standardised against the <a href="https://www.marinespecies.org/" target="_blank" rel="noopener">World Register of Marine Species</a> and filtered with expert knowledge. Distributions are related to biologically meaningful predictors, from thermal limits, oxygen and pH to silicate, food supply, currents and seafloor complexity, and projected to the end of the century under a moderate (SSP2-4.5) and a high-emission (SSP3-7.0) scenario. Stacking the projections reveals:</p>
+
+<p><i class="fas fa-angle-double-right"></i> Global patterns of demosponge species richness and the biogeographic regions that structure them.<br />
+<i class="fas fa-angle-double-right"></i> Endemism within each bioregion.<br />
+<i class="fas fa-angle-double-right"></i> Projected gains, losses and community turnover under climate change.</p>
+
+<h5>The technological challenge</h5>
+<p>Marine occurrence data are sparse, biased and lack true absences, and sponges are no exception. We address this with an ensemble of three machine learning algorithms (boosted regression trees, adaptive boosting and extreme gradient boosting), tuned with environmental block cross-validation and constrained to biologically realistic responses so that projections remain reliable under novel future conditions. Pseudo-absences are drawn within an area each species can realistically reach, informed by larval dispersal simulated with <a href="/global-estimates-ocean-current-connectivity/">ocean current connectivity</a>, and future ranges are limited to the same dispersal envelope. Repeating this for every species across ten bootstrap iterations requires an automated, high-throughput modelling pipeline.</p>
+
+<h5>What we expect to deliver</h5>
+<p>The project will provide the first global baseline of demosponge biodiversity, a map of its biogeographic regions and hotspots of richness and endemism, and a spatially explicit assessment of where sponge assemblages are most vulnerable to projected climate change.</p>
+
+<h5>Why it matters</h5>
+<p>A global baseline turns sponges from an overlooked group into one that can be planned for:</p>
+
+<p><i class="fas fa-angle-double-right"></i> Identifying sponge biodiversity hotspots as candidate areas for protection under the 30x30 target.<br />
+<i class="fas fa-angle-double-right"></i> Informing the identification and management of Vulnerable Marine Ecosystems, including in the high seas.<br />
+<i class="fas fa-angle-double-right"></i> Anticipating where climate-driven losses and turnover may erode benthic habitats and the species they support.</p>
+
+
+        </div>
+      </div>
+
+      
+
+
+    
+    
+
+    
+
+    	<div class="container">
+		<div class="row margin-top-50">
+			<div class="col-12 col-lg-12 col-xl-12 text-center">
+
+				<hr>
+				
+			</div>
+		</div>
+	</div>
+
+    <div class="container">
+      <div class="row margin-top-40">
+        <div class="col-12 col-lg-12 col-xl-12 text-center">
+
+        <h3>Related publications</h3>
+				<p class="font-family-primary margin-top-10">Recent related publications in the scope of macroecology</p>
+
+        </div>
+
+        
+        
+         
+
+				<div class="col-12 col-md-4" style="margin-bottom: 50px;">
+          <a href="/global-map-genetic-diversity-marine-forests/">
+
+            <div class="bg-image box-shadow border-radius-05" data-bg-src="/assets/images/posts/anton-lammert-yy2ladic1Ko-unsplash.jpg" style="height: 250px; background-position: center">
+            </div>
+
+          </a>
+          <div class="mt-3">
+            <h5 class="mt-1"><a href="/global-map-genetic-diversity-marine-forests/">Global map of genetic diversity of marine forests</a></h5>
+            <p class="mt-2">Past climate conditions are main drivers shaping the genetic diversity of global marine forests, providing key conservatio...</p>
+          </div>
+        </div>
+
+           
+
+				<div class="col-12 col-md-4" style="margin-bottom: 50px;">
+          <a href="/trophic-convergence-marine-vertebrate-communities/">
+
+            <div class="bg-image box-shadow border-radius-05" data-bg-src="/assets/images/posts/lance-anderson-G2SDLsJp3rg-unsplash.jpg" style="height: 250px; background-position: center">
+            </div>
+
+          </a>
+          <div class="mt-3">
+            <h5 class="mt-1"><a href="/trophic-convergence-marine-vertebrate-communities/">Trophic convergence of marine vertebrate communities</a></h5>
+            <p class="mt-2">Marine life across the globe organizes into 6 functionally similar trophic communities, driven by temperature and depth.</p>
+          </div>
+        </div>
+
+           
+
+				<div class="col-12 col-md-4" style="margin-bottom: 50px;">
+          <a href="/drivers-hazardous-Portuguese-man-war-blooms/">
+
+            <div class="bg-image box-shadow border-radius-05" data-bg-src="/assets/images/posts/pexels-lux-werk-2148504350-30375016.jpg" style="height: 250px; background-position: center">
+            </div>
+
+          </a>
+          <div class="mt-3">
+            <h5 class="mt-1"><a href="/drivers-hazardous-Portuguese-man-war-blooms/">Drivers for hazardous Portuguese man o' war blooms</a></h5>
+            <p class="mt-2">Data science reveals region-specific drivers for hazardous Portuguese man o' war blooms</p>
+          </div>
+        </div>
+
+          
+
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row margin-top-30">
+        <div class="col-12 col-lg-12 col-xl-12 text-center">
+
+          <a class="button button-sm button-font-2 button-yellow button-radius mt-3" href="/publications">Explore all publications</a>
+
+        </div>
+      </div>
+    </div>
+
+    
+
+</div>
+
+
+
+	<!-- Google Analytics -->
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-4HVK8ZJMY6"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'G-4HVK8ZJMY6');
+	</script>
+	<!-- End Google Analytics -->
+
+
+	<!-- Footer -->
+	<div class="section" style="margin-top: -60px">
+
+		<div class="container">
+			<div class="row">
+				<div class="col-12 col-lg-12 col-xl-12 text-center">
+
+					<hr>
+					
+				</div>
+			</div>
+
+			<div class="row margin-top-40">
+				<div class="col-3">
+
+					<h5>biodiversityDS<span style="color: #A22A2A">.</span></h5>
+					Centre of Marine Sciences<br>
+					Faro, Portugal
+				</div>
+				<div class="col-3">
+
+					<h5>Team</h5>
+					<a href="/about">About</a><br>
+					<a href="/services/">Services</a><br>
+					<a href="/our-team">Who we are</a><br>
+					<a href="/our-team#opportunities">Opportunities</a><br>
+					</p>
+
+				</div>
+				<div class="col-3">
+
+					<p>
+					<h5>Outreach</h5>
+					<a href="/publications">Publications</a><br>
+					<a href="/podcast">Podcast</a><br>
+					<a href="/code">R and Python code</a><br>
+					<a href="/bio-oracle-climate-layers-ecological-distribution-modelling/">Climate data</a><br>
+					<a href="/biodiversity-data">Biodiversity data</a><br>
+					</p>
+					
+				</div>				
+				<div class="col-3">
+
+					<h5>Connect with us</h5>			
+					<a href="/contact">Send an email</a><br>
+					<a href="https://bsky.app/profile/biodiversityds.bsky.social" target="_blank">Follow on Bluesky</a><br>
+					<a href="https://x.com/jorgemfassis" target="_blank">Follow on X</a>
+
+					
+
+					</p>
+
+				</div>
+
+			</div>
+		</div>
+
+	</div>
+
+<!-- end wrapper of header -->
+
+<div class="scrolltotop">
+  <a class="button-circle button-circle-md button-circle-dark" href="#">
+    <i class="fa fa-angle-up"></i>
+  </a>
+</div>
+
+<!-- JAVASCRIPTS -->
+<script src="/assets/plugins/jquery.min.js"></script>
+<script src="/assets/plugins/plugins.js"></script>
+<script src="/assets/js/functions.js"></script>
+</body>
+</html>
+
