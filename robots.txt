@@ -1,4 +1,15 @@
+# robots.txt for https://www.biodiversitydatascience.com
+# Built by Jekyll from robots.txt in the site source.
+
 User-agent: *
 Allow: /
+
+# Technical files that are not pages
+Disallow: /assets/php/
+Disallow: /404.html
+Disallow: /README.md
+
+# Note: archived pages are hidden with a "noindex" tag instead of being blocked here,
+# because search engines must be able to crawl a page to see its noindex tag.
 
 Sitemap: https://www.biodiversitydatascience.com/sitemap.xml
