@@ -212,12 +212,10 @@
 <style>
 	.svc-hero h1 { font-size: 2.4em; }
 
-	/* Overview tiles, in the colours of the home page blocks */
+	/* Overview tiles */
 	.svc-nav-col > a { display: block; height: 100%; }
-	.svc-tile { display: flex; align-items: flex-end; height: 100%; min-height: 150px; padding: 18px 20px; border-radius: 0.5em; }
-	.svc-tile .svc-tile-title { font-family: "Poppins", sans-serif; font-weight: 600; font-size: 1.25em; line-height: 1.3; letter-spacing: -0.2px; }
-	.svc-tile.bg-purple .svc-tile-title { color: #fff; }
-	.svc-tile.bg-yellow .svc-tile-title { color: #141618; }
+	.svc-tile { display: flex; align-items: flex-end; height: 100%; min-height: 150px; padding: 18px 20px; border-radius: 0.5em; background: #fff; }
+	.svc-tile .svc-tile-title { font-family: "Poppins", sans-serif; font-weight: 600; font-size: 1.25em; line-height: 1.3; letter-spacing: -0.2px; color: #141618; }
 
 	.svc-section { scroll-margin-top: 110px; }
 	.svc-section h2 { font-size: 1.7em; margin: 0; }
@@ -252,80 +250,69 @@
 
 	<!-- Overview tiles -->
 	<div class="container svc-section" id="services-overview">
-		<div class="row margin-top-60">
-			<div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+		<div class="row margin-top-60"><div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
 				<a href="#ocean-climate">
-					<div class="tag-tile svc-tile box-shadow bg-purple">
+					<div class="tag-tile svc-tile box-shadow">
 						<div class="svc-tile-title">Ocean climate analyses</div>
 					</div>
 				</a>
-			</div>
-			<div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="80">
+			</div><div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="80">
 				<a href="#biodiversity-data">
-					<div class="tag-tile svc-tile box-shadow bg-yellow">
+					<div class="tag-tile svc-tile box-shadow">
 						<div class="svc-tile-title">Biodiversity data</div>
 					</div>
 				</a>
-			</div>
-			<div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="160">
+			</div><div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="160">
 				<a href="#species-distribution-modelling">
-					<div class="tag-tile svc-tile box-shadow bg-purple">
+					<div class="tag-tile svc-tile box-shadow">
 						<div class="svc-tile-title">Species distribution modelling and climate projections</div>
 					</div>
 				</a>
-			</div>
-			<div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="240">
+			</div><div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="240">
 				<a href="#earth-observation-ai">
-					<div class="tag-tile svc-tile box-shadow bg-yellow">
+					<div class="tag-tile svc-tile box-shadow">
 						<div class="svc-tile-title">Earth observation, AI and digital twins</div>
 					</div>
 				</a>
-			</div>
-			<div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+			</div><div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
 				<a href="#marine-spatial-planning">
-					<div class="tag-tile svc-tile box-shadow bg-yellow">
+					<div class="tag-tile svc-tile box-shadow">
 						<div class="svc-tile-title">Marine spatial planning and conservation prioritisation</div>
 					</div>
 				</a>
-			</div>
-			<div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="80">
+			</div><div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="80">
 				<a href="#blue-carbon">
-					<div class="tag-tile svc-tile box-shadow bg-purple">
+					<div class="tag-tile svc-tile box-shadow">
 						<div class="svc-tile-title">Blue carbon and ecosystem services</div>
 					</div>
 				</a>
-			</div>
-			<div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="160">
+			</div><div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="160">
 				<a href="#genetic-diversity">
-					<div class="tag-tile svc-tile box-shadow bg-yellow">
+					<div class="tag-tile svc-tile box-shadow">
 						<div class="svc-tile-title">Genetic diversity analytics</div>
 					</div>
 				</a>
-			</div>
-			<div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="240">
+			</div><div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="240">
 				<a href="#food-webs">
-					<div class="tag-tile svc-tile box-shadow bg-purple">
+					<div class="tag-tile svc-tile box-shadow">
 						<div class="svc-tile-title">Ecological networks and food webs</div>
 					</div>
 				</a>
-			</div>
-			<div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+			</div><div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
 				<a href="#invasive-species">
-					<div class="tag-tile svc-tile box-shadow bg-purple">
+					<div class="tag-tile svc-tile box-shadow">
 						<div class="svc-tile-title">Invasive and bloom species risk</div>
 					</div>
 				</a>
-			</div>
-			<div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="80">
+			</div><div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="80">
 				<a href="#fisheries-agriculture-forestry">
-					<div class="tag-tile svc-tile box-shadow bg-yellow">
+					<div class="tag-tile svc-tile box-shadow">
 						<div class="svc-tile-title">Fisheries, agriculture and forestry under climate change</div>
 					</div>
 				</a>
-			</div>
-			<div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="160">
+			</div><div class="col-6 col-md-4 col-lg-3 margin-bottom-30 svc-nav-col" data-sal="slide-up" data-sal-duration="600" data-sal-delay="160">
 				<a href="#high-performance-computing">
-					<div class="tag-tile svc-tile box-shadow bg-purple">
+					<div class="tag-tile svc-tile box-shadow">
 						<div class="svc-tile-title">High-performance computing and research infrastructure</div>
 					</div>
 				</a>
@@ -891,27 +878,6 @@
 	</div>
 
 </div>
-
-<script>
-	// Give the overview tiles random purple or yellow, avoiding the colour of the tile to the left (and above, where possible)
-	(function () {
-		var COLOURS = ['purple', 'yellow'];
-		var tiles = document.querySelectorAll('.svc-tile');
-		if (!tiles.length) return;
-		var cols = Math.max(1, Math.round(tiles[0].closest('.row').offsetWidth / tiles[0].closest('.svc-nav-col').offsetWidth));
-		var picked = [];
-		for (var i = 0; i < tiles.length; i++) {
-			var options = COLOURS.filter(function (c) {
-				return !(i % cols > 0 && picked[i - 1] === c) && !(i >= cols && picked[i - cols] === c);
-			});
-			if (!options.length) options = COLOURS.filter(function (c) { return !(i % cols > 0 && picked[i - 1] === c); });
-			var c = options[Math.floor(Math.random() * options.length)] || COLOURS[i % 2];
-			picked.push(c);
-			['purple', 'yellow', 'pink'].forEach(function (k) { tiles[i].classList.remove('bg-' + k); });
-			tiles[i].classList.add('bg-' + c);
-		}
-	})();
-</script>
 
 <script type="application/ld+json">
 {
