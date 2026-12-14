@@ -62,7 +62,8 @@ else if (body.attr("data-preloader") === "4") {
   2. Scroll Animations
 ===============================================*/
 sal({
-  duration: 500
+  duration: 500,
+  threshold: 0.1  // reveal an element as soon as 10% of it is on screen (default 50% left content blank on first load)
 });
 
 
