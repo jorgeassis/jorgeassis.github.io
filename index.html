@@ -254,11 +254,11 @@
 
 <!-- Intro animation: headline words turn from grey to their normal colour one by one, then the subtitle, buttons and topic tiles fade in together -->
 <style>
-	.js-intro .intro-word { color: #c3c7cd; transition: color 0.25s ease-out; }
+	.js-intro .intro-word { color: #c3c7cd; transition: color 0.18s ease-out; }
 	.js-intro .intro-word.on { color: inherit; }
-	.js-intro .intro-fade { opacity: 0.2; transition: opacity 0.8s ease-out; }
+	.js-intro .intro-fade { opacity: 0.2; transition: opacity 0.56s ease-out; }
 	.js-intro.intro-done .intro-fade { opacity: 1; }
-	.js-intro #intro-sub { transition: color 0.8s ease-out; }
+	.js-intro #intro-sub { transition: color 0.56s ease-out; }
 	.js-intro:not(.intro-done) #intro-sub { color: #c3c7cd; }
 	@media (prefers-reduced-motion: reduce) {
 		.js-intro .intro-word { color: inherit; transition: none; }
@@ -376,7 +376,7 @@
 
 	<div class="container">
 		<div class="row margin-top-40">
-			<div class="col-12 col-lg-12 col-xl-12 text-center margin-bottom-10">
+			<div class="col-12 col-lg-12 col-xl-12 text-center margin-bottom-10" data-sal="slide-up" data-sal-duration="700">
 
 				<h3>Recent publications</h3>
 				<p class="font-family-primary margin-top-10">Our most recent research publications and data science tools.</p>
@@ -388,7 +388,7 @@
 			
 			
 
-			<div class="col-12 col-md-4" >
+			<div class="col-12 col-md-4" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
 				<a href="/distribution-maps-marine-species-present-future-climate/">
 
 					<div class="box-shadow bg-image border-radius-05" data-bg-src="/assets/images/posts/kristin-hoel-GvFpLsrKkn0-unsplash.jpg" style="height: 250px; background-position: center">
@@ -404,7 +404,7 @@
 
      	   
 
-			<div class="col-12 col-md-4" >
+			<div class="col-12 col-md-4" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
 				<a href="/red-sea-deep-corals-post/">
 
 					<div class="box-shadow bg-image border-radius-05" data-bg-src="/assets/images/posts/ekaterina-zlotnikova-JXdOl7H7j2s-unsplash.jpg" style="height: 250px; background-position: center">
@@ -420,7 +420,7 @@
 
      	   
 
-			<div class="col-12 col-md-4" >
+			<div class="col-12 col-md-4" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
 				<a href="/projected-range-shift-genetic-diversity-loss/">
 
 					<div class="box-shadow bg-image border-radius-05" data-bg-src="/assets/images/posts/ayra-redwood-UUbs3lPDp_Q-unsplash 2.webp" style="height: 250px; background-position: center">
@@ -436,7 +436,7 @@
 
      	   
 
-			<div class="col-12 col-md-4" >
+			<div class="col-12 col-md-4" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
 				<a href="/habitat-suitability-changes-northeast-atlantic-cetaceans/">
 
 					<div class="box-shadow bg-image border-radius-05" data-bg-src="/assets/images/posts/todd-cravens-lwACYK8ScmA-unsplash.jpg" style="height: 250px; background-position: center">
@@ -452,7 +452,7 @@
 
      	   
 
-			<div class="col-12 col-md-4" >
+			<div class="col-12 col-md-4" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
 				<a href="/drivers-patterns-european-blue-carbon/">
 
 					<div class="box-shadow bg-image border-radius-05" data-bg-src="/assets/images/posts/phill-brown-q0B2BbipTTE-unsplash.jpg" style="height: 250px; background-position: center">
@@ -468,7 +468,7 @@
 
      	   
 
-			<div class="col-12 col-md-4" >
+			<div class="col-12 col-md-4" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
 				<a href="/ocean-currents-restricting-future-range-expansions/">
 
 					<div class="box-shadow bg-image border-radius-05" data-bg-src="/assets/images/posts/photo-1593984002507-b8ec91e6f62f.avif" style="height: 250px; background-position: center">
@@ -490,7 +490,7 @@
 
 	<div class="container">
 		<div class="row margin-top-0">
-			<div class="col-12 col-lg-12 col-xl-12 text-center">
+			<div class="col-12 col-lg-12 col-xl-12 text-center" data-sal="fade" data-sal-duration="800">
 
 				<a class="button button-sm button-font-2 button-yellow button-radius mt-3" href="/publications">Explore all publications</a>
 
@@ -499,7 +499,7 @@
 	</div>
 
 	<div class="container">
-		<div class="row bg-light-purple border-radius-10 margin-top-70 margin-bottom-70">
+		<div class="row bg-light-purple border-radius-10 margin-top-70 margin-bottom-70" data-sal="zoom-in" data-sal-duration="700">
 
 			<div class="col-7 col-lg-7 col-xl-7 text-left" style="padding-top: 40px; padding-left: 50px">
 
@@ -522,7 +522,7 @@
 
 	<div class="container">
 		<div class="row margin-top-40">
-			<div class="col-12 col-lg-12 col-xl-12 text-center margin-bottom-10">
+			<div class="col-12 col-lg-12 col-xl-12 text-center margin-bottom-10" data-sal="slide-up" data-sal-duration="700">
 
 				<h3>Featured projects</h3>
 				<p class="font-family-primary margin-top-10">Projects supporting the UN 2030 Agenda for Sustainable Development.</p>
@@ -533,7 +533,7 @@
 			
 			
 
-			<div class="col-12 col-md-4 margin-bottom-40">
+			<div class="col-12 col-md-4 margin-bottom-40" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
 				<a href="/connectivity-debt-marine-protected-areas/">
 
 					<div class="bg-image box-shadow border-radius-05" data-bg-src="/assets/images/posts/ahmed-yaaniu-unsplash.jpg" style="height: 250px; background-position: center">
@@ -548,7 +548,7 @@
 
      	   
 
-			<div class="col-12 col-md-4 margin-bottom-40">
+			<div class="col-12 col-md-4 margin-bottom-40" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
 				<a href="/global-biogeography-marine-sponges-climate-change/">
 
 					<div class="bg-image box-shadow border-radius-05" data-bg-src="/assets/images/posts/27094924625_e4ce9a408d_o.jpg" style="height: 250px; background-position: center">
@@ -563,7 +563,7 @@
 
      	   
 
-			<div class="col-12 col-md-4 margin-bottom-40">
+			<div class="col-12 col-md-4 margin-bottom-40" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
 				<a href="/subsurface-oxygen-extremes-marine-life/">
 
 					<div class="bg-image box-shadow border-radius-05" data-bg-src="/assets/images/posts/3.jpg" style="height: 250px; background-position: center">
@@ -584,7 +584,7 @@
 
 	<div class="container">
 		<div class="row margin-top-30">
-			<div class="col-12 col-lg-12 col-xl-12 text-center">
+			<div class="col-12 col-lg-12 col-xl-12 text-center" data-sal="fade" data-sal-duration="800">
 
 				<a class="button button-sm button-font-2 button-yellow button-radius mt-3" href="/projects">Explore all research projects</a>
 
@@ -606,7 +606,7 @@
 	<div class="container">
 		<div class="row margin-top-30">
 			<div class="col-1 col-lg-1 col-xl-1 text-center"></div>
-			<div class="col-10 col-lg-10 col-xl-10 text-center margin-bottom-0">
+			<div class="col-10 col-lg-10 col-xl-10 text-center margin-bottom-0" data-sal="slide-up" data-sal-duration="700">
 
 				<h3 class="margin-top-10">The partners we love working with</h3>
 
@@ -647,7 +647,7 @@
 		if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
 			root.classList.add('intro-done'); return;
 		}
-		var BASE_MS = 119, PER_LETTER_MS = 15.4, PAUSE_MS = 210, START_DELAY_MS = 400;
+		var BASE_MS = 83, PER_LETTER_MS = 10.8, PAUSE_MS = 147, START_DELAY_MS = 400;
 		var words = [];
 		['intro-title'].forEach(function (id) {
 			var el = document.getElementById(id);
