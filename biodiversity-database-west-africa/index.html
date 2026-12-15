@@ -227,7 +227,7 @@
 
   	<div class="container">
 		<div class="row margin-top-40">
-			<div class="col-10 col-lg-10 col-xl-10 offset-lg-1 text-left">
+			<div class="col-10 col-lg-10 col-xl-10 offset-lg-1 text-left" data-sal="fade" data-sal-duration="800">
 
         <h3>Biodiversity database of West Africa for stakeholders</h3>
 
@@ -265,7 +265,7 @@
 		</div>
 
 		<div class="row" style="margin-top: 30px">
-			<div class="col-12 col-lg-10 offset-lg-1">
+			<div class="col-12 col-lg-10 offset-lg-1" data-sal="zoom-in" data-sal-duration="800">
 
           <div class="bg-image box-shadow border-radius-05 margin-bottom-10" data-bg-src="/assets/images/posts/project-9.webp" style="height: 425px; background-position: center"></div>
 
@@ -307,6 +307,19 @@ Explore the webpage at: <a target="_black" href="https://www.marafrica.net">http
         </div>
       </div>
 
+      <script>
+        // Animate the article text, headings and figures as they scroll into view (same effect as the rest of the site)
+        (function () {
+          var items = document.querySelectorAll('.post-content > *');
+          for (var i = 0; i < items.length; i++) {
+            var el = items[i], tag = el.tagName;
+            if (tag === 'SCRIPT' || tag === 'STYLE' || el.hasAttribute('data-sal')) continue;
+            el.setAttribute('data-sal', tag === 'IMG' || tag === 'FIGURE' ? 'zoom-in' : 'slide-up');
+            el.setAttribute('data-sal-duration', '600');
+          }
+        })();
+      </script>
+
       
 
 
@@ -327,7 +340,7 @@ Explore the webpage at: <a target="_black" href="https://www.marafrica.net">http
 
     <div class="container">
       <div class="row margin-top-40">
-        <div class="col-12 col-lg-12 col-xl-12 text-center">
+        <div class="col-12 col-lg-12 col-xl-12 text-center" data-sal="slide-up" data-sal-duration="700">
 
         <h3>Related publications</h3>
 				<p class="font-family-primary margin-top-10">Recent related publications in the scope of machine learning</p>
@@ -338,7 +351,7 @@ Explore the webpage at: <a target="_black" href="https://www.marafrica.net">http
         
          
 
-				<div class="col-12 col-md-4" style="margin-bottom: 50px;">
+				<div class="col-12 col-md-4" style="margin-bottom: 50px;" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
           <a href="/drivers-patterns-european-blue-carbon/">
 
             <div class="bg-image box-shadow border-radius-05" data-bg-src="/assets/images/posts/phill-brown-q0B2BbipTTE-unsplash.jpg" style="height: 250px; background-position: center">
@@ -353,7 +366,7 @@ Explore the webpage at: <a target="_black" href="https://www.marafrica.net">http
 
            
 
-				<div class="col-12 col-md-4" style="margin-bottom: 50px;">
+				<div class="col-12 col-md-4" style="margin-bottom: 50px;" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
           <a href="/hybrid-species-distribution-model-projections/">
 
             <div class="bg-image box-shadow border-radius-05" data-bg-src="/assets/images/posts/photo-1593984002507-b8ec91e6f62f.avif" style="height: 250px; background-position: center">
@@ -368,7 +381,7 @@ Explore the webpage at: <a target="_black" href="https://www.marafrica.net">http
 
            
 
-				<div class="col-12 col-md-4" style="margin-bottom: 50px;">
+				<div class="col-12 col-md-4" style="margin-bottom: 50px;" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
           <a href="/acidification-deoxygenation-key-in-assessing-coral-redistribution/">
 
             <div class="bg-image box-shadow border-radius-05" data-bg-src="/assets/images/posts/2_1.webp" style="height: 250px; background-position: center">
@@ -388,7 +401,7 @@ Explore the webpage at: <a target="_black" href="https://www.marafrica.net">http
 
     <div class="container">
       <div class="row margin-top-30">
-        <div class="col-12 col-lg-12 col-xl-12 text-center">
+        <div class="col-12 col-lg-12 col-xl-12 text-center" data-sal="fade" data-sal-duration="800">
 
           <a class="button button-sm button-font-2 button-yellow button-radius mt-3" href="/publications">Explore all publications</a>
 

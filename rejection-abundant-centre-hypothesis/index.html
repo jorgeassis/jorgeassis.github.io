@@ -215,7 +215,7 @@
 
   	<div class="container">
 		<div class="row margin-top-40">
-			<div class="col-10 col-lg-10 col-xl-10 offset-lg-1 text-left">
+			<div class="col-10 col-lg-10 col-xl-10 offset-lg-1 text-left" data-sal="fade" data-sal-duration="800">
 
         <h3></h3>
 
@@ -249,7 +249,7 @@
 		</div>
 
 		<div class="row" style="margin-top: 30px">
-			<div class="col-12 col-lg-10 offset-lg-1">
+			<div class="col-12 col-lg-10 offset-lg-1" data-sal="zoom-in" data-sal-duration="800">
 
           <div class="bg-image box-shadow border-radius-05 margin-bottom-10" data-bg-src="/assets/images/posts/" style="height: 425px; background-position: center"></div>
 
@@ -277,10 +277,23 @@
         </div>
       </div>
 
+      <script>
+        // Animate the article text, headings and figures as they scroll into view (same effect as the rest of the site)
+        (function () {
+          var items = document.querySelectorAll('.post-content > *');
+          for (var i = 0; i < items.length; i++) {
+            var el = items[i], tag = el.tagName;
+            if (tag === 'SCRIPT' || tag === 'STYLE' || el.hasAttribute('data-sal')) continue;
+            el.setAttribute('data-sal', tag === 'IMG' || tag === 'FIGURE' ? 'zoom-in' : 'slide-up');
+            el.setAttribute('data-sal-duration', '600');
+          }
+        })();
+      </script>
+
       
       
       <div class="row" style="margin-top: 35px">
-          <div style="padding: 30px; padding-bottom: 15px;" class="col-12 col-lg-10 offset-lg-1 border-radius-10 bg-light-purple">
+          <div style="padding: 30px; padding-bottom: 15px;" class="col-12 col-lg-10 offset-lg-1 border-radius-10 bg-light-purple" data-sal="slide-up" data-sal-duration="700">
             
               <h3>Main reference</h3>
               <p>Ntuli, N. N., Nicastro, K. R., Zardi, G. I., Assis, J., McQuaid, C. D., & Teske, P. R. (2020). Rejection of the genetic implications of the “Abundant Centre Hypothesis” in marine mussels. Scientific Reports.</p>
@@ -314,7 +327,7 @@
 
     <div class="container">
       <div class="row margin-top-40">
-        <div class="col-12 col-lg-12 col-xl-12 text-center">
+        <div class="col-12 col-lg-12 col-xl-12 text-center" data-sal="slide-up" data-sal-duration="700">
 
         <h3>Related publications</h3>
 				<p class="font-family-primary margin-top-10">Recent related publications in the scope of </p>
@@ -325,7 +338,7 @@
         
          
 
-				<div class="col-12 col-md-4" style="margin-bottom: 50px;">
+				<div class="col-12 col-md-4" style="margin-bottom: 50px;" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
           <a href="/marine-forever-211/">
 
             <div class="bg-image box-shadow border-radius-05" data-bg-src="/assets/images/posts/" style="height: 250px; background-position: center">
@@ -340,7 +353,7 @@
 
            
 
-				<div class="col-12 col-md-4" style="margin-bottom: 50px;">
+				<div class="col-12 col-md-4" style="margin-bottom: 50px;" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
           <a href="/marine-forever-5/">
 
             <div class="bg-image box-shadow border-radius-05" data-bg-src="/assets/images/posts/" style="height: 250px; background-position: center">
@@ -355,7 +368,7 @@
 
            
 
-				<div class="col-12 col-md-4" style="margin-bottom: 50px;">
+				<div class="col-12 col-md-4" style="margin-bottom: 50px;" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
           <a href="/marine-forever-3/">
 
             <div class="bg-image box-shadow border-radius-05" data-bg-src="/assets/images/posts/" style="height: 250px; background-position: center">
@@ -375,7 +388,7 @@
 
     <div class="container">
       <div class="row margin-top-30">
-        <div class="col-12 col-lg-12 col-xl-12 text-center">
+        <div class="col-12 col-lg-12 col-xl-12 text-center" data-sal="fade" data-sal-duration="800">
 
           <a class="button button-sm button-font-2 button-yellow button-radius mt-3" href="/publications">Explore all publications</a>
 

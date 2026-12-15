@@ -63,7 +63,8 @@ else if (body.attr("data-preloader") === "4") {
 ===============================================*/
 sal({
   duration: 500,
-  threshold: 0.1  // reveal an element as soon as 10% of it is on screen (default 50% left content blank on first load)
+  threshold: 0.1, // reveal an element as soon as 10% of it is on screen (default 50% left content blank on first load)
+  disabled: !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) // no animations for visitors who turned them off
 });
 
 
