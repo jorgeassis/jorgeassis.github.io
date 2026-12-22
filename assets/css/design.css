@@ -231,3 +231,85 @@ html { scroll-padding-top: 105px; }
 /* ---------- How content appears: one calm fade everywhere, no zoom and no sideways movement ---------- */
 [data-sal] { opacity: 0; transform: translateY(10px) !important; transition-property: opacity, transform !important; transition-duration: 0.5s !important; transition-timing-function: ease-out !important; }
 [data-sal].sal-animate, .sal-disabled [data-sal] { opacity: 1; transform: none !important; }
+
+/* ---------- Animated maps on the Climate change and Connectivity pages ---------- */
+.map-panel { position: relative; overflow: hidden; margin-top: clamp(40px, 6vw, 80px); min-height: 640px; border-radius: var(--radius-lg); background: var(--ink); color: rgba(255, 255, 255, 0.82); display: flex; align-items: center; }
+.map-panel canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.map-text { position: relative; width: 42%; padding: 48px 0 48px clamp(28px, 4vw, 56px); }
+.map-panel h2 { color: #fff; font-size: clamp(1.9rem, 3.2vw, 2.7rem); line-height: 1.08; }
+.map-panel p { color: inherit; margin-top: 16px; }
+.map-panel .map-time { font-family: var(--font-display); font-weight: 700; font-size: clamp(2.4rem, 4.4vw, 3.6rem); line-height: 1; letter-spacing: -0.03em; color: var(--yellow); margin-top: 28px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.map-controls { display: flex; align-items: center; gap: 16px; margin-top: 18px; }
+.map-controls[hidden] { display: none; }
+.map-controls .button { flex: none; min-width: 112px; }
+.map-controls input { -webkit-appearance: none; appearance: none; flex: 1; min-width: 0; height: 32px; margin: 0; padding: 0; border: 0; background: none; cursor: pointer; }
+.map-controls input::-webkit-slider-runnable-track { height: 4px; border-radius: 4px; background: rgba(255, 255, 255, 0.3); }
+.map-controls input::-moz-range-track { height: 4px; border-radius: 4px; background: rgba(255, 255, 255, 0.3); }
+.map-controls input::-webkit-slider-thumb { -webkit-appearance: none; width: 20px; height: 20px; margin-top: -8px; border: 0; border-radius: 50%; background: var(--yellow); }
+.map-controls input::-moz-range-thumb { width: 20px; height: 20px; border: 0; border-radius: 50%; background: var(--yellow); }
+.map-controls input:focus-visible { outline: 2px solid #fff; outline-offset: 2px; border-radius: 8px; }
+.map-panel ul { list-style: none; margin: 20px 0 0; padding: 0; font-size: 0.95rem; }
+.map-panel li::before { content: ""; display: inline-block; width: 11px; height: 11px; margin-right: 11px; border-radius: 50%; background: #b49cf5; }
+.map-panel li.is-new::before { background: var(--yellow); }
+.map-panel li.is-lost::before { background: none; box-shadow: inset 0 0 0 1.5px var(--pink); }
+.map-panel .map-source { font-size: 0.85rem; line-height: 1.5; }
+.map-source a { color: #fff; text-decoration: underline; }
+@media (max-width: 767.98px) {
+  .map-panel { display: block; min-height: 0; }
+  .map-panel canvas { position: static; display: block; height: 400px; }
+  .map-panel canvas[hidden] { display: none; }
+  .map-text { position: static; width: auto; padding: 26px 22px 30px; }
+  .map-panel .map-time { position: absolute; top: 22px; left: 22px; margin: 0; font-size: 2rem; }
+}
+.map-panel.is-light { background: var(--lilac); color: var(--ink); min-height: 600px; }
+.map-panel.is-light h2, .map-panel.is-light .map-source a { color: var(--ink); }
+.map-panel.is-light .map-time { color: var(--purple); }
+.map-panel.is-light .map-controls input::-webkit-slider-runnable-track { background: rgba(12, 23, 48, 0.25); }
+.map-panel.is-light .map-controls input::-moz-range-track { background: rgba(12, 23, 48, 0.25); }
+.map-panel.is-light .map-controls input::-webkit-slider-thumb { background: var(--purple); }
+.map-panel.is-light .map-controls input::-moz-range-thumb { background: var(--purple); }
+.map-panel.is-light .map-controls input:focus-visible { outline-color: var(--ink); }
+@media (max-width: 767.98px) { .map-panel.is-light { min-height: 0; } .map-panel.is-light canvas { height: 300px; } }
+
+/* ---------- Pause button of the moving drawings ---------- */
+.anim-pause { background: #fff; color: var(--ink); border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; font: 500 0.88rem/1.3 var(--font-body); cursor: pointer; }
+.anim-pause:hover { background: var(--ink); color: #fff; }
+
+/* ---------- Podcast page: sound that becomes the sea ---------- */
+.waves { position: relative; margin: clamp(36px, 5vw, 64px) 0; }
+.waves canvas { display: block; width: 100%; height: clamp(170px, 20vw, 270px); border-radius: 0 0 var(--radius-lg) var(--radius-lg); }
+.waves .anim-pause { position: absolute; right: 18px; bottom: 16px; }
+
+/* ---------- White paper: one stripe per year ---------- */
+.stripes { margin: 0 0 clamp(36px, 5vw, 60px); }
+.stripes > div { display: flex; height: clamp(150px, 20vw, 250px); overflow: hidden; border-radius: var(--radius-lg); background: var(--mist); }
+.stripes i { flex: 1 1 0; min-width: 0; margin-right: -0.5px; transform-origin: bottom; }
+.stripes.is-waiting i { transform: scaleY(0); }
+.stripes.is-in i { transform: none; transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) calc(var(--n) * 20ms); }
+.stripes figcaption { display: flex; gap: 24px; justify-content: space-between; align-items: baseline; margin-top: 12px; font-size: 0.88rem; line-height: 1.5; color: var(--ink-soft); text-align: center; }
+.stripes figcaption a { text-decoration: underline; }
+
+/* ---------- Publications: each paper is a dot ---------- */
+.paper-dots { position: relative; overflow: hidden; margin-top: clamp(36px, 5vw, 60px); padding: clamp(28px, 4vw, 52px); border-radius: var(--radius-lg); background: var(--ink); color: rgba(255, 255, 255, 0.82); }
+.paper-dots h2 { color: #fff; font-size: clamp(1.7rem, 3vw, 2.5rem); }
+.paper-dots p { color: inherit; margin-top: 12px; }
+.paper-dots ul { list-style: none; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px 12px; }
+.paper-dots li { text-align: center; --c: #7fb4e6; }
+.paper-dots li:nth-child(5n+2) { --c: #b49cf5; }
+.paper-dots li:nth-child(5n+3) { --c: var(--yellow); }
+.paper-dots li:nth-child(5n+4) { --c: var(--pink); }
+.paper-dots li:nth-child(5n) { --c: #86d6bf; }
+.dots { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; align-content: center; min-height: 150px; }
+.dots a { width: 14px; height: 14px; border-radius: 50%; background: var(--c); }
+.is-placed .dots { position: relative; display: block; }
+.is-placed .dots a { position: absolute; margin: -7px 0 0 -7px; transition: transform 0.15s ease-out; }
+.is-scattered .dots a { transform: translate(var(--x), var(--y)); }
+.is-moving .dots a { transition: transform 1.9s cubic-bezier(0.3, 0, 0.15, 1); }
+.is-placed:not(.is-scattered):not(.is-moving) .dots a:hover { transform: scale(1.5); }
+.dots-name { font-weight: 600; font-size: 0.98rem; line-height: 1.3; color: #fff; display: inline-block; padding: 4px 6px; }
+.is-moving .dots-name { transition: opacity 0.6s 1.2s; }
+a.dots-name:hover, a.dots-name:focus-visible { color: var(--yellow); }
+.is-scattered .dots-name { opacity: 0; }
+@media (max-width: 991.98px) { .paper-dots ul { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 575.98px) { .paper-dots ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } .dots { min-height: 136px; } .stripes figcaption { flex-wrap: wrap; } .stripes figcaption span { order: 3; flex: 1 1 100%; text-align: left; } }
+@media print { .map-panel, .waves, .paper-dots { display: none; } }

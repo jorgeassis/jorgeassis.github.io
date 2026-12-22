@@ -52,9 +52,9 @@
 		<link href="/assets/plugins/bootstrap/bootstrap.min.css" rel="stylesheet">
 		<link href="/assets/plugins/sal/sal.min.css" rel="stylesheet">
 		<link href="/assets/css/main.css" rel="stylesheet">
-		<link href="/assets/css/site.css?v=1797973374" rel="stylesheet">
+		<link href="/assets/css/site.css?v=1797977384" rel="stylesheet">
 
-		<link href="/assets/css/design.css?v=1797973374" rel="stylesheet">
+		<link href="/assets/css/design.css?v=1797977384" rel="stylesheet">
 
 		<!-- Icons (loaded without holding up the page) -->
 		<link href="/assets/plugins/font-awesome/css/all.css" rel="stylesheet" media="print" onload="this.media='all'">
@@ -222,6 +222,29 @@
 			<li><a class="chip" href="/tag/paris-agreement/">Paris Agreement</a></li>
 		</ul>
 	</div>
+	<div class="container">
+	<section class="map-panel" id="range-shift" data-src="/assets/js/range-shift-data.json?v=1797977384" aria-labelledby="range-shift-title">
+		<canvas role="img" aria-label="Map of Europe. Coastal waters that average 12 to 17 °C today lie mostly around northern Iberia, France, the southern British Isles and the Black Sea. By the 2090s they reach Scotland, the North Sea, the Baltic and southern Norway, and are gone from northern Spain and most of the Black Sea."></canvas>
+		<div class="map-text">
+			<h2 id="range-shift-title">Marine climates are moving north</h2>
+			<p>Each dot is a stretch of coast where the sea surface averages 12 to 17 °C. As the ocean warms, species that depend on these conditions must follow them, adapt or disappear.</p>
+			<p class="map-time" aria-hidden="true">2000–2019</p>
+			<div class="map-controls" hidden>
+				<button type="button" class="button button-xs button-yellow">Pause</button>
+				<input type="range" min="0" max="8" step="0.01" value="0" aria-label="Period" aria-valuetext="2000–2019">
+			</div>
+			<ul>
+				<li class="is-kept">Still in this range</li>
+				<li class="is-new">Newly in this range</li>
+				<li class="is-lost">No longer in this range</li>
+			</ul>
+			<p class="map-source">Mean sea surface temperature per decade, high emissions scenario SSP3-7.0. Data: <a href="https://www.bio-oracle.org/" target="_blank" rel="noopener">Bio-ORACLE</a>.</p>
+		</div>
+	</section>
+</div>
+<script src="/assets/js/map-player.js?v=1797977384" defer></script>
+<script src="/assets/js/range-shift.js?v=1797977384" defer></script>
+
 
 	<div class="container"><hr class="site-divider"></div>
 
@@ -396,7 +419,7 @@
 	<a class="button-circle button-circle-md button-circle-dark" href="#top" aria-label="Back to top"><i class="fa fa-angle-up" aria-hidden="true"></i></a>
 </div>
 
-<script src="/assets/js/site.js?v=1797973374"></script>
+<script src="/assets/js/site.js?v=1797977384"></script>
 
 	<!-- Google Analytics -->
 	<!-- Global site tag (gtag.js) - Google Analytics -->
