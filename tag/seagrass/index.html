@@ -52,9 +52,9 @@
 		<link href="/assets/plugins/bootstrap/bootstrap.min.css" rel="stylesheet">
 		<link href="/assets/plugins/sal/sal.min.css" rel="stylesheet">
 		<link href="/assets/css/main.css" rel="stylesheet">
-		<link href="/assets/css/site.css?v=1797972434" rel="stylesheet">
+		<link href="/assets/css/site.css?v=1797973123" rel="stylesheet">
 
-		<link href="/assets/css/design.css?v=1797972434" rel="stylesheet">
+		<link href="/assets/css/design.css?v=1797973123" rel="stylesheet">
 
 		<!-- Icons (loaded without holding up the page) -->
 		<link href="/assets/plugins/font-awesome/css/all.css" rel="stylesheet" media="print" onload="this.media='all'">
@@ -63,7 +63,7 @@
 			<style>[data-sal] { opacity: 1 !important; transform: none !important; }</style>
 		</noscript>
 
-<!-- Hover effect shared across the site: linked images grow slightly (about 7.5 px), buttons a little less (about 4.2 px), and both gain a soft shadow -->
+<!-- Hover effect shared across the site: linked images grow slightly (about 3 px), buttons a little less (about 2 px), and both gain a soft shadow -->
 <style>
 	.button,
 	a:not([href="#"]) > img,
@@ -81,7 +81,7 @@
 	a:hover > .tag-tile,
 	a:focus-visible > .tag-tile {
 		z-index: 2;
-		transform: scale(var(--lift-scale, 1.03));
+		transform: scale(var(--lift-scale, 1.01));
 		box-shadow: 0 18px 40px -8px rgba(24, 27, 30, 0.35);
 	}
 
@@ -91,7 +91,7 @@
 	a:hover > .button,
 	a:focus-visible > .button {
 		z-index: 2;
-		transform: scale(var(--lift-scale, 1.028));
+		transform: scale(var(--lift-scale, 1.012));
 		box-shadow: 0 8px 18px -6px rgba(24, 27, 30, 0.35);
 	}
 
@@ -127,8 +127,8 @@
 	// Size the zoom of each element so it grows by a fixed amount in width, whatever its size
 	(function () {
 		var SEL = '.button, a:not([href="#"]) > img, a:not([href="#"]) > .bg-image, a > .tag-tile';
-		var GROW = 7.5;          // linked images and tiles
-		var GROW_BUTTON = 4.22;  // buttons
+		var GROW = 3;            // linked images and tiles
+		var GROW_BUTTON = 2;  // buttons
 		function prep(el) {
 			var w = el.offsetWidth;
 			var g = el.classList.contains('button') ? GROW_BUTTON : GROW;
@@ -343,7 +343,7 @@
 	<a class="button-circle button-circle-md button-circle-dark" href="#top" aria-label="Back to top"><i class="fa fa-angle-up" aria-hidden="true"></i></a>
 </div>
 
-<script src="/assets/js/site.js?v=1797972434"></script>
+<script src="/assets/js/site.js?v=1797973123"></script>
 
 	<!-- Google Analytics -->
 	<!-- Global site tag (gtag.js) - Google Analytics -->
