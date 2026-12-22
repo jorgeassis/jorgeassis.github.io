@@ -7,21 +7,22 @@
 		<meta name="google-site-verification" content="bk_G_7OoYI8N9v856DPvFsz4-FtC0ahvjuZJXRyYHnU" />
 
 		<!-- SEO -->
-		<title>Biodiversity Data Science | Downloading biodiversity records from iNaturalist</title>
-		<meta name="description" content="Automatically download biodiversity records from iNaturalist, the most recognised citizen science initiative.">
+		<title>Downloading biodiversity records from iNaturalist</title>
+		<meta name="description" content="Get records and photos of any place from the largest community of citizen naturalists.">
 		<link rel="canonical" href="https://www.biodiversitydatascience.com/download-biodiversity-records-iNaturalist/">
 		<meta property="og:site_name" content="Biodiversity Data Science" />
-		<meta property="og:title" content="Biodiversity Data Science | Downloading biodiversity records from iNaturalist" />
-		<meta property="og:description" content="Automatically download biodiversity records from iNaturalist, the most recognised citizen science initiative." />
+		<meta property="og:title" content="Downloading biodiversity records from iNaturalist" />
+		<meta property="og:description" content="Get records and photos of any place from the largest community of citizen naturalists." />
 		<meta property="og:url" content="https://www.biodiversitydatascience.com/download-biodiversity-records-iNaturalist/" />
 		<meta property="og:type" content="article" />
 		<meta property="og:image" content="https://www.biodiversitydatascience.com/assets/images/posts/unamed-unsplash.webp" />
+		<meta property="og:image:alt" content="White Arctic fox sitting in the snow" />
 		<meta property="og:locale" content="en_US" />
 		<meta property="article:published_time" content="2021-03-23T10:00:00+00:00" />
 		<meta name="twitter:card" content="summary_large_image" />
 		<meta name="twitter:site" content="@jorgemfassis" />
-		<meta name="twitter:title" content="Biodiversity Data Science | Downloading biodiversity records from iNaturalist" />
-		<meta name="twitter:description" content="Automatically download biodiversity records from iNaturalist, the most recognised citizen science initiative." />
+		<meta name="twitter:title" content="Downloading biodiversity records from iNaturalist" />
+		<meta name="twitter:description" content="Get records and photos of any place from the largest community of citizen naturalists." />
 		<meta name="twitter:image" content="https://www.biodiversitydatascience.com/assets/images/posts/unamed-unsplash.webp" />
 		<meta name="keywords" content="Biodiversity Data Science, Conservation Data Analysis, UN 2030 Sustainable Development, Marine Biodiversity Conservation, Environmental Data Science">
 		<meta name="author" content="Jorge Assis">
@@ -33,14 +34,26 @@
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "Downloading biodiversity records from iNaturalist",
+  "author": { "@type": "ResearchOrganization", "@id": "https://www.biodiversitydatascience.com/#organization", "name": "Biodiversity Data Science", "url": "https://www.biodiversitydatascience.com/" },
+  "publisher": { "@type": "ResearchOrganization", "@id": "https://www.biodiversitydatascience.com/#organization", "name": "Biodiversity Data Science", "url": "https://www.biodiversitydatascience.com/" },
   "name": "Downloading biodiversity records from iNaturalist",
-  "description": "Automatically download biodiversity records from iNaturalist, the most recognised citizen science initiative.",
+  "description": "Get records and photos of any place from the largest community of citizen naturalists.",
   "url": "https://www.biodiversitydatascience.com/download-biodiversity-records-iNaturalist/",
   "image": "https://www.biodiversitydatascience.com/assets/images/posts/unamed-unsplash.webp",
   "datePublished": "2021-03-23T10:00:00+00:00",
-  "publisher": { "@id": "https://www.biodiversitydatascience.com/#organization", "@type": "ResearchOrganization", "name": "Biodiversity Data Science" },
-  "keywords": ["code"],
+  "keywords": ["biodiversity","conservation"],
   "mainEntityOfPage": "https://www.biodiversitydatascience.com/download-biodiversity-records-iNaturalist/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.biodiversitydatascience.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Open code", "item": "https://www.biodiversitydatascience.com/code/" },
+    { "@type": "ListItem", "position": 3, "name": "Downloading biodiversity records from iNaturalist", "item": "https://www.biodiversitydatascience.com/download-biodiversity-records-iNaturalist/" }
+  ]
 }
 </script>
 		<!-- End SEO -->
@@ -48,20 +61,25 @@
 		<!-- Favicon -->
     	<link href="/assets/images/bears.png" rel="shortcut icon">
 
+		<!-- Fonts -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+
 		<!-- CSS -->
 		<link href="/assets/plugins/bootstrap/bootstrap.min.css" rel="stylesheet">
-		<link href="/assets/plugins/magnific-popup/magnific-popup.min.css" rel="stylesheet">
-		<link href="/assets/plugins/owl-carousel/owl.carousel.min.css" rel="stylesheet">
-		<link href="/assets/plugins/owl-carousel/owl.theme.default.min.css" rel="stylesheet">
-		<link href="/assets/plugins/justified-gallery/justified-gallery.min.css" rel="stylesheet">
 		<link href="/assets/plugins/sal/sal.min.css" rel="stylesheet">
 		<link href="/assets/css/main.css" rel="stylesheet">
+		<link href="/assets/css/site.css?v=1797969276" rel="stylesheet">
 
-		<!-- Fonts/Icons -->
-		<link href="/assets/plugins/font-awesome/css/all.css" rel="stylesheet">
-		<link href="/assets/plugins/themify/themify-icons.min.css" rel="stylesheet">
-		<link href="/assets/plugins/simple-line-icons/css/simple-line-icons.css" rel="stylesheet">
+		<link href="/assets/css/design.css?v=1797969276" rel="stylesheet">
 
+		<!-- Icons (loaded without holding up the page) -->
+		<link href="/assets/plugins/font-awesome/css/all.css" rel="stylesheet" media="print" onload="this.media='all'">
+		<noscript>
+			<link href="/assets/plugins/font-awesome/css/all.css" rel="stylesheet">
+			<style>[data-sal] { opacity: 1 !important; transform: none !important; }</style>
+		</noscript>
 
 <!-- Hover effect shared across the site: linked images grow slightly (about 7.5 px), buttons a little less (about 4.2 px), and both gain a soft shadow -->
 <style>
@@ -152,227 +170,321 @@
 </head>
 
 
-	<body data-preloader="4">
+	<body id="top">
+		<a class="skip-link" href="#main">Skip to content</a>
 		<div class="wrapper">
 
-			<!-- Header // sticky -->
-
-			
-
-			<div class="header">
-
-				<div class="container margin-top-10">
+			<header class="header">
+				<div class="container">
 
 					<div class="logo">
-						<h4><a href="/">biodiversityDS</a><span style="color: #A22A2A">.</span></h4>
+						<a class="logo-text" href="/">biodiversityDS<span class="brand-dot">.</span></a>
 					</div>
 
-					<div class="header-menu-wrapper">
+					<nav class="header-menu-wrapper" id="site-menu" aria-label="Main">
 						<ul class="header-menu">
+							<li class="m-item"><a class="m-link m-link-box" href="/about/">About</a></li>
+							<li class="m-item"><a class="m-link m-link-box" href="/services/">Services</a></li>
+							<li class="m-item"><a class="m-link m-link-box" href="/projects/">Projects</a></li>
+							<li class="m-item"><a class="m-link m-link-box" href="/publications/">Publications</a></li>
+							<li class="m-item"><a class="m-link m-link-box" href="/podcast/">Podcast</a></li>
 							<li class="m-item">
-								<a class="m-link m-link-box" href="/about/">About</a>
-							</li>
-							<li class="m-item">
-								<a class="m-link m-link-box" href="/services/">Services</a>
-							</li>
-							<li class="m-item">
-								<a class="m-link m-link-box" href="/projects/">Projects</a>
-							</li>
-
-							<li class="m-item">
-								<a class="m-link m-link-box" href="/publications/">Publications</a>
-							</li>
-
-							<li class="m-item">
-								<a class="m-link m-link-box" href="/podcast/" >Podcast</a>
-							</li>
-
-							<li class="m-item">
-								<!-- <a class="m-link" href="/data-science-academy/">Data Science Academy</a> -->
-								<a class="m-link" href="#">Data Science Academy</a>
-								<ul class="m-dropdown">
-
+								<button type="button" class="m-link m-dropdown-toggle" aria-expanded="false" aria-controls="academy-menu">Data Science Academy</button>
+								<ul class="m-dropdown" id="academy-menu">
 									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/code/">R and Python code</a></li>
 									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/courses/">Data science courses</a></li>
-
-									<hr>
-
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/llm-research/">LLMs for research</a></li>
+									<li class="m-dropdown-sep" role="separator"></li>
 									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/bio-oracle-climate-layers-ecological-distribution-modelling/">Climate data</a></li>
 									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/biodiversity-data/">Biodiversity data</a></li>
 									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/global-estimates-ocean-current-connectivity/">Connectivity data</a></li>
-
-
-
-
 								</ul>
 							</li>
 						</ul>
+						<a class="button button-xs button-ink header-cta" href="/contact/">Contact</a>
+						<button type="button" class="close-button" aria-label="Close menu"><span></span></button>
+					</nav>
 
-						<!-- Close Button -->
-						<button class="close-button">
-							<span></span>
-						</button>
-					</div>
-
-					<!-- Menu Toggle on Mobile -->
-					<button class="m-toggle">
-						<span></span>
-					</button>
+					<button type="button" class="m-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span></span></button>
 
 				</div>
-			</div>
-
-			<!-- end Header -->
+			</header>
 
 
-<div class="section">
+<main id="main" tabindex="-1">
+<article class="section">
 
-  	<div class="container">
+	<div class="container">
 		<div class="row margin-top-40">
-			<div class="col-10 col-lg-10 col-xl-10 offset-lg-1 text-left" data-sal="fade" data-sal-duration="800">
+			<div class="col-12 col-lg-10 offset-lg-1">
 
-        <h3>Downloading biodiversity records from iNaturalist</h3>
+				<h1 class="section-title">Downloading biodiversity records from iNaturalist</h1>
+				<p class="font-family-secondary text-dark margin-top-10">Get records and photos of any place from the largest community of citizen naturalists.</p>
 
-        <div class="margin-top-10">
-          <p class="font-family-secondary text-dark">Automatically download biodiversity records from iNaturalist, the most recognised citizen science initiative.</p>
-        </div>
-
-        <div class="margin-bottom-10">
-
-         
-
-          
-          
-			  	<a href="/tag/code"><span style="margin-right: 7px" class="button button-xs button-font-2 button-yellow button-radius mt-4">code</span></a>
-			    
-          
-          
-          
-
-        </div>
+				<div class="post-tags">
+					<a class="button button-xs button-font-2 button-yellow button-radius" href="/code/">open code</a>
+					<a class="button button-xs button-font-2 button-yellow button-radius" href="/tag/biodiversity/">biodiversity</a>
+					<a class="button button-xs button-font-2 button-yellow button-radius" href="/tag/conservation/">conservation</a>
+				</div>
 
 			</div>
 		</div>
+		<div class="row margin-top-30">
+			<div class="col-12 col-lg-10 offset-lg-1">
+				<img class="post-hero box-shadow border-radius-05" src="/assets/images/posts/unamed-unsplash.webp" alt="White Arctic fox sitting in the snow" width="1600" height="730" fetchpriority="high">
+			</div>
+		</div>
 
-		<div class="row" style="margin-top: 30px">
-			<div class="col-12 col-lg-10 offset-lg-1" data-sal="zoom-in" data-sal-duration="800">
+		<div class="row margin-top-30">
+			<div class="col-12 col-lg-10 offset-lg-1 post-content text-justify">
 
-          <div class="bg-image box-shadow border-radius-05 margin-bottom-10" data-bg-src="/assets/images/posts/unamed-unsplash.webp" style="height: 425px; background-position: center"></div>
+<p>On iNaturalist, people share photos of the species they find, and others help to identify them. For many places it is the largest source of recent biodiversity records. This script downloads them automatically for the Parque Marinho Luiz Saldanha, a marine protected area in Portugal.</p>
 
-          <div class="margin-top-20">
+<ul class="code-facts">
+<li><b>You get:</b> a table of records, photos with their credits, and a summary by group</li>
+<li><b>Data:</b> <a href="https://www.inaturalist.org" target="_blank" rel="noopener">iNaturalist</a></li>
+<li><b>Time:</b> less than a minute</li>
+</ul>
 
-            
+<h2 class="post-h">How it works</h2>
+<p>The script asks for research-grade records only, those confirmed by the community, 200 at a time and with a pause between requests. Photos belong to their authors, so it downloads only those with an open licence, and writes a file with the credit of each one.</p>
 
-            
+<h2 class="post-h">The code</h2>
+<p>Choose your language. Both versions do the same steps, in the same order.</p>
 
-            
-
-          </div>
-
-        </div>
-      </div>
-
-      <div class="row" style="margin-top: 25px">
-			  <div class="col-12 col-lg-10 offset-lg-1 post-content text-justify">
-          
-          <p>iNaturalist is a global platform where naturalists, citizen scientists, and biologists post their observations with photographs. Observations can be curated by the network of users to provide valuable open data to scientific research projects, conservation agencies and the general public. In particular, the data has been used to describe the global distribution of species, address niche-based questions, support biodiversity and ecosystem-based conservation, and to understand correlations between anthropogenic pressures and population extinctions.</p>
-
-<p>Data may be accessed via its website, mobile application or API. Here I provide some line of python code to automatically download multiple records from iNaturalist using the API. In this particular case, the code will get all data for the Parque Marinho Luiz Saldanha, a Marine Protected Area located in Portugal.</p>
-
-<div style="padding: 20px" class="border-radius-05 bg-gray font-family-secondary font-small text-dark">
-
-# import dependencies<br />
-from requests import request<br />
-import json<br />
-from pandas.io.json import json_normalize<br />
-import pandas as pd<br />
-import urllib.request<br />
-import os<br /><br />
-
-# Get all records for Parque Marinho Luiz Saldanha<br />
-outputFolder = '/theFolderToSaveData'<br />
-placeID = '128892'<br />
-if not os.path.exists(outputFolder):<br />
-    os.makedirs(outputFolder)<br />
-df = pd.DataFrame([])<br />
-iteraction = 0<br />
-dataSize = 1<br />
-while (dataSize &gt; 0):<br />
-    iteraction = iteraction + 1<br />
-    url = 'https://api.inaturalist.org/v1/<br />
-    observations?geo=true&amp;identified=true&amp;place_id='+placeID+'&amp;rank=species&amp;<br />
-    order=desc&amp;order_by=created_at&amp;page='+str(iteraction)+'&amp;per_page=200'<br />
-    response = requests.get(url)<br />
-    dictr = response.json()<br />
-    recs = dictr['results']<br />
-    dataSize = len(recs)<br />
-    data = json_normalize(recs)<br />
-    if dataSize &gt; 0:<br />
-        df = df.append(data)<br /><br />
-
-# Save images to the folder<br />
-for x in range(0, len(df)):<br />
-    id = df['id'].values[x]<br />
-    imageURL = json_normalize(df['photos'].values[x])['url'].values[0]<br />
-    imageURLM = imageURL.replace("square", "medium")<br />
-    imageURLO = imageURL.replace("square", "original")<br />
-    urllib.request.urlretrieve(imageURL, outputFolder+'/'+str(id)+'Sq.jpg')<br />
-    urllib.request.urlretrieve(imageURLM, outputFolder+'/'+str(id)+'M.jpg')<br />
-    urllib.request.urlretrieve(imageURLO, outputFolder+'/'+str(id)+'O.jpg')<br /><br />
-
-# Prepare pandas data.frame and export to csv<br />
-list(df.columns)<br />
-dfLatitude = df["location"].str.split(",", expand = True)[0]<br />
-dfLongitude= df["location"].str.split(",", expand = True)[1]<br />
-df1 = df[['id','taxon.name', 'quality_grade', 'time_observed_at', 'species_guess', 'license_code', 'observed_on', <br /> 'community_taxon_id']]<br />
-df1 = pd.concat([df1, dfLongitude, dfLatitude], axis=1)<br />
-df1.columns = ['id','taxon.name', 'quality_grade', 'time_observed_at', 'species_guess', 'license_code', 'observed_on', <br /> 'community_taxon_id','Longitude','Latitude']<br />
-df1.to_csv(outputFolder+'/dataFrame.csv', sep='\t', header=True)
+<div class="code-tabs" data-name="inaturalist-records">
+<div class="code-bar">
+<div class="code-choice" role="tablist" aria-label="Programming language"><button type="button" role="tab" id="tab-r" aria-controls="code-r" aria-selected="true" data-lang="R">R</button><button type="button" role="tab" id="tab-py" aria-controls="code-py" aria-selected="false" tabindex="-1" data-lang="py">Python</button></div>
+<div class="code-actions"><button type="button" data-code-copy="" aria-live="polite">Copy</button><button type="button" data-code-download="">Download</button></div>
 </div>
+<div class="code-panel" role="tabpanel" id="code-r" aria-labelledby="tab-r" data-lang="R">
+<p class="code-install"><b>Install once:</b> <code>install.packages(c("jsonlite", "ggplot2"))</code></p>
 
+<figure class="highlight"><pre><code class="language-r" data-lang="r"><span class="c1"># Download biodiversity records and photos from iNaturalist</span><span class="w">
+</span><span class="n">library</span><span class="p">(</span><span class="n">jsonlite</span><span class="p">)</span><span class="w">
+</span><span class="n">library</span><span class="p">(</span><span class="n">ggplot2</span><span class="p">)</span><span class="w">
 
-        </div>
-      </div>
+</span><span class="n">place</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="m">128892</span><span class="w">                            </span><span class="c1"># Parque Marinho Luiz Saldanha, Portugal: copy yours from the iNaturalist address bar</span><span class="w">
+</span><span class="n">maximum</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="m">600</span><span class="w">                             </span><span class="c1"># number of records to download</span><span class="w">
+</span><span class="n">photos</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="m">5</span><span class="w">                                </span><span class="c1"># number of photos to download</span><span class="w">
 
-      <script>
-        // Animate the article text, headings and figures as they scroll into view (same effect as the rest of the site)
-        (function () {
-          var items = document.querySelectorAll('.post-content > *');
-          for (var i = 0; i < items.length; i++) {
-            var el = items[i], tag = el.tagName;
-            if (tag === 'SCRIPT' || tag === 'STYLE' || el.hasAttribute('data-sal')) continue;
-            el.setAttribute('data-sal', tag === 'IMG' || tag === 'FIGURE' ? 'zoom-in' : 'slide-up');
-            el.setAttribute('data-sal-duration', '600');
-          }
-        })();
-      </script>
+</span><span class="c1"># 1. Research-grade records, 200 at a time. A pause of one second keeps us inside the limits of the service</span><span class="w">
+</span><span class="n">records</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="nf">list</span><span class="p">()</span><span class="w">
+</span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">page</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="nf">seq_len</span><span class="p">(</span><span class="nf">ceiling</span><span class="p">(</span><span class="n">maximum</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="m">200</span><span class="p">)))</span><span class="w"> </span><span class="p">{</span><span class="w">
+  </span><span class="n">url</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">paste0</span><span class="p">(</span><span class="s2">"https://api.inaturalist.org/v1/observations?place_id="</span><span class="p">,</span><span class="w"> </span><span class="n">place</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"&amp;quality_grade=research&amp;geo=true&amp;order_by=id&amp;order=asc&amp;per_page=200&amp;page="</span><span class="p">,</span><span class="w"> </span><span class="n">page</span><span class="p">)</span><span class="w">
+  </span><span class="n">found</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">fromJSON</span><span class="p">(</span><span class="n">url</span><span class="p">,</span><span class="w"> </span><span class="n">simplifyVector</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">FALSE</span><span class="p">)</span><span class="o">$</span><span class="n">results</span><span class="w">
+  </span><span class="n">records</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="n">records</span><span class="p">,</span><span class="w"> </span><span class="n">found</span><span class="p">)</span><span class="w">
+  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nf">length</span><span class="p">(</span><span class="n">found</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="m">200</span><span class="p">)</span><span class="w"> </span><span class="k">break</span><span class="w">
+  </span><span class="n">Sys.sleep</span><span class="p">(</span><span class="m">1</span><span class="p">)</span><span class="w">
+</span><span class="p">}</span><span class="w">
 
-      
-      
-      <div class="row" style="margin-top: 35px">
-          <div style="padding: 30px; padding-bottom: 15px;" class="col-12 col-lg-10 offset-lg-1 border-radius-10 bg-light-purple" data-sal="slide-up" data-sal-duration="700">
-            
-              <h3>Main reference</h3>
-              <p></p>
+</span><span class="c1"># 2. Keep the useful fields in a table</span><span class="w">
+</span><span class="n">field</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="k">function</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nf">is.null</span><span class="p">(</span><span class="n">x</span><span class="p">))</span><span class="w"> </span><span class="kc">NA</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="n">x</span><span class="w">
+</span><span class="n">observations</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">do.call</span><span class="p">(</span><span class="n">rbind</span><span class="p">,</span><span class="w"> </span><span class="n">lapply</span><span class="p">(</span><span class="n">records</span><span class="p">,</span><span class="w"> </span><span class="k">function</span><span class="p">(</span><span class="n">r</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">
+  </span><span class="n">position</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="nf">as.numeric</span><span class="p">(</span><span class="n">strsplit</span><span class="p">(</span><span class="n">r</span><span class="o">$</span><span class="n">location</span><span class="p">,</span><span class="w"> </span><span class="s2">","</span><span class="p">)[[</span><span class="m">1</span><span class="p">]])</span><span class="w">
+  </span><span class="n">photo</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nf">length</span><span class="p">(</span><span class="n">r</span><span class="o">$</span><span class="n">photos</span><span class="p">)</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="m">0</span><span class="p">)</span><span class="w"> </span><span class="n">r</span><span class="o">$</span><span class="n">photos</span><span class="p">[[</span><span class="m">1</span><span class="p">]]</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="nf">list</span><span class="p">()</span><span class="w">
+  </span><span class="n">data.frame</span><span class="p">(</span><span class="n">id</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">r</span><span class="o">$</span><span class="n">id</span><span class="p">,</span><span class="w"> </span><span class="n">species</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">r</span><span class="o">$</span><span class="n">taxon</span><span class="o">$</span><span class="n">name</span><span class="p">,</span><span class="w"> </span><span class="n">group</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">field</span><span class="p">(</span><span class="n">r</span><span class="o">$</span><span class="n">taxon</span><span class="o">$</span><span class="n">iconic_taxon_name</span><span class="p">),</span><span class="w"> </span><span class="n">date</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">field</span><span class="p">(</span><span class="n">r</span><span class="o">$</span><span class="n">observed_on</span><span class="p">),</span><span class="w">
+             </span><span class="n">lat</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">position</span><span class="p">[</span><span class="m">1</span><span class="p">],</span><span class="w"> </span><span class="n">lon</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">position</span><span class="p">[</span><span class="m">2</span><span class="p">],</span><span class="w"> </span><span class="n">photo</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">field</span><span class="p">(</span><span class="n">photo</span><span class="o">$</span><span class="n">url</span><span class="p">),</span><span class="w"> </span><span class="n">licence</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">field</span><span class="p">(</span><span class="n">photo</span><span class="o">$</span><span class="n">license_code</span><span class="p">),</span><span class="w">
+             </span><span class="n">credit</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">field</span><span class="p">(</span><span class="n">photo</span><span class="o">$</span><span class="n">attribution</span><span class="p">))</span><span class="w">
+</span><span class="p">}))</span><span class="w">
+</span><span class="n">write.csv</span><span class="p">(</span><span class="n">observations</span><span class="p">,</span><span class="w"> </span><span class="s2">"inaturalist_records.csv"</span><span class="p">,</span><span class="w"> </span><span class="n">row.names</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">FALSE</span><span class="p">)</span><span class="w">
+</span><span class="n">cat</span><span class="p">(</span><span class="n">nrow</span><span class="p">(</span><span class="n">observations</span><span class="p">),</span><span class="w"> </span><span class="s2">"records of"</span><span class="p">,</span><span class="w"> </span><span class="nf">length</span><span class="p">(</span><span class="n">unique</span><span class="p">(</span><span class="n">observations</span><span class="o">$</span><span class="n">species</span><span class="p">)),</span><span class="w"> </span><span class="s2">"species\n"</span><span class="p">)</span><span class="w">
+</span><span class="n">print</span><span class="p">(</span><span class="n">head</span><span class="p">(</span><span class="n">sort</span><span class="p">(</span><span class="n">table</span><span class="p">(</span><span class="n">observations</span><span class="o">$</span><span class="n">species</span><span class="p">),</span><span class="w"> </span><span class="n">decreasing</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">TRUE</span><span class="p">),</span><span class="w"> </span><span class="m">5</span><span class="p">))</span><span class="w">
 
-            
+</span><span class="c1"># 3. Download photos, only those with an open licence, and keep the credit of the author</span><span class="w">
+</span><span class="n">open</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">observations</span><span class="p">[</span><span class="o">!</span><span class="nf">is.na</span><span class="p">(</span><span class="n">observations</span><span class="o">$</span><span class="n">photo</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="o">!</span><span class="nf">is.na</span><span class="p">(</span><span class="n">observations</span><span class="o">$</span><span class="n">licence</span><span class="p">),</span><span class="w"> </span><span class="p">]</span><span class="w">
+</span><span class="n">dir.create</span><span class="p">(</span><span class="s2">"photos"</span><span class="p">,</span><span class="w"> </span><span class="n">showWarnings</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">FALSE</span><span class="p">)</span><span class="w">
+</span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">i</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="nf">seq_len</span><span class="p">(</span><span class="nf">min</span><span class="p">(</span><span class="n">photos</span><span class="p">,</span><span class="w"> </span><span class="n">nrow</span><span class="p">(</span><span class="n">open</span><span class="p">))))</span><span class="w"> </span><span class="p">{</span><span class="w">
+  </span><span class="n">download.file</span><span class="p">(</span><span class="n">sub</span><span class="p">(</span><span class="s2">"square"</span><span class="p">,</span><span class="w"> </span><span class="s2">"medium"</span><span class="p">,</span><span class="w"> </span><span class="n">open</span><span class="o">$</span><span class="n">photo</span><span class="p">[</span><span class="n">i</span><span class="p">]),</span><span class="w"> </span><span class="n">file.path</span><span class="p">(</span><span class="s2">"photos"</span><span class="p">,</span><span class="w"> </span><span class="n">paste0</span><span class="p">(</span><span class="n">open</span><span class="o">$</span><span class="n">id</span><span class="p">[</span><span class="n">i</span><span class="p">],</span><span class="w"> </span><span class="s2">".jpg"</span><span class="p">)),</span><span class="w"> </span><span class="n">mode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"wb"</span><span class="p">,</span><span class="w"> </span><span class="n">quiet</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">TRUE</span><span class="p">)</span><span class="w">
+</span><span class="p">}</span><span class="w">
+</span><span class="n">write.csv</span><span class="p">(</span><span class="n">head</span><span class="p">(</span><span class="n">open</span><span class="p">[</span><span class="nf">c</span><span class="p">(</span><span class="s2">"id"</span><span class="p">,</span><span class="w"> </span><span class="s2">"species"</span><span class="p">,</span><span class="w"> </span><span class="s2">"licence"</span><span class="p">,</span><span class="w"> </span><span class="s2">"credit"</span><span class="p">)],</span><span class="w"> </span><span class="n">photos</span><span class="p">),</span><span class="w"> </span><span class="s2">"photos/credits.csv"</span><span class="p">,</span><span class="w"> </span><span class="n">row.names</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">FALSE</span><span class="p">)</span><span class="w">
 
-            
-
-          </div>
-      </div>
-
-      
-
-
-    
-    
-
-    
+</span><span class="c1"># 4. Plot the number of species in each group</span><span class="w">
+</span><span class="n">count</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">aggregate</span><span class="p">(</span><span class="n">species</span><span class="w"> </span><span class="o">~</span><span class="w"> </span><span class="n">group</span><span class="p">,</span><span class="w"> </span><span class="n">observations</span><span class="p">,</span><span class="w"> </span><span class="k">function</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="w"> </span><span class="nf">length</span><span class="p">(</span><span class="n">unique</span><span class="p">(</span><span class="n">x</span><span class="p">)))</span><span class="w">
+</span><span class="n">ggplot</span><span class="p">(</span><span class="n">count</span><span class="p">,</span><span class="w"> </span><span class="n">aes</span><span class="p">(</span><span class="n">reorder</span><span class="p">(</span><span class="n">group</span><span class="p">,</span><span class="w"> </span><span class="n">species</span><span class="p">),</span><span class="w"> </span><span class="n">species</span><span class="p">))</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">geom_col</span><span class="p">(</span><span class="n">fill</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"#6d40c6"</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">coord_flip</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w">
+  </span><span class="n">labs</span><span class="p">(</span><span class="n">x</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">NULL</span><span class="p">,</span><span class="w"> </span><span class="n">y</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Number of species"</span><span class="p">,</span><span class="w"> </span><span class="n">title</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"What people have recorded in the marine park"</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">theme_minimal</span><span class="p">()</span><span class="w">
+</span><span class="n">ggsave</span><span class="p">(</span><span class="s2">"figure.png"</span><span class="p">,</span><span class="w"> </span><span class="n">width</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">7</span><span class="p">,</span><span class="w"> </span><span class="n">height</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">4</span><span class="p">,</span><span class="w"> </span><span class="n">dpi</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">200</span><span class="p">,</span><span class="w"> </span><span class="n">bg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"white"</span><span class="p">)</span></code></pre></figure>
 
 </div>
+<div class="code-panel" role="tabpanel" id="code-py" aria-labelledby="tab-py" data-lang="py">
+<p class="code-install"><b>Install once:</b> <code>pip install matplotlib pandas requests</code></p>
+
+<figure class="highlight"><pre><code class="language-python" data-lang="python"><span class="c1"># Download biodiversity records and photos from iNaturalist
+</span><span class="kn">import</span> <span class="n">os</span>
+<span class="kn">import</span> <span class="n">time</span>
+<span class="kn">import</span> <span class="n">matplotlib.pyplot</span> <span class="k">as</span> <span class="n">plt</span>
+<span class="kn">import</span> <span class="n">pandas</span> <span class="k">as</span> <span class="n">pd</span>
+<span class="kn">import</span> <span class="n">requests</span>
+
+<span class="n">place</span> <span class="o">=</span> <span class="mi">128892</span>                             <span class="c1"># Parque Marinho Luiz Saldanha, Portugal: copy yours from the iNaturalist address bar
+</span><span class="n">maximum</span> <span class="o">=</span> <span class="mi">600</span>                              <span class="c1"># number of records to download
+</span><span class="n">photos</span> <span class="o">=</span> <span class="mi">5</span>                                 <span class="c1"># number of photos to download
+</span>
+<span class="c1"># 1. Research-grade records, 200 at a time. A pause of one second keeps us inside the limits of the service
+</span><span class="n">records</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">while</span> <span class="nf">len</span><span class="p">(</span><span class="n">records</span><span class="p">)</span> <span class="o">&lt;</span> <span class="n">maximum</span><span class="p">:</span>
+    <span class="n">search</span> <span class="o">=</span> <span class="p">{</span><span class="sh">"</span><span class="s">place_id</span><span class="sh">"</span><span class="p">:</span> <span class="n">place</span><span class="p">,</span> <span class="sh">"</span><span class="s">quality_grade</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">research</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">geo</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">true</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">order_by</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">id</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">order</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">asc</span><span class="sh">"</span><span class="p">,</span>
+              <span class="sh">"</span><span class="s">per_page</span><span class="sh">"</span><span class="p">:</span> <span class="mi">200</span><span class="p">,</span> <span class="sh">"</span><span class="s">page</span><span class="sh">"</span><span class="p">:</span> <span class="nf">len</span><span class="p">(</span><span class="n">records</span><span class="p">)</span> <span class="o">//</span> <span class="mi">200</span> <span class="o">+</span> <span class="mi">1</span><span class="p">}</span>
+    <span class="n">found</span> <span class="o">=</span> <span class="n">requests</span><span class="p">.</span><span class="nf">get</span><span class="p">(</span><span class="sh">"</span><span class="s">https://api.inaturalist.org/v1/observations</span><span class="sh">"</span><span class="p">,</span> <span class="n">params</span><span class="o">=</span><span class="n">search</span><span class="p">,</span> <span class="n">timeout</span><span class="o">=</span><span class="mi">60</span><span class="p">).</span><span class="nf">json</span><span class="p">()[</span><span class="sh">"</span><span class="s">results</span><span class="sh">"</span><span class="p">]</span>
+    <span class="n">records</span> <span class="o">+=</span> <span class="n">found</span>
+    <span class="k">if</span> <span class="nf">len</span><span class="p">(</span><span class="n">found</span><span class="p">)</span> <span class="o">&lt;</span> <span class="mi">200</span><span class="p">:</span>
+        <span class="k">break</span>
+    <span class="n">time</span><span class="p">.</span><span class="nf">sleep</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
+
+<span class="c1"># 2. Keep the useful fields in a table
+</span><span class="n">rows</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">records</span><span class="p">:</span>
+    <span class="n">lat</span><span class="p">,</span> <span class="n">lon</span> <span class="o">=</span> <span class="nf">map</span><span class="p">(</span><span class="nb">float</span><span class="p">,</span> <span class="n">r</span><span class="p">[</span><span class="sh">"</span><span class="s">location</span><span class="sh">"</span><span class="p">].</span><span class="nf">split</span><span class="p">(</span><span class="sh">"</span><span class="s">,</span><span class="sh">"</span><span class="p">))</span>
+    <span class="n">photo</span> <span class="o">=</span> <span class="n">r</span><span class="p">[</span><span class="sh">"</span><span class="s">photos</span><span class="sh">"</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="k">if</span> <span class="n">r</span><span class="p">[</span><span class="sh">"</span><span class="s">photos</span><span class="sh">"</span><span class="p">]</span> <span class="k">else</span> <span class="p">{}</span>
+    <span class="n">rows</span><span class="p">.</span><span class="nf">append</span><span class="p">({</span><span class="sh">"</span><span class="s">id</span><span class="sh">"</span><span class="p">:</span> <span class="n">r</span><span class="p">[</span><span class="sh">"</span><span class="s">id</span><span class="sh">"</span><span class="p">],</span> <span class="sh">"</span><span class="s">species</span><span class="sh">"</span><span class="p">:</span> <span class="n">r</span><span class="p">[</span><span class="sh">"</span><span class="s">taxon</span><span class="sh">"</span><span class="p">][</span><span class="sh">"</span><span class="s">name</span><span class="sh">"</span><span class="p">],</span> <span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">:</span> <span class="n">r</span><span class="p">[</span><span class="sh">"</span><span class="s">taxon</span><span class="sh">"</span><span class="p">].</span><span class="nf">get</span><span class="p">(</span><span class="sh">"</span><span class="s">iconic_taxon_name</span><span class="sh">"</span><span class="p">),</span> <span class="sh">"</span><span class="s">date</span><span class="sh">"</span><span class="p">:</span> <span class="n">r</span><span class="p">[</span><span class="sh">"</span><span class="s">observed_on</span><span class="sh">"</span><span class="p">],</span>
+                 <span class="sh">"</span><span class="s">lat</span><span class="sh">"</span><span class="p">:</span> <span class="n">lat</span><span class="p">,</span> <span class="sh">"</span><span class="s">lon</span><span class="sh">"</span><span class="p">:</span> <span class="n">lon</span><span class="p">,</span> <span class="sh">"</span><span class="s">photo</span><span class="sh">"</span><span class="p">:</span> <span class="n">photo</span><span class="p">.</span><span class="nf">get</span><span class="p">(</span><span class="sh">"</span><span class="s">url</span><span class="sh">"</span><span class="p">),</span> <span class="sh">"</span><span class="s">licence</span><span class="sh">"</span><span class="p">:</span> <span class="n">photo</span><span class="p">.</span><span class="nf">get</span><span class="p">(</span><span class="sh">"</span><span class="s">license_code</span><span class="sh">"</span><span class="p">),</span> <span class="sh">"</span><span class="s">credit</span><span class="sh">"</span><span class="p">:</span> <span class="n">photo</span><span class="p">.</span><span class="nf">get</span><span class="p">(</span><span class="sh">"</span><span class="s">attribution</span><span class="sh">"</span><span class="p">)})</span>
+<span class="n">observations</span> <span class="o">=</span> <span class="n">pd</span><span class="p">.</span><span class="nc">DataFrame</span><span class="p">(</span><span class="n">rows</span><span class="p">)</span>
+<span class="n">observations</span><span class="p">.</span><span class="nf">to_csv</span><span class="p">(</span><span class="sh">"</span><span class="s">inaturalist_records.csv</span><span class="sh">"</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="bp">False</span><span class="p">)</span>
+<span class="nf">print</span><span class="p">(</span><span class="nf">len</span><span class="p">(</span><span class="n">observations</span><span class="p">),</span> <span class="sh">"</span><span class="s">records of</span><span class="sh">"</span><span class="p">,</span> <span class="n">observations</span><span class="p">.</span><span class="n">species</span><span class="p">.</span><span class="nf">nunique</span><span class="p">(),</span> <span class="sh">"</span><span class="s">species</span><span class="sh">"</span><span class="p">)</span>
+<span class="nf">print</span><span class="p">(</span><span class="n">observations</span><span class="p">.</span><span class="n">species</span><span class="p">.</span><span class="nf">value_counts</span><span class="p">().</span><span class="nf">head</span><span class="p">(</span><span class="mi">5</span><span class="p">).</span><span class="nf">to_string</span><span class="p">())</span>
+
+<span class="c1"># 3. Download photos, only those with an open licence, and keep the credit of the author
+</span><span class="n">open_photos</span> <span class="o">=</span> <span class="n">observations</span><span class="p">.</span><span class="nf">dropna</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="sh">"</span><span class="s">photo</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">licence</span><span class="sh">"</span><span class="p">]).</span><span class="nf">head</span><span class="p">(</span><span class="n">photos</span><span class="p">)</span>
+<span class="n">os</span><span class="p">.</span><span class="nf">makedirs</span><span class="p">(</span><span class="sh">"</span><span class="s">photos</span><span class="sh">"</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="bp">True</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">photo</span> <span class="ow">in</span> <span class="n">open_photos</span><span class="p">.</span><span class="nf">itertuples</span><span class="p">():</span>
+    <span class="k">with</span> <span class="nf">open</span><span class="p">(</span><span class="sa">f</span><span class="sh">"</span><span class="s">photos/</span><span class="si">{</span><span class="n">photo</span><span class="p">.</span><span class="nb">id</span><span class="si">}</span><span class="s">.jpg</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">wb</span><span class="sh">"</span><span class="p">)</span> <span class="k">as</span> <span class="nb">file</span><span class="p">:</span>
+        <span class="nb">file</span><span class="p">.</span><span class="nf">write</span><span class="p">(</span><span class="n">requests</span><span class="p">.</span><span class="nf">get</span><span class="p">(</span><span class="n">photo</span><span class="p">.</span><span class="n">photo</span><span class="p">.</span><span class="nf">replace</span><span class="p">(</span><span class="sh">"</span><span class="s">square</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">medium</span><span class="sh">"</span><span class="p">),</span> <span class="n">timeout</span><span class="o">=</span><span class="mi">60</span><span class="p">).</span><span class="n">content</span><span class="p">)</span>
+<span class="n">open_photos</span><span class="p">[[</span><span class="sh">"</span><span class="s">id</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">species</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">licence</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">credit</span><span class="sh">"</span><span class="p">]].</span><span class="nf">to_csv</span><span class="p">(</span><span class="sh">"</span><span class="s">photos/credits.csv</span><span class="sh">"</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="bp">False</span><span class="p">)</span>
+
+<span class="c1"># 4. Plot the number of species in each group
+</span><span class="n">count</span> <span class="o">=</span> <span class="n">observations</span><span class="p">.</span><span class="nf">groupby</span><span class="p">(</span><span class="sh">"</span><span class="s">group</span><span class="sh">"</span><span class="p">).</span><span class="n">species</span><span class="p">.</span><span class="nf">nunique</span><span class="p">().</span><span class="nf">sort_values</span><span class="p">()</span>
+<span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="p">.</span><span class="nf">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">7</span><span class="p">,</span> <span class="mi">4</span><span class="p">))</span>
+<span class="n">ax</span><span class="p">.</span><span class="nf">barh</span><span class="p">(</span><span class="n">count</span><span class="p">.</span><span class="n">index</span><span class="p">,</span> <span class="n">count</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="sh">"</span><span class="s">#6d40c6</span><span class="sh">"</span><span class="p">)</span>
+<span class="n">ax</span><span class="p">.</span><span class="nf">set_xlabel</span><span class="p">(</span><span class="sh">"</span><span class="s">Number of species</span><span class="sh">"</span><span class="p">)</span>
+<span class="n">ax</span><span class="p">.</span><span class="nf">set_title</span><span class="p">(</span><span class="sh">"</span><span class="s">What people have recorded in the marine park</span><span class="sh">"</span><span class="p">,</span> <span class="n">loc</span><span class="o">=</span><span class="sh">"</span><span class="s">left</span><span class="sh">"</span><span class="p">)</span>
+<span class="n">ax</span><span class="p">.</span><span class="n">spines</span><span class="p">[[</span><span class="sh">"</span><span class="s">top</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">right</span><span class="sh">"</span><span class="p">]].</span><span class="nf">set_visible</span><span class="p">(</span><span class="bp">False</span><span class="p">)</span>
+<span class="n">fig</span><span class="p">.</span><span class="nf">savefig</span><span class="p">(</span><span class="sh">"</span><span class="s">figure.png</span><span class="sh">"</span><span class="p">,</span> <span class="n">dpi</span><span class="o">=</span><span class="mi">200</span><span class="p">,</span> <span class="n">bbox_inches</span><span class="o">=</span><span class="sh">"</span><span class="s">tight</span><span class="sh">"</span><span class="p">)</span></code></pre></figure>
+
+</div>
+</div>
+
+<h2 class="post-h">The result</h2>
+<p>The first 600 records include 141 species, with ringneck and tompot blennies among the most recorded. Species that are easy to photograph appear more often, which says as much about people as about nature. R and Python give the same table.</p>
+
+<figure class="code-figure"><img loading="lazy" decoding="async" src="/assets/images/code/inaturalist-records.webp" alt="Bar chart with most species in molluscs, followed by fishes and other animals" width="1400" height="800" /><figcaption>Number of species in each group, in the first 600 records.</figcaption></figure>
+
+<h2 class="post-h">Make it yours</h2>
+<ul class="arrow-list">
+<li>To find a place, open it on iNaturalist and copy the number in the address after <code>place_id=</code>.</li>
+<li>Increase <code>maximum</code>. The service gives up to 10,000 records per search. For more, download them through <a href="https://www.gbif.org" target="_blank" rel="noopener">GBIF</a>.</li>
+<li>Some records of threatened species have hidden coordinates. Check before using them in a map.</li>
+</ul>
 
 
+			</div>
+		</div>
+	</div>
+
+	<script>
+		// Animate the article text, headings and figures as they scroll into view (same effect as the rest of the site)
+		(function () {
+			var items = document.querySelectorAll('.post-content > *');
+			for (var i = 0; i < items.length; i++) {
+				var el = items[i], tag = el.tagName;
+				if (tag === 'SCRIPT' || tag === 'STYLE' || el.hasAttribute('data-sal')) continue;
+				el.setAttribute('data-sal', 'slide-up');
+				el.setAttribute('data-sal-duration', '600');
+			}
+		})();
+	</script>
+
+	<div class="container"><hr class="site-divider"></div>
+
+
+	<div class="container">
+		<div data-sal="slide-up" data-sal-duration="700">
+			<h2 class="section-title">More open code</h2>
+			<p class="font-family-primary margin-top-10">Other scripts and tools shared by our team.</p>
+		</div>
+		<div class="row margin-top-30">
+			<div class="col-12 col-sm-6 col-md-4 post-card" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+	<a href="/clean-species-records/" tabindex="-1" aria-hidden="true">
+		<img class="post-card-img box-shadow border-radius-05" src="/assets/images/cards/kristin-hoel-GvFpLsrKkn0-unsplash.jpg.webp" alt="" width="800" height="540" loading="lazy" decoding="async">
+	</a>
+	<h3 class="post-card-title"><a href="/clean-species-records/">Clean species records from OBIS and GBIF</a></h3>
+	<p class="post-card-text">Download, check and thin the records of a species from the two main open databases, ready for modelling.</p>
+</div>
+
+			<div class="col-12 col-sm-6 col-md-4 post-card" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
+	<a href="/species-distribution-model-machine-learning/" tabindex="-1" aria-hidden="true">
+		<img class="post-card-img box-shadow border-radius-05" src="/assets/images/cards/garibaldiia-ryba-vodorosli-okean.jpg.webp" alt="" width="800" height="540" loading="lazy" decoding="async">
+	</a>
+	<h3 class="post-card-title"><a href="/species-distribution-model-machine-learning/">Species distribution model with machine learning</a></h3>
+	<p class="post-card-text">Predict where a species can live with boosted trees, realistic responses and an honest test of accuracy.</p>
+</div>
+
+			<div class="col-12 col-sm-6 col-md-4 post-card" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
+	<a href="/project-species-future-climate/" tabindex="-1" aria-hidden="true">
+		<img class="post-card-img box-shadow border-radius-05" src="/assets/images/cards/C6.webp.webp" alt="" width="800" height="540" loading="lazy" decoding="async">
+	</a>
+	<h3 class="post-card-title"><a href="/project-species-future-climate/">Project a species into future climates</a></h3>
+	<p class="post-card-text">Map where a species may be lost, gained or kept by 2100 under two climate scenarios, and find its refugia.</p>
+</div>
+
+		</div>
+		<div class="button-row"><a class="button button-sm button-font-2 button-yellow button-radius" href="/code/">Explore all code</a></div>
+	</div>
+
+</article>
+<script src="/assets/js/code.js?v=1797969276" defer></script>
+
+</main>
+
+	<!-- Footer -->
+	<footer class="site-footer">
+		<div class="container">
+			<hr class="site-divider">
+			<div class="site-footer-grid">
+				<div class="site-footer-brand">
+					<h2>biodiversityDS<span class="brand-dot">.</span></h2>
+					<p>Centre of Marine Sciences<br>Faro, Portugal</p>
+				</div>
+				<nav aria-labelledby="ft-team">
+					<h2 id="ft-team">Team</h2>
+					<ul>
+						<li><a href="/about/">About</a></li>
+						<li><a href="/services/">Services</a></li>
+						<li><a href="/our-team/">Who we are</a></li>
+						<li><a href="/our-team/#opportunities">Opportunities</a></li>
+					</ul>
+				</nav>
+				<nav aria-labelledby="ft-outreach">
+					<h2 id="ft-outreach">Outreach</h2>
+					<ul>
+						<li><a href="/publications/">Publications</a></li>
+						<li><a href="/podcast/">Podcast</a></li>
+						<li><a href="/code/">R and Python code</a></li>
+						<li><a href="/llm-research/">LLMs for research</a></li>
+						<li><a href="/bio-oracle-climate-layers-ecological-distribution-modelling/">Climate data</a></li>
+						<li><a href="/biodiversity-data/">Biodiversity data</a></li>
+					</ul>
+				</nav>
+				<nav aria-labelledby="ft-connect">
+					<h2 id="ft-connect">Connect with us</h2>
+					<ul>
+						<li><a href="/contact/">Send a message</a></li>
+						<li><a href="https://bsky.app/profile/biodiversityds.bsky.social" target="_blank" rel="noopener">Follow on Bluesky</a></li>
+						<li><a href="https://x.com/jorgemfassis" target="_blank" rel="noopener">Follow on X</a></li>
+					</ul>
+				</nav>
+			</div>
+			<p class="site-footer-legal">&copy; 2026 Biodiversity Data Science</p>
+		</div>
+	</footer>
+
+</div><!-- end .wrapper -->
+
+<div class="scrolltotop">
+	<a class="button-circle button-circle-md button-circle-dark" href="#top" aria-label="Back to top"><i class="fa fa-angle-up" aria-hidden="true"></i></a>
+</div>
+
+<script src="/assets/js/site.js?v=1797969276"></script>
 
 	<!-- Google Analytics -->
 	<!-- Global site tag (gtag.js) - Google Analytics -->
@@ -386,78 +498,6 @@ df1.to_csv(outputFolder+'/dataFrame.csv', sep='\t', header=True)
 	</script>
 	<!-- End Google Analytics -->
 
-
-	<!-- Footer -->
-	<div class="section" style="margin-top: -60px">
-
-		<div class="container">
-			<div class="row">
-				<div class="col-12 col-lg-12 col-xl-12 text-center">
-
-					<hr>
-					
-				</div>
-			</div>
-
-			<div class="row margin-top-40">
-				<div class="col-3">
-
-					<h5>biodiversityDS<span style="color: #A22A2A">.</span></h5>
-					Centre of Marine Sciences<br>
-					Faro, Portugal
-				</div>
-				<div class="col-3">
-
-					<h5>Team</h5>
-					<a href="/about">About</a><br>
-					<a href="/services/">Services</a><br>
-					<a href="/our-team">Who we are</a><br>
-					<a href="/our-team#opportunities">Opportunities</a><br>
-					</p>
-
-				</div>
-				<div class="col-3">
-
-					<p>
-					<h5>Outreach</h5>
-					<a href="/publications">Publications</a><br>
-					<a href="/podcast">Podcast</a><br>
-					<a href="/code">R and Python code</a><br>
-					<a href="/bio-oracle-climate-layers-ecological-distribution-modelling/">Climate data</a><br>
-					<a href="/biodiversity-data">Biodiversity data</a><br>
-					</p>
-					
-				</div>				
-				<div class="col-3">
-
-					<h5>Connect with us</h5>			
-					<a href="/contact">Send an email</a><br>
-					<a href="https://bsky.app/profile/biodiversityds.bsky.social" target="_blank">Follow on Bluesky</a><br>
-					<a href="https://x.com/jorgemfassis" target="_blank">Follow on X</a>
-
-					
-
-					</p>
-
-				</div>
-
-			</div>
-		</div>
-
-	</div>
-
-<!-- end wrapper of header -->
-
-<div class="scrolltotop">
-  <a class="button-circle button-circle-md button-circle-dark" href="#">
-    <i class="fa fa-angle-up"></i>
-  </a>
-</div>
-
-<!-- JAVASCRIPTS -->
-<script src="/assets/plugins/jquery.min.js"></script>
-<script src="/assets/plugins/plugins.js"></script>
-<script src="/assets/js/functions.js"></script>
 </body>
 </html>
 

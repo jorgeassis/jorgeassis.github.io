@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+		<meta name="google-site-verification" content="bk_G_7OoYI8N9v856DPvFsz4-FtC0ahvjuZJXRyYHnU" />
+
+		<!-- SEO -->
+		<title>Which future habitats can a species reach? | BiodiversityDS</title>
+		<meta name="description" content="Limit range shifts by how far a species can spread over the sea, and see how much of its future habitat is out of reach.">
+		<link rel="canonical" href="https://www.biodiversitydatascience.com/reachable-future-habitats-dispersal/">
+		<meta property="og:site_name" content="Biodiversity Data Science" />
+		<meta property="og:title" content="Which future habitats can a species reach?" />
+		<meta property="og:description" content="Limit range shifts by how far a species can spread over the sea, and see how much of its future habitat is out of reach." />
+		<meta property="og:url" content="https://www.biodiversitydatascience.com/reachable-future-habitats-dispersal/" />
+		<meta property="og:type" content="article" />
+		<meta property="og:image" content="https://www.biodiversitydatascience.com/assets/images/posts/erick-morales-oyola-vHDLjO-iW8k-unsplash.jpg" />
+		<meta property="og:image:alt" content="Sunlight shining through a giant kelp forest" />
+		<meta property="og:locale" content="en_US" />
+		<meta property="article:published_time" content="2026-12-22T05:00:00+00:00" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:site" content="@jorgemfassis" />
+		<meta name="twitter:title" content="Which future habitats can a species reach?" />
+		<meta name="twitter:description" content="Limit range shifts by how far a species can spread over the sea, and see how much of its future habitat is out of reach." />
+		<meta name="twitter:image" content="https://www.biodiversitydatascience.com/assets/images/posts/erick-morales-oyola-vHDLjO-iW8k-unsplash.jpg" />
+		<meta name="keywords" content="Biodiversity Data Science, Conservation Data Analysis, UN 2030 Sustainable Development, Marine Biodiversity Conservation, Environmental Data Science">
+		<meta name="author" content="Jorge Assis">
+		<meta name="generator" content="Jekyll v4.3.3" />
+		<link rel="alternate" type="application/rss+xml" title="Biodiversity Data Science" href="https://www.biodiversitydatascience.com/feed.xml">
+		
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Which future habitats can a species reach?",
+  "author": { "@type": "ResearchOrganization", "@id": "https://www.biodiversitydatascience.com/#organization", "name": "Biodiversity Data Science", "url": "https://www.biodiversitydatascience.com/" },
+  "publisher": { "@type": "ResearchOrganization", "@id": "https://www.biodiversitydatascience.com/#organization", "name": "Biodiversity Data Science", "url": "https://www.biodiversitydatascience.com/" },
+  "name": "Which future habitats can a species reach?",
+  "description": "Limit range shifts by how far a species can spread over the sea, and see how much of its future habitat is out of reach.",
+  "url": "https://www.biodiversitydatascience.com/reachable-future-habitats-dispersal/",
+  "image": "https://www.biodiversitydatascience.com/assets/images/posts/erick-morales-oyola-vHDLjO-iW8k-unsplash.jpg",
+  "datePublished": "2026-12-22T05:00:00+00:00",
+  "keywords": ["connectivity","climate change","kelp forests"],
+  "mainEntityOfPage": "https://www.biodiversitydatascience.com/reachable-future-habitats-dispersal/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.biodiversitydatascience.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Open code", "item": "https://www.biodiversitydatascience.com/code/" },
+    { "@type": "ListItem", "position": 3, "name": "Which future habitats can a species reach?", "item": "https://www.biodiversitydatascience.com/reachable-future-habitats-dispersal/" }
+  ]
+}
+</script>
+		<!-- End SEO -->
+
+		<!-- Favicon -->
+    	<link href="/assets/images/bears.png" rel="shortcut icon">
+
+		<!-- Fonts -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+
+		<!-- CSS -->
+		<link href="/assets/plugins/bootstrap/bootstrap.min.css" rel="stylesheet">
+		<link href="/assets/plugins/sal/sal.min.css" rel="stylesheet">
+		<link href="/assets/css/main.css" rel="stylesheet">
+		<link href="/assets/css/site.css?v=1797969276" rel="stylesheet">
+
+		<link href="/assets/css/design.css?v=1797969276" rel="stylesheet">
+
+		<!-- Icons (loaded without holding up the page) -->
+		<link href="/assets/plugins/font-awesome/css/all.css" rel="stylesheet" media="print" onload="this.media='all'">
+		<noscript>
+			<link href="/assets/plugins/font-awesome/css/all.css" rel="stylesheet">
+			<style>[data-sal] { opacity: 1 !important; transform: none !important; }</style>
+		</noscript>
+
+<!-- Hover effect shared across the site: linked images grow slightly (about 7.5 px), buttons a little less (about 4.2 px), and both gain a soft shadow -->
+<style>
+	.button,
+	a:not([href="#"]) > img,
+	a:not([href="#"]) > .bg-image,
+	a > .tag-tile {
+		position: relative;
+		transition: transform 0.11s ease-out, box-shadow 0.11s ease-out, background-color 0.14s ease-out, color 0.14s ease-out;
+	}
+
+	/* Linked images and tiles */
+	a:not([href="#"]):hover > img,
+	a:not([href="#"]):focus-visible > img,
+	a:not([href="#"]):hover > .bg-image,
+	a:not([href="#"]):focus-visible > .bg-image,
+	a:hover > .tag-tile,
+	a:focus-visible > .tag-tile {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.03));
+		box-shadow: 0 18px 40px -8px rgba(24, 27, 30, 0.35);
+	}
+
+	/* Buttons (smaller shadow to suit their size) */
+	.button:hover,
+	.button:focus-visible,
+	a:hover > .button,
+	a:focus-visible > .button {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.028));
+		box-shadow: 0 8px 18px -6px rgba(24, 27, 30, 0.35);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.button, a > img, a > .bg-image, a > .tag-tile { transition: box-shadow 0.11s ease-out; }
+		.button:hover, .button:focus-visible, a:hover > .button, a:focus-visible > .button,
+		a:hover > img, a:focus-visible > img, a:hover > .bg-image, a:focus-visible > .bg-image,
+		a:hover > .tag-tile, a:focus-visible > .tag-tile { transform: none; }
+	}
+	/* Main menu items (except Data Science Academy): rounded box on hover, like the dropdown items */
+	@media (min-width: 992px) {
+		.header-menu .m-link.m-link-box { position: relative; z-index: 0; }
+		.header-menu .m-link.m-link-box::before {
+			content: "";
+			position: absolute;
+			left: -12px;
+			right: -12px;
+			top: 50%;
+			height: 36px;
+			transform: translateY(-50%);
+			background: #e8ecf1;
+			border-radius: 0.375em;
+			opacity: 0;
+			transition: opacity 0.14s ease-out;
+			z-index: -1;
+		}
+		.header-menu .m-link.m-link-box:hover::before,
+		.header-menu .m-link.m-link-box:focus-visible::before { opacity: 1; }
+	}
+</style>
+
+<script>
+	// Size the zoom of each element so it grows by a fixed amount in width, whatever its size
+	(function () {
+		var SEL = '.button, a:not([href="#"]) > img, a:not([href="#"]) > .bg-image, a > .tag-tile';
+		var GROW = 7.5;          // linked images and tiles
+		var GROW_BUTTON = 4.22;  // buttons
+		function prep(el) {
+			var w = el.offsetWidth;
+			var g = el.classList.contains('button') ? GROW_BUTTON : GROW;
+			if (w > 0) el.style.setProperty('--lift-scale', ((w + g) / w).toFixed(4));
+		}
+		function handle(e) {
+			var t = e.target;
+			if (!t || !t.closest) return;
+			var el = t.closest(SEL);
+			if (el) prep(el);
+			if (t.tagName === 'A') {
+				var kids = t.querySelectorAll(SEL);
+				for (var i = 0; i < kids.length; i++) prep(kids[i]);
+			}
+		}
+		document.addEventListener('mouseover', handle);
+		document.addEventListener('focusin', handle);
+	})();
+</script>
+
+</head>
+
+
+	<body id="top">
+		<a class="skip-link" href="#main">Skip to content</a>
+		<div class="wrapper">
+
+			<header class="header">
+				<div class="container">
+
+					<div class="logo">
+						<a class="logo-text" href="/">biodiversityDS<span class="brand-dot">.</span></a>
+					</div>
+
+					<nav class="header-menu-wrapper" id="site-menu" aria-label="Main">
+						<ul class="header-menu">
+							<li class="m-item"><a class="m-link m-link-box" href="/about/">About</a></li>
+							<li class="m-item"><a class="m-link m-link-box" href="/services/">Services</a></li>
+							<li class="m-item"><a class="m-link m-link-box" href="/projects/">Projects</a></li>
+							<li class="m-item"><a class="m-link m-link-box" href="/publications/">Publications</a></li>
+							<li class="m-item"><a class="m-link m-link-box" href="/podcast/">Podcast</a></li>
+							<li class="m-item">
+								<button type="button" class="m-link m-dropdown-toggle" aria-expanded="false" aria-controls="academy-menu">Data Science Academy</button>
+								<ul class="m-dropdown" id="academy-menu">
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/code/">R and Python code</a></li>
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/courses/">Data science courses</a></li>
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/llm-research/">LLMs for research</a></li>
+									<li class="m-dropdown-sep" role="separator"></li>
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/bio-oracle-climate-layers-ecological-distribution-modelling/">Climate data</a></li>
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/biodiversity-data/">Biodiversity data</a></li>
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/global-estimates-ocean-current-connectivity/">Connectivity data</a></li>
+								</ul>
+							</li>
+						</ul>
+						<a class="button button-xs button-ink header-cta" href="/contact/">Contact</a>
+						<button type="button" class="close-button" aria-label="Close menu"><span></span></button>
+					</nav>
+
+					<button type="button" class="m-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span></span></button>
+
+				</div>
+			</header>
+
+
+<main id="main" tabindex="-1">
+<article class="section">
+
+	<div class="container">
+		<div class="row margin-top-40">
+			<div class="col-12 col-lg-10 offset-lg-1">
+
+				<h1 class="section-title">Which future habitats can a species reach?</h1>
+				<p class="font-family-secondary text-dark margin-top-10">Limit range shifts by how far a species can spread over the sea, and see how much of its future habitat is out of reach.</p>
+
+				<div class="post-tags">
+					<a class="button button-xs button-font-2 button-yellow button-radius" href="/code/">open code</a>
+					<a class="button button-xs button-font-2 button-yellow button-radius" href="/tag/connectivity/">connectivity</a>
+					<a class="button button-xs button-font-2 button-yellow button-radius" href="/tag/climate-change/">climate change</a>
+					<a class="button button-xs button-font-2 button-yellow button-radius" href="/tag/kelp-forests/">kelp forests</a>
+				</div>
+
+			</div>
+		</div>
+		<div class="row margin-top-30">
+			<div class="col-12 col-lg-10 offset-lg-1">
+				<img class="post-hero box-shadow border-radius-05" src="/assets/images/posts/erick-morales-oyola-vHDLjO-iW8k-unsplash.jpg" alt="Sunlight shining through a giant kelp forest" width="1600" height="730" fetchpriority="high">
+			</div>
+		</div>
+
+		<div class="row margin-top-30">
+			<div class="col-12 col-lg-10 offset-lg-1 post-content text-justify">
+
+<p>Forecasts often assume that a species will occupy every new place with a suitable climate. In reality it has to get there. Many marine forests spread only a few kilometres per year, and land and deep water stand in the way.</p>
+
+<p>This is part 4 of a short course that follows one species, the golden kelp <i>Laminaria ochroleuca</i>, from raw records to its reachable future range. Run the parts in order and in the same folder, because each one uses the files of the previous one.</p>
+
+<ul class="code-series" aria-label="Parts of the course"><li><a class="chip" href="/clean-species-records/">1. Clean records</a></li><li><a class="chip" href="/species-distribution-model-machine-learning/">2. Model</a></li><li><a class="chip" href="/project-species-future-climate/">3. Future climate</a></li><li><a class="chip" href="/reachable-future-habitats-dispersal/" aria-current="page">4. Dispersal</a></li></ul>
+
+<ul class="code-facts">
+<li><b>You get:</b> a map of new habitats that are reachable or too far</li>
+<li><b>Data:</b> the maps of part 3</li>
+<li><b>Time:</b> less than a minute</li>
+</ul>
+
+<h2 class="post-h">How it works</h2>
+<p>The code measures the shortest distance <b>by sea</b> from today’s habitat to each new one, going around land. It then compares that distance with how far the species can spread in the time available. Everything else in the forecast stays the same, so the difference is the effect of dispersal alone.</p>
+
+<h2 class="post-h">The code</h2>
+<p>Choose your language. Both versions do the same steps, in the same order.</p>
+
+<div class="code-tabs" data-name="reachable-future-habitats">
+<div class="code-bar">
+<div class="code-choice" role="tablist" aria-label="Programming language"><button type="button" role="tab" id="tab-r" aria-controls="code-r" aria-selected="true" data-lang="R">R</button><button type="button" role="tab" id="tab-py" aria-controls="code-py" aria-selected="false" tabindex="-1" data-lang="py">Python</button></div>
+<div class="code-actions"><button type="button" data-code-copy="" aria-live="polite">Copy</button><button type="button" data-code-download="">Download</button></div>
+</div>
+<div class="code-panel" role="tabpanel" id="code-r" aria-labelledby="tab-r" data-lang="R">
+<p class="code-install"><b>Install once:</b> <code>install.packages(c("terra", "ggplot2", "tidyterra"))</code></p>
+
+<figure class="highlight"><pre><code class="language-r" data-lang="r"><span class="c1"># Which future habitats can a species reach? Range shifts limited by dispersal</span><span class="w">
+</span><span class="c1"># Run "Project a species into future climates" first: this script reads its files</span><span class="w">
+</span><span class="n">library</span><span class="p">(</span><span class="n">terra</span><span class="p">)</span><span class="w">
+</span><span class="n">library</span><span class="p">(</span><span class="n">ggplot2</span><span class="p">)</span><span class="w">
+</span><span class="n">library</span><span class="p">(</span><span class="n">tidyterra</span><span class="p">)</span><span class="w">
+
+</span><span class="n">km_per_year</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="m">2</span><span class="w">                           </span><span class="c1"># how fast the species can spread: change it for yours</span><span class="w">
+</span><span class="n">years</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="m">80</span><span class="w">                                </span><span class="c1"># from 2010-2020 to 2090-2100</span><span class="w">
+</span><span class="n">scenario</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="s2">"high"</span><span class="w">                         </span><span class="c1"># "paris" or "high"</span><span class="w">
+
+</span><span class="c1"># 1. Suitable places today and in the future, on an equal-distance grid of 5 km</span><span class="w">
+</span><span class="n">maps</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">project</span><span class="p">(</span><span class="n">rast</span><span class="p">(</span><span class="s2">"kelp_future.tif"</span><span class="p">),</span><span class="w"> </span><span class="s2">"+proj=laea +lat_0=44 +lon_0=-8"</span><span class="p">,</span><span class="w"> </span><span class="n">res</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">5000</span><span class="p">,</span><span class="w"> </span><span class="n">method</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"near"</span><span class="p">)</span><span class="w">
+</span><span class="n">today</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">maps</span><span class="o">$</span><span class="n">today</span><span class="w">
+</span><span class="n">future</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">maps</span><span class="p">[[</span><span class="n">scenario</span><span class="p">]]</span><span class="w">
+</span><span class="n">sea</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">project</span><span class="p">(</span><span class="o">!</span><span class="nf">is.na</span><span class="p">(</span><span class="n">rast</span><span class="p">(</span><span class="s2">"thetao_baseline_2000_2019_depthsurf_thetao_ltmin_2010.nc"</span><span class="p">)),</span><span class="w"> </span><span class="n">maps</span><span class="p">,</span><span class="w"> </span><span class="n">method</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"near"</span><span class="p">)</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="m">1</span><span class="w">
+
+</span><span class="c1"># 2. Distance by sea from today's habitat. Land cannot be crossed</span><span class="w">
+</span><span class="n">occupied</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="o">!</span><span class="nf">is.na</span><span class="p">(</span><span class="n">today</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="n">today</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="m">1</span><span class="w">
+</span><span class="n">friction</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">ifel</span><span class="p">(</span><span class="n">sea</span><span class="p">,</span><span class="w"> </span><span class="m">1</span><span class="p">,</span><span class="w"> </span><span class="kc">NA</span><span class="p">)</span><span class="w">
+</span><span class="n">friction</span><span class="p">[</span><span class="n">occupied</span><span class="p">]</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="m">0</span><span class="w">                    </span><span class="c1"># start here</span><span class="w">
+</span><span class="n">km</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">costDist</span><span class="p">(</span><span class="n">friction</span><span class="p">,</span><span class="w"> </span><span class="n">target</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">0</span><span class="p">)</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="m">1000</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="m">2.5</span><span class="w">        </span><span class="c1"># terra counts only half of the first cell</span><span class="w">
+
+</span><span class="c1"># 3. New habitat is reachable if the species can get there in time</span><span class="w">
+</span><span class="n">gained</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="o">!</span><span class="nf">is.na</span><span class="p">(</span><span class="n">future</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="n">future</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="m">1</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="o">!</span><span class="n">occupied</span><span class="w">
+</span><span class="n">near</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="o">!</span><span class="nf">is.na</span><span class="p">(</span><span class="n">km</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="n">km</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">km_per_year</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">years</span><span class="w">
+</span><span class="n">kept</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="o">!</span><span class="nf">is.na</span><span class="p">(</span><span class="n">future</span><span class="p">)</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="n">future</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="m">1</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="n">occupied</span><span class="w">
+</span><span class="n">fate</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">ifel</span><span class="p">(</span><span class="n">gained</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="n">near</span><span class="p">,</span><span class="w"> </span><span class="m">1</span><span class="p">,</span><span class="w"> </span><span class="n">ifel</span><span class="p">(</span><span class="n">gained</span><span class="p">,</span><span class="w"> </span><span class="m">2</span><span class="p">,</span><span class="w"> </span><span class="n">ifel</span><span class="p">(</span><span class="n">kept</span><span class="p">,</span><span class="w"> </span><span class="m">3</span><span class="p">,</span><span class="w"> </span><span class="kc">NA</span><span class="p">)))</span><span class="w">
+</span><span class="n">levels</span><span class="p">(</span><span class="n">fate</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">data.frame</span><span class="p">(</span><span class="n">value</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">1</span><span class="o">:</span><span class="m">3</span><span class="p">,</span><span class="w"> </span><span class="n">fate</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="s2">"New and reachable"</span><span class="p">,</span><span class="w"> </span><span class="s2">"New but too far"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Already occupied"</span><span class="p">))</span><span class="w">
+
+</span><span class="c1"># 4. How much does dispersal change the forecast?</span><span class="w">
+</span><span class="n">area</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">as.vector</span><span class="p">(</span><span class="n">global</span><span class="p">(</span><span class="n">fate</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="m">1</span><span class="p">,</span><span class="w"> </span><span class="s2">"sum"</span><span class="p">,</span><span class="w"> </span><span class="n">na.rm</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">TRUE</span><span class="p">)[</span><span class="m">1</span><span class="p">,</span><span class="w"> </span><span class="m">1</span><span class="p">])</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="m">25</span><span class="w">
+</span><span class="n">missed</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">as.vector</span><span class="p">(</span><span class="n">global</span><span class="p">(</span><span class="n">fate</span><span class="w"> </span><span class="o">==</span><span class="w"> </span><span class="m">2</span><span class="p">,</span><span class="w"> </span><span class="s2">"sum"</span><span class="p">,</span><span class="w"> </span><span class="n">na.rm</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">TRUE</span><span class="p">)[</span><span class="m">1</span><span class="p">,</span><span class="w"> </span><span class="m">1</span><span class="p">])</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="m">25</span><span class="w">
+</span><span class="n">cat</span><span class="p">(</span><span class="n">sprintf</span><span class="p">(</span><span class="s2">"New habitat: %.0f km2. Reachable: %.0f km2 (%.0f%%)\n"</span><span class="p">,</span><span class="w"> </span><span class="n">area</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">missed</span><span class="p">,</span><span class="w"> </span><span class="n">area</span><span class="p">,</span><span class="w"> </span><span class="m">100</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">area</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="p">(</span><span class="n">area</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">missed</span><span class="p">)))</span><span class="w">
+
+</span><span class="c1"># 5. Map</span><span class="w">
+</span><span class="n">land</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">project</span><span class="p">(</span><span class="n">vect</span><span class="p">(</span><span class="s2">"/vsizip//vsicurl/https://naciscdn.org/naturalearth/10m/physical/ne_10m_land.zip/ne_10m_land.shp"</span><span class="p">)</span><span class="w"> </span><span class="o">|&gt;</span><span class="w"> </span><span class="n">crop</span><span class="p">(</span><span class="n">ext</span><span class="p">(</span><span class="m">-40</span><span class="p">,</span><span class="w"> </span><span class="m">25</span><span class="p">,</span><span class="w"> </span><span class="m">20</span><span class="p">,</span><span class="w"> </span><span class="m">70</span><span class="p">)),</span><span class="w"> </span><span class="n">crs</span><span class="p">(</span><span class="n">fate</span><span class="p">))</span><span class="w">
+</span><span class="n">ggplot</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w">
+  </span><span class="n">geom_spatvector</span><span class="p">(</span><span class="n">data</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">land</span><span class="p">,</span><span class="w"> </span><span class="n">fill</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"#dfe3ed"</span><span class="p">,</span><span class="w"> </span><span class="n">colour</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">NA</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w">
+  </span><span class="n">geom_spatraster</span><span class="p">(</span><span class="n">data</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">fate</span><span class="p">,</span><span class="w"> </span><span class="n">maxcell</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">Inf</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w">
+  </span><span class="n">scale_fill_manual</span><span class="p">(</span><span class="n">values</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="s2">"#2a9d8f"</span><span class="p">,</span><span class="w"> </span><span class="s2">"#f7a531"</span><span class="p">,</span><span class="w"> </span><span class="s2">"#6d40c6"</span><span class="p">),</span><span class="w"> </span><span class="n">na.value</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">NA</span><span class="p">,</span><span class="w"> </span><span class="n">na.translate</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">FALSE</span><span class="p">,</span><span class="w"> </span><span class="n">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">NULL</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w">
+  </span><span class="n">coord_sf</span><span class="p">(</span><span class="n">xlim</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ext</span><span class="p">(</span><span class="n">fate</span><span class="p">)[</span><span class="m">1</span><span class="o">:</span><span class="m">2</span><span class="p">],</span><span class="w"> </span><span class="n">ylim</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">ext</span><span class="p">(</span><span class="n">fate</span><span class="p">)[</span><span class="m">3</span><span class="o">:</span><span class="m">4</span><span class="p">],</span><span class="w"> </span><span class="n">expand</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">FALSE</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w">
+  </span><span class="n">labs</span><span class="p">(</span><span class="n">title</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">paste0</span><span class="p">(</span><span class="s2">"Spreading "</span><span class="p">,</span><span class="w"> </span><span class="n">km_per_year</span><span class="p">,</span><span class="w"> </span><span class="s2">" km per year for "</span><span class="p">,</span><span class="w"> </span><span class="n">years</span><span class="p">,</span><span class="w"> </span><span class="s2">" years"</span><span class="p">))</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">theme_minimal</span><span class="p">()</span><span class="w">
+</span><span class="n">ggsave</span><span class="p">(</span><span class="s2">"figure.png"</span><span class="p">,</span><span class="w"> </span><span class="n">width</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">7</span><span class="p">,</span><span class="w"> </span><span class="n">height</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">7</span><span class="p">,</span><span class="w"> </span><span class="n">dpi</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">200</span><span class="p">,</span><span class="w"> </span><span class="n">bg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"white"</span><span class="p">)</span></code></pre></figure>
+
+</div>
+<div class="code-panel" role="tabpanel" id="code-py" aria-labelledby="tab-py" data-lang="py">
+<p class="code-install"><b>Install once:</b> <code>pip install geopandas matplotlib numpy rioxarray xarray scikit-image netcdf4</code></p>
+
+<figure class="highlight"><pre><code class="language-python" data-lang="python"><span class="c1"># Which future habitats can a species reach? Range shifts limited by dispersal
+# Run "Project a species into future climates" first: this script reads its files
+</span><span class="kn">import</span> <span class="n">geopandas</span> <span class="k">as</span> <span class="n">gpd</span>
+<span class="kn">import</span> <span class="n">matplotlib.pyplot</span> <span class="k">as</span> <span class="n">plt</span>
+<span class="kn">import</span> <span class="n">numpy</span> <span class="k">as</span> <span class="n">np</span>
+<span class="kn">import</span> <span class="n">rioxarray</span>                           <span class="c1"># adds map projections to xarray
+</span><span class="kn">import</span> <span class="n">xarray</span> <span class="k">as</span> <span class="n">xr</span>
+<span class="kn">from</span> <span class="n">matplotlib.colors</span> <span class="kn">import</span> <span class="n">ListedColormap</span>
+<span class="kn">from</span> <span class="n">matplotlib.patches</span> <span class="kn">import</span> <span class="n">Patch</span>
+<span class="kn">from</span> <span class="n">skimage.graph</span> <span class="kn">import</span> <span class="n">MCP_Geometric</span>
+
+<span class="n">km_per_year</span> <span class="o">=</span> <span class="mi">2</span>                            <span class="c1"># how fast the species can spread: change it for yours
+</span><span class="n">years</span> <span class="o">=</span> <span class="mi">80</span>                                 <span class="c1"># from 2010-2020 to 2090-2100
+</span><span class="n">scenario</span> <span class="o">=</span> <span class="sh">"</span><span class="s">high</span><span class="sh">"</span>                          <span class="c1"># "paris" or "high"
+</span>
+<span class="c1"># 1. Suitable places today and in the future, on an equal-distance grid of 5 km
+</span><span class="n">projection</span> <span class="o">=</span> <span class="sh">"</span><span class="s">+proj=laea +lat_0=44 +lon_0=-8</span><span class="sh">"</span>
+<span class="n">maps</span> <span class="o">=</span> <span class="n">xr</span><span class="p">.</span><span class="nf">open_dataset</span><span class="p">(</span><span class="sh">"</span><span class="s">kelp_future.nc</span><span class="sh">"</span><span class="p">)</span>
+<span class="n">maps</span><span class="p">[</span><span class="sh">"</span><span class="s">sea</span><span class="sh">"</span><span class="p">]</span> <span class="o">=</span> <span class="n">xr</span><span class="p">.</span><span class="nf">open_dataset</span><span class="p">(</span><span class="sh">"</span><span class="s">thetao_baseline_2000_2019_depthsurf_thetao_ltmin_2010.nc</span><span class="sh">"</span><span class="p">)[</span><span class="sh">"</span><span class="s">thetao_ltmin</span><span class="sh">"</span><span class="p">].</span><span class="nf">squeeze</span><span class="p">(</span><span class="n">drop</span><span class="o">=</span><span class="bp">True</span><span class="p">)</span>
+<span class="n">maps</span> <span class="o">=</span> <span class="n">maps</span><span class="p">.</span><span class="nf">rename</span><span class="p">(</span><span class="n">longitude</span><span class="o">=</span><span class="sh">"</span><span class="s">x</span><span class="sh">"</span><span class="p">,</span> <span class="n">latitude</span><span class="o">=</span><span class="sh">"</span><span class="s">y</span><span class="sh">"</span><span class="p">).</span><span class="n">rio</span><span class="p">.</span><span class="nf">write_crs</span><span class="p">(</span><span class="mi">4326</span><span class="p">).</span><span class="n">rio</span><span class="p">.</span><span class="nf">reproject</span><span class="p">(</span><span class="n">projection</span><span class="p">,</span> <span class="n">resolution</span><span class="o">=</span><span class="mi">5000</span><span class="p">)</span>
+<span class="n">today</span><span class="p">,</span> <span class="n">future</span><span class="p">,</span> <span class="n">sea</span> <span class="o">=</span> <span class="n">maps</span><span class="p">[</span><span class="sh">"</span><span class="s">today</span><span class="sh">"</span><span class="p">].</span><span class="nf">to_numpy</span><span class="p">(),</span> <span class="n">maps</span><span class="p">[</span><span class="n">scenario</span><span class="p">].</span><span class="nf">to_numpy</span><span class="p">(),</span> <span class="n">maps</span><span class="p">[</span><span class="sh">"</span><span class="s">sea</span><span class="sh">"</span><span class="p">].</span><span class="nf">notnull</span><span class="p">().</span><span class="nf">to_numpy</span><span class="p">()</span>
+
+<span class="c1"># 2. Distance by sea from today's habitat. Land cannot be crossed
+</span><span class="n">occupied</span> <span class="o">=</span> <span class="n">today</span> <span class="o">==</span> <span class="mi">1</span>
+<span class="n">friction</span> <span class="o">=</span> <span class="n">np</span><span class="p">.</span><span class="nf">where</span><span class="p">(</span><span class="n">sea</span> <span class="o">|</span> <span class="n">occupied</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.0</span><span class="p">)</span>      <span class="c1"># negative values are barriers
+</span><span class="n">steps</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="nc">MCP_Geometric</span><span class="p">(</span><span class="n">friction</span><span class="p">).</span><span class="nf">find_costs</span><span class="p">(</span><span class="n">np</span><span class="p">.</span><span class="nf">argwhere</span><span class="p">(</span><span class="n">occupied</span><span class="p">))</span>
+<span class="n">km</span> <span class="o">=</span> <span class="n">steps</span> <span class="o">*</span> <span class="mi">5</span>
+
+<span class="c1"># 3. New habitat is reachable if the species can get there in time
+</span><span class="n">gained</span> <span class="o">=</span> <span class="p">(</span><span class="n">future</span> <span class="o">==</span> <span class="mi">1</span><span class="p">)</span> <span class="o">&amp;</span> <span class="o">~</span><span class="n">occupied</span>
+<span class="n">fate</span> <span class="o">=</span> <span class="n">np</span><span class="p">.</span><span class="nf">full</span><span class="p">(</span><span class="n">today</span><span class="p">.</span><span class="n">shape</span><span class="p">,</span> <span class="n">np</span><span class="p">.</span><span class="n">nan</span><span class="p">)</span>
+<span class="n">fate</span><span class="p">[</span><span class="n">gained</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">km</span> <span class="o">&lt;=</span> <span class="n">km_per_year</span> <span class="o">*</span> <span class="n">years</span><span class="p">)]</span> <span class="o">=</span> <span class="mi">1</span>
+<span class="n">fate</span><span class="p">[</span><span class="n">gained</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">km</span> <span class="o">&gt;</span> <span class="n">km_per_year</span> <span class="o">*</span> <span class="n">years</span><span class="p">)]</span> <span class="o">=</span> <span class="mi">2</span>
+<span class="n">fate</span><span class="p">[(</span><span class="n">future</span> <span class="o">==</span> <span class="mi">1</span><span class="p">)</span> <span class="o">&amp;</span> <span class="n">occupied</span><span class="p">]</span> <span class="o">=</span> <span class="mi">3</span>
+
+<span class="c1"># 4. How much does dispersal change the forecast?
+</span><span class="n">area</span><span class="p">,</span> <span class="n">missed</span> <span class="o">=</span> <span class="p">(</span><span class="n">fate</span> <span class="o">==</span> <span class="mi">1</span><span class="p">).</span><span class="nf">sum</span><span class="p">()</span> <span class="o">*</span> <span class="mi">25</span><span class="p">,</span> <span class="p">(</span><span class="n">fate</span> <span class="o">==</span> <span class="mi">2</span><span class="p">).</span><span class="nf">sum</span><span class="p">()</span> <span class="o">*</span> <span class="mi">25</span>
+<span class="nf">print</span><span class="p">(</span><span class="sa">f</span><span class="sh">"</span><span class="s">New habitat: </span><span class="si">{</span><span class="n">area</span> <span class="o">+</span> <span class="n">missed</span><span class="si">}</span><span class="s"> km2. Reachable: </span><span class="si">{</span><span class="n">area</span><span class="si">}</span><span class="s"> km2 (</span><span class="si">{</span><span class="mi">100</span> <span class="o">*</span> <span class="n">area</span> <span class="o">/</span> <span class="p">(</span><span class="n">area</span> <span class="o">+</span> <span class="n">missed</span><span class="p">)</span><span class="si">:</span><span class="p">.</span><span class="mi">0</span><span class="n">f</span><span class="si">}</span><span class="s">%)</span><span class="sh">"</span><span class="p">)</span>
+
+<span class="c1"># 5. Map
+</span><span class="n">colours</span> <span class="o">=</span> <span class="p">{</span><span class="sh">"</span><span class="s">New and reachable</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">#2a9d8f</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">New but too far</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">#f7a531</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">Already occupied</span><span class="sh">"</span><span class="p">:</span> <span class="sh">"</span><span class="s">#6d40c6</span><span class="sh">"</span><span class="p">}</span>
+<span class="n">land</span> <span class="o">=</span> <span class="n">gpd</span><span class="p">.</span><span class="nf">read_file</span><span class="p">(</span><span class="sh">"</span><span class="s">https://naciscdn.org/naturalearth/10m/physical/ne_10m_land.zip</span><span class="sh">"</span><span class="p">).</span><span class="nf">clip</span><span class="p">((</span><span class="o">-</span><span class="mi">40</span><span class="p">,</span> <span class="mi">20</span><span class="p">,</span> <span class="mi">25</span><span class="p">,</span> <span class="mi">70</span><span class="p">)).</span><span class="nf">to_crs</span><span class="p">(</span><span class="n">projection</span><span class="p">)</span>
+<span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="p">.</span><span class="nf">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">7</span><span class="p">,</span> <span class="mi">7</span><span class="p">))</span>
+<span class="n">land</span><span class="p">.</span><span class="nf">plot</span><span class="p">(</span><span class="n">ax</span><span class="o">=</span><span class="n">ax</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="sh">"</span><span class="s">#dfe3ed</span><span class="sh">"</span><span class="p">)</span>
+<span class="n">ax</span><span class="p">.</span><span class="nf">pcolormesh</span><span class="p">(</span><span class="n">maps</span><span class="p">.</span><span class="n">x</span><span class="p">,</span> <span class="n">maps</span><span class="p">.</span><span class="n">y</span><span class="p">,</span> <span class="n">fate</span><span class="p">,</span> <span class="n">cmap</span><span class="o">=</span><span class="nc">ListedColormap</span><span class="p">(</span><span class="nf">list</span><span class="p">(</span><span class="n">colours</span><span class="p">.</span><span class="nf">values</span><span class="p">())),</span> <span class="n">vmin</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">vmax</span><span class="o">=</span><span class="mf">3.5</span><span class="p">)</span>
+<span class="n">ax</span><span class="p">.</span><span class="nf">set</span><span class="p">(</span><span class="n">xlim</span><span class="o">=</span><span class="p">(</span><span class="n">maps</span><span class="p">.</span><span class="n">x</span><span class="p">.</span><span class="nf">min</span><span class="p">(),</span> <span class="n">maps</span><span class="p">.</span><span class="n">x</span><span class="p">.</span><span class="nf">max</span><span class="p">()),</span> <span class="n">ylim</span><span class="o">=</span><span class="p">(</span><span class="n">maps</span><span class="p">.</span><span class="n">y</span><span class="p">.</span><span class="nf">min</span><span class="p">(),</span> <span class="n">maps</span><span class="p">.</span><span class="n">y</span><span class="p">.</span><span class="nf">max</span><span class="p">()),</span> <span class="n">xticks</span><span class="o">=</span><span class="p">[],</span> <span class="n">yticks</span><span class="o">=</span><span class="p">[])</span>
+<span class="n">ax</span><span class="p">.</span><span class="nf">set_title</span><span class="p">(</span><span class="sa">f</span><span class="sh">"</span><span class="s">Spreading </span><span class="si">{</span><span class="n">km_per_year</span><span class="si">}</span><span class="s"> km per year for </span><span class="si">{</span><span class="n">years</span><span class="si">}</span><span class="s"> years</span><span class="sh">"</span><span class="p">,</span> <span class="n">loc</span><span class="o">=</span><span class="sh">"</span><span class="s">left</span><span class="sh">"</span><span class="p">)</span>
+<span class="n">ax</span><span class="p">.</span><span class="nf">legend</span><span class="p">(</span><span class="n">handles</span><span class="o">=</span><span class="p">[</span><span class="nc">Patch</span><span class="p">(</span><span class="n">color</span><span class="o">=</span><span class="n">c</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="n">n</span><span class="p">)</span> <span class="k">for</span> <span class="n">n</span><span class="p">,</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">colours</span><span class="p">.</span><span class="nf">items</span><span class="p">()],</span> <span class="n">loc</span><span class="o">=</span><span class="sh">"</span><span class="s">lower left</span><span class="sh">"</span><span class="p">,</span> <span class="n">frameon</span><span class="o">=</span><span class="bp">False</span><span class="p">)</span>
+<span class="n">fig</span><span class="p">.</span><span class="nf">savefig</span><span class="p">(</span><span class="sh">"</span><span class="s">figure.png</span><span class="sh">"</span><span class="p">,</span> <span class="n">dpi</span><span class="o">=</span><span class="mi">200</span><span class="p">,</span> <span class="n">bbox_inches</span><span class="o">=</span><span class="sh">"</span><span class="s">tight</span><span class="sh">"</span><span class="p">)</span></code></pre></figure>
+
+</div>
+</div>
+
+<h2 class="post-h">The result</h2>
+<p>With a spread of 2 km per year, only about 70% of the new habitat can be reached by the end of the century. The Irish Sea becomes suitable but stays out of reach. R and Python agree within two percentage points.</p>
+
+<figure class="code-figure"><img loading="lazy" decoding="async" src="/assets/images/code/reachable-future-habitats.webp" alt="Map showing reachable new kelp habitat around Ireland and western Scotland, and unreachable habitat in the Irish Sea" width="1400" height="1400" /><figcaption>New habitat under high emissions that can be reached in 80 years, at 2 km per year.</figcaption></figure>
+
+<h2 class="post-h">Make it yours</h2>
+<ul class="arrow-list">
+<li>The speed is an assumption, not a measurement. Change <code>km_per_year</code> and see how much the answer depends on it.</li>
+<li>Set <code>scenario</code> to <code>"paris"</code> to compare.</li>
+<li>Real dispersal follows currents and seasons. For that, see <a href="/larval-drift-simulation/">how to simulate larval drift</a> and our <a href="/global-estimates-ocean-current-connectivity/">global connectivity data</a>.</li>
+</ul>
+
+
+			</div>
+		</div>
+		<div class="row margin-top-40">
+			<div class="col-12 col-lg-10 offset-lg-1" data-sal="slide-up" data-sal-duration="700">
+				<div class="reference-box border-radius-10 bg-light-purple">
+					<h2 class="section-title">Main reference</h2>
+					<p>Assis, J., Fragkopoulou, E., Serrão, E. A., & Araújo, M. B. (2026). Oceanographic connectivity strongly restricts future range expansions of critical marine forest species. Npj Biodiversity, 5(1), 10.</p>
+					<div class="button-row">
+						<a class="button button-xs button-font-2 button-purple button-radius" target="_blank" rel="noopener" href="https://doi.org/10.1038/s44185-026-00123-y">Access publication</a>
+						<button type="button" class="button button-xs button-font-2 button-yellow button-radius" data-copy="Assis, J., Fragkopoulou, E., Serrão, E. A., &amp; Araújo, M. B. (2026). Oceanographic connectivity strongly restricts future range expansions of critical marine forest species. Npj Biodiversity, 5(1), 10. https://doi.org/10.1038/s44185-026-00123-y" aria-live="polite">Copy citation</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<script>
+		// Animate the article text, headings and figures as they scroll into view (same effect as the rest of the site)
+		(function () {
+			var items = document.querySelectorAll('.post-content > *');
+			for (var i = 0; i < items.length; i++) {
+				var el = items[i], tag = el.tagName;
+				if (tag === 'SCRIPT' || tag === 'STYLE' || el.hasAttribute('data-sal')) continue;
+				el.setAttribute('data-sal', 'slide-up');
+				el.setAttribute('data-sal-duration', '600');
+			}
+		})();
+	</script>
+
+	<div class="container"><hr class="site-divider"></div>
+
+
+	<div class="container">
+		<div data-sal="slide-up" data-sal-duration="700">
+			<h2 class="section-title">More open code</h2>
+			<p class="font-family-primary margin-top-10">Other scripts and tools shared by our team.</p>
+		</div>
+		<div class="row margin-top-30">
+			<div class="col-12 col-sm-6 col-md-4 post-card" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+	<a href="/clean-species-records/" tabindex="-1" aria-hidden="true">
+		<img class="post-card-img box-shadow border-radius-05" src="/assets/images/cards/kristin-hoel-GvFpLsrKkn0-unsplash.jpg.webp" alt="" width="800" height="540" loading="lazy" decoding="async">
+	</a>
+	<h3 class="post-card-title"><a href="/clean-species-records/">Clean species records from OBIS and GBIF</a></h3>
+	<p class="post-card-text">Download, check and thin the records of a species from the two main open databases, ready for modelling.</p>
+</div>
+
+			<div class="col-12 col-sm-6 col-md-4 post-card" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
+	<a href="/species-distribution-model-machine-learning/" tabindex="-1" aria-hidden="true">
+		<img class="post-card-img box-shadow border-radius-05" src="/assets/images/cards/garibaldiia-ryba-vodorosli-okean.jpg.webp" alt="" width="800" height="540" loading="lazy" decoding="async">
+	</a>
+	<h3 class="post-card-title"><a href="/species-distribution-model-machine-learning/">Species distribution model with machine learning</a></h3>
+	<p class="post-card-text">Predict where a species can live with boosted trees, realistic responses and an honest test of accuracy.</p>
+</div>
+
+			<div class="col-12 col-sm-6 col-md-4 post-card" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
+	<a href="/project-species-future-climate/" tabindex="-1" aria-hidden="true">
+		<img class="post-card-img box-shadow border-radius-05" src="/assets/images/cards/C6.webp.webp" alt="" width="800" height="540" loading="lazy" decoding="async">
+	</a>
+	<h3 class="post-card-title"><a href="/project-species-future-climate/">Project a species into future climates</a></h3>
+	<p class="post-card-text">Map where a species may be lost, gained or kept by 2100 under two climate scenarios, and find its refugia.</p>
+</div>
+
+		</div>
+		<div class="button-row"><a class="button button-sm button-font-2 button-yellow button-radius" href="/code/">Explore all code</a></div>
+	</div>
+
+</article>
+<script src="/assets/js/code.js?v=1797969276" defer></script>
+
+</main>
+
+	<!-- Footer -->
+	<footer class="site-footer">
+		<div class="container">
+			<hr class="site-divider">
+			<div class="site-footer-grid">
+				<div class="site-footer-brand">
+					<h2>biodiversityDS<span class="brand-dot">.</span></h2>
+					<p>Centre of Marine Sciences<br>Faro, Portugal</p>
+				</div>
+				<nav aria-labelledby="ft-team">
+					<h2 id="ft-team">Team</h2>
+					<ul>
+						<li><a href="/about/">About</a></li>
+						<li><a href="/services/">Services</a></li>
+						<li><a href="/our-team/">Who we are</a></li>
+						<li><a href="/our-team/#opportunities">Opportunities</a></li>
+					</ul>
+				</nav>
+				<nav aria-labelledby="ft-outreach">
+					<h2 id="ft-outreach">Outreach</h2>
+					<ul>
+						<li><a href="/publications/">Publications</a></li>
+						<li><a href="/podcast/">Podcast</a></li>
+						<li><a href="/code/">R and Python code</a></li>
+						<li><a href="/llm-research/">LLMs for research</a></li>
+						<li><a href="/bio-oracle-climate-layers-ecological-distribution-modelling/">Climate data</a></li>
+						<li><a href="/biodiversity-data/">Biodiversity data</a></li>
+					</ul>
+				</nav>
+				<nav aria-labelledby="ft-connect">
+					<h2 id="ft-connect">Connect with us</h2>
+					<ul>
+						<li><a href="/contact/">Send a message</a></li>
+						<li><a href="https://bsky.app/profile/biodiversityds.bsky.social" target="_blank" rel="noopener">Follow on Bluesky</a></li>
+						<li><a href="https://x.com/jorgemfassis" target="_blank" rel="noopener">Follow on X</a></li>
+					</ul>
+				</nav>
+			</div>
+			<p class="site-footer-legal">&copy; 2026 Biodiversity Data Science</p>
+		</div>
+	</footer>
+
+</div><!-- end .wrapper -->
+
+<div class="scrolltotop">
+	<a class="button-circle button-circle-md button-circle-dark" href="#top" aria-label="Back to top"><i class="fa fa-angle-up" aria-hidden="true"></i></a>
+</div>
+
+<script src="/assets/js/site.js?v=1797969276"></script>
+
+	<!-- Google Analytics -->
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-4HVK8ZJMY6"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'G-4HVK8ZJMY6');
+	</script>
+	<!-- End Google Analytics -->
+
+</body>
+</html>
+

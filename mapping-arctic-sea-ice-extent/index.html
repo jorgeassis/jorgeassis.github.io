@@ -7,21 +7,22 @@
 		<meta name="google-site-verification" content="bk_G_7OoYI8N9v856DPvFsz4-FtC0ahvjuZJXRyYHnU" />
 
 		<!-- SEO -->
-		<title>Biodiversity Data Science | Mapping Arctic sea ice extent with a proper projection</title>
-		<meta name="description" content="Map the present-day and projected (decade 2090-2100) Arctic sea ice extent with a few lines of code.">
+		<title>Mapping Arctic sea ice extent with a proper projection</title>
+		<meta name="description" content="Map and measure the sea ice of today and of the end of the century, seen from the North Pole.">
 		<link rel="canonical" href="https://www.biodiversitydatascience.com/mapping-arctic-sea-ice-extent/">
 		<meta property="og:site_name" content="Biodiversity Data Science" />
-		<meta property="og:title" content="Biodiversity Data Science | Mapping Arctic sea ice extent with a proper projection" />
-		<meta property="og:description" content="Map the present-day and projected (decade 2090-2100) Arctic sea ice extent with a few lines of code." />
+		<meta property="og:title" content="Mapping Arctic sea ice extent with a proper projection" />
+		<meta property="og:description" content="Map and measure the sea ice of today and of the end of the century, seen from the North Pole." />
 		<meta property="og:url" content="https://www.biodiversitydatascience.com/mapping-arctic-sea-ice-extent/" />
 		<meta property="og:type" content="article" />
 		<meta property="og:image" content="https://www.biodiversitydatascience.com/assets/images/posts/unnamed2-unsplash.webp" />
+		<meta property="og:image:alt" content="Blue icebergs floating in still water" />
 		<meta property="og:locale" content="en_US" />
 		<meta property="article:published_time" content="2021-03-23T10:00:00+00:00" />
 		<meta name="twitter:card" content="summary_large_image" />
 		<meta name="twitter:site" content="@jorgemfassis" />
-		<meta name="twitter:title" content="Biodiversity Data Science | Mapping Arctic sea ice extent with a proper projection" />
-		<meta name="twitter:description" content="Map the present-day and projected (decade 2090-2100) Arctic sea ice extent with a few lines of code." />
+		<meta name="twitter:title" content="Mapping Arctic sea ice extent with a proper projection" />
+		<meta name="twitter:description" content="Map and measure the sea ice of today and of the end of the century, seen from the North Pole." />
 		<meta name="twitter:image" content="https://www.biodiversitydatascience.com/assets/images/posts/unnamed2-unsplash.webp" />
 		<meta name="keywords" content="Biodiversity Data Science, Conservation Data Analysis, UN 2030 Sustainable Development, Marine Biodiversity Conservation, Environmental Data Science">
 		<meta name="author" content="Jorge Assis">
@@ -33,14 +34,26 @@
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "Mapping Arctic sea ice extent with a proper projection",
+  "author": { "@type": "ResearchOrganization", "@id": "https://www.biodiversitydatascience.com/#organization", "name": "Biodiversity Data Science", "url": "https://www.biodiversitydatascience.com/" },
+  "publisher": { "@type": "ResearchOrganization", "@id": "https://www.biodiversitydatascience.com/#organization", "name": "Biodiversity Data Science", "url": "https://www.biodiversitydatascience.com/" },
   "name": "Mapping Arctic sea ice extent with a proper projection",
-  "description": "Map the present-day and projected (decade 2090-2100) Arctic sea ice extent with a few lines of code.",
+  "description": "Map and measure the sea ice of today and of the end of the century, seen from the North Pole.",
   "url": "https://www.biodiversitydatascience.com/mapping-arctic-sea-ice-extent/",
   "image": "https://www.biodiversitydatascience.com/assets/images/posts/unnamed2-unsplash.webp",
   "datePublished": "2021-03-23T10:00:00+00:00",
-  "publisher": { "@id": "https://www.biodiversitydatascience.com/#organization", "@type": "ResearchOrganization", "name": "Biodiversity Data Science" },
-  "keywords": ["code"],
+  "keywords": ["climate change"],
   "mainEntityOfPage": "https://www.biodiversitydatascience.com/mapping-arctic-sea-ice-extent/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.biodiversitydatascience.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Open code", "item": "https://www.biodiversitydatascience.com/code/" },
+    { "@type": "ListItem", "position": 3, "name": "Mapping Arctic sea ice extent with a proper projection", "item": "https://www.biodiversitydatascience.com/mapping-arctic-sea-ice-extent/" }
+  ]
 }
 </script>
 		<!-- End SEO -->
@@ -48,20 +61,25 @@
 		<!-- Favicon -->
     	<link href="/assets/images/bears.png" rel="shortcut icon">
 
+		<!-- Fonts -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+
 		<!-- CSS -->
 		<link href="/assets/plugins/bootstrap/bootstrap.min.css" rel="stylesheet">
-		<link href="/assets/plugins/magnific-popup/magnific-popup.min.css" rel="stylesheet">
-		<link href="/assets/plugins/owl-carousel/owl.carousel.min.css" rel="stylesheet">
-		<link href="/assets/plugins/owl-carousel/owl.theme.default.min.css" rel="stylesheet">
-		<link href="/assets/plugins/justified-gallery/justified-gallery.min.css" rel="stylesheet">
 		<link href="/assets/plugins/sal/sal.min.css" rel="stylesheet">
 		<link href="/assets/css/main.css" rel="stylesheet">
+		<link href="/assets/css/site.css?v=1797969276" rel="stylesheet">
 
-		<!-- Fonts/Icons -->
-		<link href="/assets/plugins/font-awesome/css/all.css" rel="stylesheet">
-		<link href="/assets/plugins/themify/themify-icons.min.css" rel="stylesheet">
-		<link href="/assets/plugins/simple-line-icons/css/simple-line-icons.css" rel="stylesheet">
+		<link href="/assets/css/design.css?v=1797969276" rel="stylesheet">
 
+		<!-- Icons (loaded without holding up the page) -->
+		<link href="/assets/plugins/font-awesome/css/all.css" rel="stylesheet" media="print" onload="this.media='all'">
+		<noscript>
+			<link href="/assets/plugins/font-awesome/css/all.css" rel="stylesheet">
+			<style>[data-sal] { opacity: 1 !important; transform: none !important; }</style>
+		</noscript>
 
 <!-- Hover effect shared across the site: linked images grow slightly (about 7.5 px), buttons a little less (about 4.2 px), and both gain a soft shadow -->
 <style>
@@ -152,260 +170,311 @@
 </head>
 
 
-	<body data-preloader="4">
+	<body id="top">
+		<a class="skip-link" href="#main">Skip to content</a>
 		<div class="wrapper">
 
-			<!-- Header // sticky -->
-
-			
-
-			<div class="header">
-
-				<div class="container margin-top-10">
+			<header class="header">
+				<div class="container">
 
 					<div class="logo">
-						<h4><a href="/">biodiversityDS</a><span style="color: #A22A2A">.</span></h4>
+						<a class="logo-text" href="/">biodiversityDS<span class="brand-dot">.</span></a>
 					</div>
 
-					<div class="header-menu-wrapper">
+					<nav class="header-menu-wrapper" id="site-menu" aria-label="Main">
 						<ul class="header-menu">
+							<li class="m-item"><a class="m-link m-link-box" href="/about/">About</a></li>
+							<li class="m-item"><a class="m-link m-link-box" href="/services/">Services</a></li>
+							<li class="m-item"><a class="m-link m-link-box" href="/projects/">Projects</a></li>
+							<li class="m-item"><a class="m-link m-link-box" href="/publications/">Publications</a></li>
+							<li class="m-item"><a class="m-link m-link-box" href="/podcast/">Podcast</a></li>
 							<li class="m-item">
-								<a class="m-link m-link-box" href="/about/">About</a>
-							</li>
-							<li class="m-item">
-								<a class="m-link m-link-box" href="/services/">Services</a>
-							</li>
-							<li class="m-item">
-								<a class="m-link m-link-box" href="/projects/">Projects</a>
-							</li>
-
-							<li class="m-item">
-								<a class="m-link m-link-box" href="/publications/">Publications</a>
-							</li>
-
-							<li class="m-item">
-								<a class="m-link m-link-box" href="/podcast/" >Podcast</a>
-							</li>
-
-							<li class="m-item">
-								<!-- <a class="m-link" href="/data-science-academy/">Data Science Academy</a> -->
-								<a class="m-link" href="#">Data Science Academy</a>
-								<ul class="m-dropdown">
-
+								<button type="button" class="m-link m-dropdown-toggle" aria-expanded="false" aria-controls="academy-menu">Data Science Academy</button>
+								<ul class="m-dropdown" id="academy-menu">
 									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/code/">R and Python code</a></li>
 									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/courses/">Data science courses</a></li>
-
-									<hr>
-
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/llm-research/">LLMs for research</a></li>
+									<li class="m-dropdown-sep" role="separator"></li>
 									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/bio-oracle-climate-layers-ecological-distribution-modelling/">Climate data</a></li>
 									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/biodiversity-data/">Biodiversity data</a></li>
 									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/global-estimates-ocean-current-connectivity/">Connectivity data</a></li>
-
-
-
-
 								</ul>
 							</li>
 						</ul>
+						<a class="button button-xs button-ink header-cta" href="/contact/">Contact</a>
+						<button type="button" class="close-button" aria-label="Close menu"><span></span></button>
+					</nav>
 
-						<!-- Close Button -->
-						<button class="close-button">
-							<span></span>
-						</button>
-					</div>
-
-					<!-- Menu Toggle on Mobile -->
-					<button class="m-toggle">
-						<span></span>
-					</button>
+					<button type="button" class="m-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span></span></button>
 
 				</div>
-			</div>
-
-			<!-- end Header -->
+			</header>
 
 
-<div class="section">
+<main id="main" tabindex="-1">
+<article class="section">
 
-  	<div class="container">
+	<div class="container">
 		<div class="row margin-top-40">
-			<div class="col-10 col-lg-10 col-xl-10 offset-lg-1 text-left" data-sal="fade" data-sal-duration="800">
+			<div class="col-12 col-lg-10 offset-lg-1">
 
-        <h3>Mapping Arctic sea ice extent with a proper projection</h3>
+				<h1 class="section-title">Mapping Arctic sea ice extent with a proper projection</h1>
+				<p class="font-family-secondary text-dark margin-top-10">Map and measure the sea ice of today and of the end of the century, seen from the North Pole.</p>
 
-        <div class="margin-top-10">
-          <p class="font-family-secondary text-dark">Map the present-day and projected (decade 2090-2100) Arctic sea ice extent with a few lines of code.</p>
-        </div>
-
-        <div class="margin-bottom-10">
-
-         
-
-          
-          
-			  	<a href="/tag/code"><span style="margin-right: 7px" class="button button-xs button-font-2 button-yellow button-radius mt-4">code</span></a>
-			    
-          
-          
-          
-
-        </div>
+				<div class="post-tags">
+					<a class="button button-xs button-font-2 button-yellow button-radius" href="/code/">open code</a>
+					<a class="button button-xs button-font-2 button-yellow button-radius" href="/tag/climate-change/">climate change</a>
+				</div>
 
 			</div>
 		</div>
+		<div class="row margin-top-30">
+			<div class="col-12 col-lg-10 offset-lg-1">
+				<img class="post-hero box-shadow border-radius-05" src="/assets/images/posts/unnamed2-unsplash.webp" alt="Blue icebergs floating in still water" width="1600" height="730" fetchpriority="high">
+			</div>
+		</div>
 
-		<div class="row" style="margin-top: 30px">
-			<div class="col-12 col-lg-10 offset-lg-1" data-sal="zoom-in" data-sal-duration="800">
+		<div class="row margin-top-30">
+			<div class="col-12 col-lg-10 offset-lg-1 post-content text-justify">
 
-          <div class="bg-image box-shadow border-radius-05 margin-bottom-10" data-bg-src="/assets/images/posts/unnamed2-unsplash.webp" style="height: 425px; background-position: center"></div>
+<p>Sea ice grows in winter and melts in summer, and entire ecosystems follow that rhythm. A normal world map stretches the Arctic beyond recognition. The right projection looks at it from above.</p>
 
-          <div class="margin-top-20">
+<ul class="code-facts">
+<li><b>You get:</b> the ice extent in millions of square kilometres, and maps of two periods</li>
+<li><b>Data:</b> sea ice concentration from <a href="https://www.bio-oracle.org" target="_blank" rel="noopener">Bio-ORACLE</a></li>
+<li><b>Time:</b> about a minute</li>
+</ul>
 
-            
+<h2 class="post-h">How it works</h2>
+<p>A cell is considered covered when at least 15% of it is ice, the definition used by monitoring agencies. The code compares the months with most and least ice in 2010-2020 with those of 2090-2100 under high emissions, and draws them in a polar projection.</p>
 
-            
+<h2 class="post-h">The code</h2>
+<p>Choose your language. Both versions do the same steps, in the same order.</p>
 
-            
+<div class="code-tabs" data-name="arctic-sea-ice">
+<div class="code-bar">
+<div class="code-choice" role="tablist" aria-label="Programming language"><button type="button" role="tab" id="tab-r" aria-controls="code-r" aria-selected="true" data-lang="R">R</button><button type="button" role="tab" id="tab-py" aria-controls="code-py" aria-selected="false" tabindex="-1" data-lang="py">Python</button></div>
+<div class="code-actions"><button type="button" data-code-copy="" aria-live="polite">Copy</button><button type="button" data-code-download="">Download</button></div>
+</div>
+<div class="code-panel" role="tabpanel" id="code-r" aria-labelledby="tab-r" data-lang="R">
+<p class="code-install"><b>Install once:</b> <code>install.packages(c("terra", "tidyterra", "ggplot2"))</code></p>
 
-          </div>
+<figure class="highlight"><pre><code class="language-r" data-lang="r"><span class="c1"># Arctic sea ice today and at the end of the century</span><span class="w">
+</span><span class="n">library</span><span class="p">(</span><span class="n">terra</span><span class="p">)</span><span class="w">
+</span><span class="n">library</span><span class="p">(</span><span class="n">tidyterra</span><span class="p">)</span><span class="w">
+</span><span class="n">library</span><span class="p">(</span><span class="n">ggplot2</span><span class="p">)</span><span class="w">
 
-        </div>
-      </div>
+</span><span class="c1"># 1. Sea ice concentration in the coldest and warmest months (Bio-ORACLE)</span><span class="w">
+</span><span class="n">get_layer</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="k">function</span><span class="p">(</span><span class="n">dataset</span><span class="p">,</span><span class="w"> </span><span class="n">variable</span><span class="p">,</span><span class="w"> </span><span class="n">year</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">
+  </span><span class="n">file</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">paste0</span><span class="p">(</span><span class="n">dataset</span><span class="p">,</span><span class="w"> </span><span class="s2">"_"</span><span class="p">,</span><span class="w"> </span><span class="n">variable</span><span class="p">,</span><span class="w"> </span><span class="s2">"_"</span><span class="p">,</span><span class="w"> </span><span class="n">year</span><span class="p">,</span><span class="w"> </span><span class="s2">".nc"</span><span class="p">)</span><span class="w">
+  </span><span class="n">url</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">paste0</span><span class="p">(</span><span class="s2">"https://erddap.bio-oracle.org/erddap/griddap/"</span><span class="p">,</span><span class="w"> </span><span class="n">dataset</span><span class="p">,</span><span class="w"> </span><span class="s2">".nc?"</span><span class="p">,</span><span class="w"> </span><span class="n">variable</span><span class="p">,</span><span class="w"> </span><span class="s2">"%5B("</span><span class="p">,</span><span class="w"> </span><span class="n">year</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"-01-01T00:00:00Z)%5D%5B(45.025):2:(89.975)%5D%5B(-179.975):2:(179.975)%5D"</span><span class="p">)</span><span class="w">
+  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">file.exists</span><span class="p">(</span><span class="n">file</span><span class="p">))</span><span class="w"> </span><span class="n">download.file</span><span class="p">(</span><span class="n">url</span><span class="p">,</span><span class="w"> </span><span class="n">file</span><span class="p">,</span><span class="w"> </span><span class="n">mode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"wb"</span><span class="p">,</span><span class="w"> </span><span class="n">quiet</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">TRUE</span><span class="p">)</span><span class="w">
+  </span><span class="n">crop</span><span class="p">(</span><span class="n">rast</span><span class="p">(</span><span class="n">file</span><span class="p">),</span><span class="w"> </span><span class="n">ext</span><span class="p">(</span><span class="m">-180</span><span class="p">,</span><span class="w"> </span><span class="m">180</span><span class="p">,</span><span class="w"> </span><span class="m">45</span><span class="p">,</span><span class="w"> </span><span class="m">90</span><span class="p">))</span><span class="w">
+</span><span class="p">}</span><span class="w">
+</span><span class="n">ice</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="n">get_layer</span><span class="p">(</span><span class="s2">"siconc_baseline_2000_2020_depthsurf"</span><span class="p">,</span><span class="w"> </span><span class="s2">"siconc_ltmax"</span><span class="p">,</span><span class="w"> </span><span class="m">2010</span><span class="p">),</span><span class="w"> </span><span class="n">get_layer</span><span class="p">(</span><span class="s2">"siconc_baseline_2000_2020_depthsurf"</span><span class="p">,</span><span class="w"> </span><span class="s2">"siconc_ltmin"</span><span class="p">,</span><span class="w"> </span><span class="m">2010</span><span class="p">),</span><span class="w">
+         </span><span class="n">get_layer</span><span class="p">(</span><span class="s2">"siconc_ssp370_2020_2100_depthsurf"</span><span class="p">,</span><span class="w"> </span><span class="s2">"siconc_ltmax"</span><span class="p">,</span><span class="w"> </span><span class="m">2090</span><span class="p">),</span><span class="w"> </span><span class="n">get_layer</span><span class="p">(</span><span class="s2">"siconc_ssp370_2020_2100_depthsurf"</span><span class="p">,</span><span class="w"> </span><span class="s2">"siconc_ltmin"</span><span class="p">,</span><span class="w"> </span><span class="m">2090</span><span class="p">))</span><span class="w">
+</span><span class="nf">names</span><span class="p">(</span><span class="n">ice</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="s2">"winter_2010"</span><span class="p">,</span><span class="w"> </span><span class="s2">"summer_2010"</span><span class="p">,</span><span class="w"> </span><span class="s2">"winter_2090"</span><span class="p">,</span><span class="w"> </span><span class="s2">"summer_2090"</span><span class="p">)</span><span class="w">
 
-      <div class="row" style="margin-top: 25px">
-			  <div class="col-12 col-lg-10 offset-lg-1 post-content text-justify">
-          
-          <p>Sea ice generates as seawater freezes, and because it is less dense than sea water, it floats throughout the surface of the ocean. Sea ice covers approximately 12% of the world’s oceans, and much of it is enclosed within the polar ice packs: the Arctic ice pack (Arctic Ocean) and the Antarctic ice pack (Southern Ocean). Polar ice packs experience significant yearly cycling linked to annual seasons, a natural process upon dependes global marine ecosystems. According to ongoing measurements, both summer ice thickness and extent are in a dramatic decline.</p>
+</span><span class="c1"># 2. Extent: total area of the cells with at least 15% of ice, the usual definition</span><span class="w">
+</span><span class="n">covered</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">ice</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="m">0.15</span><span class="w">
+</span><span class="n">extent</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">global</span><span class="p">(</span><span class="n">covered</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="n">cellSize</span><span class="p">(</span><span class="n">ice</span><span class="p">,</span><span class="w"> </span><span class="n">unit</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"km"</span><span class="p">),</span><span class="w"> </span><span class="s2">"sum"</span><span class="p">,</span><span class="w"> </span><span class="n">na.rm</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">TRUE</span><span class="p">)[,</span><span class="w"> </span><span class="m">1</span><span class="p">]</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="m">1e6</span><span class="w">
+</span><span class="n">print</span><span class="p">(</span><span class="n">data.frame</span><span class="p">(</span><span class="n">period</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">names</span><span class="p">(</span><span class="n">ice</span><span class="p">),</span><span class="w"> </span><span class="n">million_km2</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">round</span><span class="p">(</span><span class="n">extent</span><span class="p">,</span><span class="w"> </span><span class="m">1</span><span class="p">)),</span><span class="w"> </span><span class="n">row.names</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">FALSE</span><span class="p">)</span><span class="w">
 
-<p>Here are a few lines of R code to produce a map of the Arctic sea ice extent. The code uses information extracted from Bio-ORACLE, an open source dataset of GIS layers that provides geophysical, biotic and environmental data for surface and benthic marine realms. The R package sdmpredictors facilitates data extraction from Bio-ORACLE, as well as smooth integration with the available pipelines for bioclimatic modelling.</p>
+</span><span class="c1"># 3. One map per period: 2 where ice stays all year, 1 where it is only there in winter</span><span class="w">
+</span><span class="n">map</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="n">ifel</span><span class="p">(</span><span class="n">covered</span><span class="o">$</span><span class="n">summer_2010</span><span class="p">,</span><span class="w"> </span><span class="m">2</span><span class="p">,</span><span class="w"> </span><span class="n">ifel</span><span class="p">(</span><span class="n">covered</span><span class="o">$</span><span class="n">winter_2010</span><span class="p">,</span><span class="w"> </span><span class="m">1</span><span class="p">,</span><span class="w"> </span><span class="kc">NA</span><span class="p">)),</span><span class="w"> </span><span class="n">ifel</span><span class="p">(</span><span class="n">covered</span><span class="o">$</span><span class="n">summer_2090</span><span class="p">,</span><span class="w"> </span><span class="m">2</span><span class="p">,</span><span class="w"> </span><span class="n">ifel</span><span class="p">(</span><span class="n">covered</span><span class="o">$</span><span class="n">winter_2090</span><span class="p">,</span><span class="w"> </span><span class="m">1</span><span class="p">,</span><span class="w"> </span><span class="kc">NA</span><span class="p">)))</span><span class="w">
+</span><span class="nf">names</span><span class="p">(</span><span class="n">map</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="s2">"2010-2020"</span><span class="p">,</span><span class="w"> </span><span class="s2">"2090-2100, high emissions (SSP3-7.0)"</span><span class="p">)</span><span class="w">
+</span><span class="n">polar</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="s2">"EPSG:3995"</span><span class="w">                       </span><span class="c1"># Arctic polar stereographic projection</span><span class="w">
+</span><span class="n">map</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">project</span><span class="p">(</span><span class="n">map</span><span class="p">,</span><span class="w"> </span><span class="n">polar</span><span class="p">,</span><span class="w"> </span><span class="n">method</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"near"</span><span class="p">,</span><span class="w"> </span><span class="n">res</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">10000</span><span class="p">)</span><span class="w">
+</span><span class="n">map</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">as.factor</span><span class="p">(</span><span class="n">map</span><span class="p">)</span><span class="w">
+</span><span class="n">land</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">vect</span><span class="p">(</span><span class="s2">"/vsizip//vsicurl/https://naciscdn.org/naturalearth/50m/physical/ne_50m_land.zip/ne_50m_land.shp"</span><span class="p">)</span><span class="w">
+</span><span class="n">land</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">project</span><span class="p">(</span><span class="n">crop</span><span class="p">(</span><span class="n">land</span><span class="p">,</span><span class="w"> </span><span class="n">ext</span><span class="p">(</span><span class="m">-180</span><span class="p">,</span><span class="w"> </span><span class="m">180</span><span class="p">,</span><span class="w"> </span><span class="m">45</span><span class="p">,</span><span class="w"> </span><span class="m">90</span><span class="p">)),</span><span class="w"> </span><span class="n">polar</span><span class="p">)</span><span class="w">
 
-<div style="padding: 20px" class="border-radius-05 bg-gray font-family-secondary font-small text-dark">
-
-# Prepare data<br />
-# Load libraries and dependences<br />
-library(sdmpredictors)<br />
-library(ggplot2)<br />
-library(rnaturalearth)<br />
-library(raster)<br />
-library(sf)<br />
-library(stars)<br /><br />
-
-# Define the extent of the map<br />
-cExtent &lt;- c(-180,180,45,90)<br /><br />
-
-# Load sea ice thickness raster data<br />
-iceMapMin &lt;- load_layers("BO21_icethickltmin_ss")<br />
-iceMapMax &lt;- load_layers("BO21_icethickltmax_ss")<br /><br />
-
-# Load a polygon defining landmasses<br />
-worldMap &lt;- ne_countries(scale = 10, returnclass = "sp")<br /><br />
-
-# Transform sea ice thickness in a binomial surface depicting presence / absence of sea ice<br />
-iceMapMin[iceMapMin &gt; 0] &lt;- 1 ; iceMapMin[iceMapMin == 0] &lt;- NA<br />
-iceMapMax[iceMapMax &gt; 0] &lt;- 1 ; iceMapMax[iceMapMax == 0] &lt;- NA<br /><br />
-
-# Transform sea ice data raster to polygon data<br />
-iceMapMin &lt;- as_Spatial(st_as_sf(st_as_stars(iceMapMin), as_points = FALSE, merge = TRUE) )<br />
-iceMapMax &lt;- as_Spatial(st_as_sf(st_as_stars(iceMapMax), as_points = FALSE, merge = TRUE) )<br /><br />
-
-# Crop ice data to the final exent<br />
-iceMapMin &lt;- crop(gBuffer(iceMapMin, byid=TRUE, width=0),cExtent)<br />
-iceMapMax &lt;- crop(gBuffer(iceMapMax, byid=TRUE, width=0),cExtent)<br /><br />
-
-# Crop landmasses to the final exent<br />
-worldMap &lt;- crop(worldMap,cExtent)<br />
-worldMap &lt;- aggregate(worldMap,dissolve=T)<br />
-worldMap &lt;- gSimplify(worldMap, tol = 0.05, topologyPreserve = TRUE)<br /><br />
-
-# polar map<br />
-x_lines &lt;- seq(-120,180, by = 60)<br />
-iceMap &lt;- ggplot() +<br />
-  geom_polygon(data = iceMapMax, aes(x = long, y = lat, group = group), fill="#BCD9EC", colour = NA) +<br />
-  geom_path(data = iceMapMax, aes(x = long, y = lat, group = group), color = "#BCD9EC", size = 0.1) +<br />
-  geom_polygon(data = iceMapMin, aes( x = long, y = lat, group = group), fill="#89B2C7", colour = NA) +<br />
-  geom_path(data = iceMapMin, aes(x = long, y = lat, group = group), color = "#89B2C7", size = 0.1) +<br />
-  geom_polygon(data = worldMap, aes(x = long, y = lat, group = group), fill="#E0DAD5", colour = NA) +<br />
-  theme(legend.position = "none") +<br />
-  theme(text = element_text(family = "Helvetica", color = "#22211d")) +<br />
-  theme(panel.background = element_blank(), axis.ticks=element_blank()) +<br />
-  coord_map("ortho", orientation = c(90, 0, 0)) +<br />
-  scale_y_continuous(breaks = seq(45, 90, by = 5), labels = NULL) +<br />
-  scale_x_continuous(breaks = NULL) + xlab("") +  ylab("") +<br />
-  geom_text(size=3.5 , aes(x = 180, y = seq(53.3, 83.3, by = 15), hjust = -0.3, label = paste0(seq(55, 85, by = 15), "°N"))) +<br />
-  geom_text(size=3.5 , aes(x = x_lines, y = (41 + c(-3,-3,0,-3,-3,0)), label = c("120°W", "60°W", "0°", "60°E", "120°E", "180°W"))) +<br />  
-  geom_hline(aes(yintercept = 45), size = 0.5, colour = "gray")  +<br />
-  geom_segment(size = 0.1,aes(y = 45, yend = 90, x = x_lines, xend = x_lines), linetype = "dashed") +<br />
-  geom_segment(size = 1.2 ,aes(y = 45, yend = 45, x = -180, xend = 0), colour = "gray") +<br />
-  geom_segment(size = 1.2 ,aes(y = 45, yend = 45, x = 180, xend = 0), colour = "gray") +<br />
-  geom_segment(size = 0.1 ,aes(y = 55, yend = 55, x = -180, xend = 0), linetype = "dashed") +<br />
-  geom_segment(size = 0.1 ,aes(y = 55, yend = 55, x = 180, xend = 0), linetype = "dashed") +<br />
-  geom_segment(size = 0.1 ,aes(y = 70, yend = 70, x = -180, xend = 0), linetype = "dashed") +<br />
-  geom_segment(size = 0.1 ,aes(y = 70, yend = 70, x = 180, xend = 0), linetype = "dashed") +<br />
-  geom_segment(size = 0.1 ,aes(y = 85, yend = 85, x = -180, xend = 0), linetype = "dashed") +<br />
-  geom_segment(size = 0.1 ,aes(y = 85, yend = 85, x = 180, xend = 0), linetype = "dashed")<br /><br />
-
-iceMap
+</span><span class="c1"># 4. Map</span><span class="w">
+</span><span class="n">ggplot</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w">
+  </span><span class="n">geom_spatraster</span><span class="p">(</span><span class="n">data</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">map</span><span class="p">,</span><span class="w"> </span><span class="n">maxcell</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">Inf</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">facet_wrap</span><span class="p">(</span><span class="o">~</span><span class="n">lyr</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w">
+  </span><span class="n">geom_spatvector</span><span class="p">(</span><span class="n">data</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">land</span><span class="p">,</span><span class="w"> </span><span class="n">fill</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"#dfe3ed"</span><span class="p">,</span><span class="w"> </span><span class="n">colour</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">NA</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w">
+  </span><span class="n">scale_fill_manual</span><span class="p">(</span><span class="n">values</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="s2">"1"</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"#BCD9EC"</span><span class="p">,</span><span class="w"> </span><span class="s2">"2"</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"#3f7fa6"</span><span class="p">),</span><span class="w"> </span><span class="n">labels</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="s2">"1"</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Only in winter"</span><span class="p">,</span><span class="w"> </span><span class="s2">"2"</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"All year"</span><span class="p">),</span><span class="w"> </span><span class="n">na.value</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">NA</span><span class="p">,</span><span class="w"> </span><span class="n">na.translate</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">FALSE</span><span class="p">,</span><span class="w"> </span><span class="n">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Sea ice"</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w">
+  </span><span class="n">coord_sf</span><span class="p">(</span><span class="n">xlim</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="m">-4.3e6</span><span class="p">,</span><span class="w"> </span><span class="m">4.3e6</span><span class="p">),</span><span class="w"> </span><span class="n">ylim</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="m">-4.3e6</span><span class="p">,</span><span class="w"> </span><span class="m">4.3e6</span><span class="p">),</span><span class="w"> </span><span class="n">expand</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">FALSE</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">theme_minimal</span><span class="p">()</span><span class="w"> </span><span class="o">+</span><span class="w">
+  </span><span class="n">theme</span><span class="p">(</span><span class="n">axis.text</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">element_blank</span><span class="p">(),</span><span class="w"> </span><span class="n">legend.position</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"bottom"</span><span class="p">)</span><span class="w">
+</span><span class="n">ggsave</span><span class="p">(</span><span class="s2">"figure.png"</span><span class="p">,</span><span class="w"> </span><span class="n">width</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">10</span><span class="p">,</span><span class="w"> </span><span class="n">height</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">5.8</span><span class="p">,</span><span class="w"> </span><span class="n">dpi</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">200</span><span class="p">,</span><span class="w"> </span><span class="n">bg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"white"</span><span class="p">)</span></code></pre></figure>
 
 </div>
+<div class="code-panel" role="tabpanel" id="code-py" aria-labelledby="tab-py" data-lang="py">
+<p class="code-install"><b>Install once:</b> <code>pip install cartopy matplotlib numpy requests xarray netcdf4</code></p>
 
-<p><img src="/assets/images/posts/C8_1.png" alt="Map" /></p>
+<figure class="highlight"><pre><code class="language-python" data-lang="python"><span class="c1"># Arctic sea ice today and at the end of the century
+</span><span class="kn">import</span> <span class="n">os</span>
+<span class="kn">import</span> <span class="n">cartopy.crs</span> <span class="k">as</span> <span class="n">ccrs</span>
+<span class="kn">import</span> <span class="n">cartopy.feature</span> <span class="k">as</span> <span class="n">feature</span>
+<span class="kn">import</span> <span class="n">matplotlib.pyplot</span> <span class="k">as</span> <span class="n">plt</span>
+<span class="kn">import</span> <span class="n">numpy</span> <span class="k">as</span> <span class="n">np</span>
+<span class="kn">import</span> <span class="n">requests</span>
+<span class="kn">import</span> <span class="n">xarray</span> <span class="k">as</span> <span class="n">xr</span>
+<span class="kn">from</span> <span class="n">matplotlib.colors</span> <span class="kn">import</span> <span class="n">ListedColormap</span>
+<span class="kn">from</span> <span class="n">matplotlib.patches</span> <span class="kn">import</span> <span class="n">Patch</span>
 
-<p>With a set of additional code lines it is possible to generate a projection of sea ice extent for the future (year 2100), here with an example under the Representative Concentration Scenario 6.0.</p>
+<span class="c1"># 1. Sea ice concentration in the coldest and warmest months (Bio-ORACLE)
+</span><span class="k">def</span> <span class="nf">get_layer</span><span class="p">(</span><span class="n">dataset</span><span class="p">,</span> <span class="n">variable</span><span class="p">,</span> <span class="n">year</span><span class="p">):</span>
+    <span class="nb">file</span> <span class="o">=</span> <span class="sa">f</span><span class="sh">"</span><span class="si">{</span><span class="n">dataset</span><span class="si">}</span><span class="s">_</span><span class="si">{</span><span class="n">variable</span><span class="si">}</span><span class="s">_</span><span class="si">{</span><span class="n">year</span><span class="si">}</span><span class="s">.nc</span><span class="sh">"</span>
+    <span class="n">url</span> <span class="o">=</span> <span class="p">(</span><span class="sa">f</span><span class="sh">"</span><span class="s">https://erddap.bio-oracle.org/erddap/griddap/</span><span class="si">{</span><span class="n">dataset</span><span class="si">}</span><span class="s">.nc?</span><span class="si">{</span><span class="n">variable</span><span class="si">}</span><span class="s">%5B(</span><span class="si">{</span><span class="n">year</span><span class="si">}</span><span class="sh">"</span>
+           <span class="sh">"</span><span class="s">-01-01T00:00:00Z)%5D%5B(45.025):2:(89.975)%5D%5B(-179.975):2:(179.975)%5D</span><span class="sh">"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">os</span><span class="p">.</span><span class="n">path</span><span class="p">.</span><span class="nf">exists</span><span class="p">(</span><span class="nb">file</span><span class="p">):</span>
+        <span class="nf">open</span><span class="p">(</span><span class="nb">file</span><span class="p">,</span> <span class="sh">"</span><span class="s">wb</span><span class="sh">"</span><span class="p">).</span><span class="nf">write</span><span class="p">(</span><span class="n">requests</span><span class="p">.</span><span class="nf">get</span><span class="p">(</span><span class="n">url</span><span class="p">,</span> <span class="n">timeout</span><span class="o">=</span><span class="mi">300</span><span class="p">).</span><span class="n">content</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">xr</span><span class="p">.</span><span class="nf">open_dataset</span><span class="p">(</span><span class="nb">file</span><span class="p">)[</span><span class="n">variable</span><span class="p">].</span><span class="nf">squeeze</span><span class="p">(</span><span class="n">drop</span><span class="o">=</span><span class="bp">True</span><span class="p">)</span>
 
-<div style="padding: 20px" class="border-radius-05 bg-gray font-family-secondary font-small text-dark">
+<span class="n">ice</span> <span class="o">=</span> <span class="p">{</span><span class="sh">"</span><span class="s">winter_2010</span><span class="sh">"</span><span class="p">:</span> <span class="nf">get_layer</span><span class="p">(</span><span class="sh">"</span><span class="s">siconc_baseline_2000_2020_depthsurf</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">siconc_ltmax</span><span class="sh">"</span><span class="p">,</span> <span class="mi">2010</span><span class="p">),</span>
+       <span class="sh">"</span><span class="s">summer_2010</span><span class="sh">"</span><span class="p">:</span> <span class="nf">get_layer</span><span class="p">(</span><span class="sh">"</span><span class="s">siconc_baseline_2000_2020_depthsurf</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">siconc_ltmin</span><span class="sh">"</span><span class="p">,</span> <span class="mi">2010</span><span class="p">),</span>
+       <span class="sh">"</span><span class="s">winter_2090</span><span class="sh">"</span><span class="p">:</span> <span class="nf">get_layer</span><span class="p">(</span><span class="sh">"</span><span class="s">siconc_ssp370_2020_2100_depthsurf</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">siconc_ltmax</span><span class="sh">"</span><span class="p">,</span> <span class="mi">2090</span><span class="p">),</span>
+       <span class="sh">"</span><span class="s">summer_2090</span><span class="sh">"</span><span class="p">:</span> <span class="nf">get_layer</span><span class="p">(</span><span class="sh">"</span><span class="s">siconc_ssp370_2020_2100_depthsurf</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">siconc_ltmin</span><span class="sh">"</span><span class="p">,</span> <span class="mi">2090</span><span class="p">)}</span>
 
-iceMapMin &lt;- load_layers("BO21_RCP60_2100_icethickltmin_ss")<br />
-iceMapMax &lt;- load_layers("BO21_RCP60_2100_icethickltmax_ss")<br />
-library(gridExtra)<br />
-grid.arrange(iceMapPresent, iceMapFuture, ncol=2)<br />
+<span class="c1"># 2. Extent: total area of the cells with at least 15% of ice, the usual definition
+</span><span class="n">covered</span> <span class="o">=</span> <span class="p">{</span><span class="n">period</span><span class="p">:</span> <span class="n">layer</span> <span class="o">&gt;=</span> <span class="mf">0.15</span> <span class="k">for</span> <span class="n">period</span><span class="p">,</span> <span class="n">layer</span> <span class="ow">in</span> <span class="n">ice</span><span class="p">.</span><span class="nf">items</span><span class="p">()}</span>
+<span class="n">km2</span> <span class="o">=</span> <span class="p">(</span><span class="mf">0.1</span> <span class="o">*</span> <span class="mf">111.2</span><span class="p">)</span> <span class="o">**</span> <span class="mi">2</span> <span class="o">*</span> <span class="n">np</span><span class="p">.</span><span class="nf">cos</span><span class="p">(</span><span class="n">np</span><span class="p">.</span><span class="nf">radians</span><span class="p">(</span><span class="n">ice</span><span class="p">[</span><span class="sh">"</span><span class="s">winter_2010</span><span class="sh">"</span><span class="p">].</span><span class="n">latitude</span><span class="p">))</span>
+<span class="k">for</span> <span class="n">period</span><span class="p">,</span> <span class="n">layer</span> <span class="ow">in</span> <span class="n">covered</span><span class="p">.</span><span class="nf">items</span><span class="p">():</span>
+    <span class="nf">print</span><span class="p">(</span><span class="n">period</span><span class="p">,</span> <span class="sa">f</span><span class="sh">"</span><span class="si">{</span><span class="nf">float</span><span class="p">((</span><span class="n">layer</span> <span class="o">*</span> <span class="n">km2</span><span class="p">).</span><span class="nf">sum</span><span class="p">())</span> <span class="o">/</span> <span class="mf">1e6</span><span class="si">:</span><span class="p">.</span><span class="mi">1</span><span class="n">f</span><span class="si">}</span><span class="s"> million km2</span><span class="sh">"</span><span class="p">)</span>
 
-</div>
+<span class="c1"># 3. One map per period: 2 where ice stays all year, 1 where it is only there in winter
+</span><span class="n">maps</span> <span class="o">=</span> <span class="p">{</span><span class="sh">"</span><span class="s">2010-2020</span><span class="sh">"</span><span class="p">:</span> <span class="n">xr</span><span class="p">.</span><span class="nf">where</span><span class="p">(</span><span class="n">covered</span><span class="p">[</span><span class="sh">"</span><span class="s">summer_2010</span><span class="sh">"</span><span class="p">],</span> <span class="mi">2</span><span class="p">,</span> <span class="n">xr</span><span class="p">.</span><span class="nf">where</span><span class="p">(</span><span class="n">covered</span><span class="p">[</span><span class="sh">"</span><span class="s">winter_2010</span><span class="sh">"</span><span class="p">],</span> <span class="mi">1</span><span class="p">,</span> <span class="n">np</span><span class="p">.</span><span class="n">nan</span><span class="p">)),</span>
+        <span class="sh">"</span><span class="s">2090-2100, high emissions (SSP3-7.0)</span><span class="sh">"</span><span class="p">:</span> <span class="n">xr</span><span class="p">.</span><span class="nf">where</span><span class="p">(</span><span class="n">covered</span><span class="p">[</span><span class="sh">"</span><span class="s">summer_2090</span><span class="sh">"</span><span class="p">],</span> <span class="mi">2</span><span class="p">,</span> <span class="n">xr</span><span class="p">.</span><span class="nf">where</span><span class="p">(</span><span class="n">covered</span><span class="p">[</span><span class="sh">"</span><span class="s">winter_2090</span><span class="sh">"</span><span class="p">],</span> <span class="mi">1</span><span class="p">,</span> <span class="n">np</span><span class="p">.</span><span class="n">nan</span><span class="p">))}</span>
 
-<p><img src="/assets/images/posts/C8_2.png" alt="Map" /></p>
-
-
-        </div>
-      </div>
-
-      <script>
-        // Animate the article text, headings and figures as they scroll into view (same effect as the rest of the site)
-        (function () {
-          var items = document.querySelectorAll('.post-content > *');
-          for (var i = 0; i < items.length; i++) {
-            var el = items[i], tag = el.tagName;
-            if (tag === 'SCRIPT' || tag === 'STYLE' || el.hasAttribute('data-sal')) continue;
-            el.setAttribute('data-sal', tag === 'IMG' || tag === 'FIGURE' ? 'zoom-in' : 'slide-up');
-            el.setAttribute('data-sal-duration', '600');
-          }
-        })();
-      </script>
-
-      
-      
-      <div class="row" style="margin-top: 35px">
-          <div style="padding: 30px; padding-bottom: 15px;" class="col-12 col-lg-10 offset-lg-1 border-radius-10 bg-light-purple" data-sal="slide-up" data-sal-duration="700">
-            
-              <h3>Main reference</h3>
-              <p></p>
-
-            
-
-            
-
-          </div>
-      </div>
-
-      
-
-
-    
-    
-
-    
+<span class="c1"># 4. Map, in the Arctic polar stereographic projection
+</span><span class="n">fig</span><span class="p">,</span> <span class="n">axes</span> <span class="o">=</span> <span class="n">plt</span><span class="p">.</span><span class="nf">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mf">5.8</span><span class="p">),</span> <span class="n">subplot_kw</span><span class="o">=</span><span class="p">{</span><span class="sh">"</span><span class="s">projection</span><span class="sh">"</span><span class="p">:</span> <span class="n">ccrs</span><span class="p">.</span><span class="nc">NorthPolarStereo</span><span class="p">(</span><span class="n">true_scale_latitude</span><span class="o">=</span><span class="mi">71</span><span class="p">)})</span>
+<span class="k">for</span> <span class="n">ax</span><span class="p">,</span> <span class="p">(</span><span class="n">title</span><span class="p">,</span> <span class="n">layer</span><span class="p">)</span> <span class="ow">in</span> <span class="nf">zip</span><span class="p">(</span><span class="n">axes</span><span class="p">,</span> <span class="n">maps</span><span class="p">.</span><span class="nf">items</span><span class="p">()):</span>
+    <span class="n">ax</span><span class="p">.</span><span class="nf">pcolormesh</span><span class="p">(</span><span class="n">layer</span><span class="p">.</span><span class="n">longitude</span><span class="p">,</span> <span class="n">layer</span><span class="p">.</span><span class="n">latitude</span><span class="p">,</span> <span class="n">layer</span><span class="p">,</span> <span class="n">cmap</span><span class="o">=</span><span class="nc">ListedColormap</span><span class="p">([</span><span class="sh">"</span><span class="s">#BCD9EC</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">#3f7fa6</span><span class="sh">"</span><span class="p">]),</span> <span class="n">vmin</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">vmax</span><span class="o">=</span><span class="mf">2.5</span><span class="p">,</span>
+                  <span class="n">transform</span><span class="o">=</span><span class="n">ccrs</span><span class="p">.</span><span class="nc">PlateCarree</span><span class="p">(),</span> <span class="n">rasterized</span><span class="o">=</span><span class="bp">True</span><span class="p">)</span>
+    <span class="n">ax</span><span class="p">.</span><span class="nf">add_feature</span><span class="p">(</span><span class="n">feature</span><span class="p">.</span><span class="n">LAND</span><span class="p">.</span><span class="nf">with_scale</span><span class="p">(</span><span class="sh">"</span><span class="s">50m</span><span class="sh">"</span><span class="p">),</span> <span class="n">color</span><span class="o">=</span><span class="sh">"</span><span class="s">#dfe3ed</span><span class="sh">"</span><span class="p">)</span>
+    <span class="n">ax</span><span class="p">.</span><span class="nf">set_xlim</span><span class="p">(</span><span class="o">-</span><span class="mf">4.3e6</span><span class="p">,</span> <span class="mf">4.3e6</span><span class="p">)</span>
+    <span class="n">ax</span><span class="p">.</span><span class="nf">set_ylim</span><span class="p">(</span><span class="o">-</span><span class="mf">4.3e6</span><span class="p">,</span> <span class="mf">4.3e6</span><span class="p">)</span>
+    <span class="n">ax</span><span class="p">.</span><span class="nf">gridlines</span><span class="p">(</span><span class="n">linewidth</span><span class="o">=</span><span class="mf">0.4</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="sh">"</span><span class="s">#cccccc</span><span class="sh">"</span><span class="p">)</span>
+    <span class="n">ax</span><span class="p">.</span><span class="nf">set_title</span><span class="p">(</span><span class="n">title</span><span class="p">,</span> <span class="n">loc</span><span class="o">=</span><span class="sh">"</span><span class="s">left</span><span class="sh">"</span><span class="p">)</span>
+<span class="n">fig</span><span class="p">.</span><span class="nf">legend</span><span class="p">(</span><span class="n">handles</span><span class="o">=</span><span class="p">[</span><span class="nc">Patch</span><span class="p">(</span><span class="n">color</span><span class="o">=</span><span class="sh">"</span><span class="s">#BCD9EC</span><span class="sh">"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="sh">"</span><span class="s">Ice only in winter</span><span class="sh">"</span><span class="p">),</span> <span class="nc">Patch</span><span class="p">(</span><span class="n">color</span><span class="o">=</span><span class="sh">"</span><span class="s">#3f7fa6</span><span class="sh">"</span><span class="p">,</span> <span class="n">label</span><span class="o">=</span><span class="sh">"</span><span class="s">Ice all year</span><span class="sh">"</span><span class="p">)],</span>
+           <span class="n">loc</span><span class="o">=</span><span class="sh">"</span><span class="s">lower center</span><span class="sh">"</span><span class="p">,</span> <span class="n">ncol</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">frameon</span><span class="o">=</span><span class="bp">False</span><span class="p">)</span>
+<span class="n">fig</span><span class="p">.</span><span class="nf">savefig</span><span class="p">(</span><span class="sh">"</span><span class="s">figure.png</span><span class="sh">"</span><span class="p">,</span> <span class="n">dpi</span><span class="o">=</span><span class="mi">200</span><span class="p">,</span> <span class="n">bbox_inches</span><span class="o">=</span><span class="sh">"</span><span class="s">tight</span><span class="sh">"</span><span class="p">)</span></code></pre></figure>
 
 </div>
+</div>
+
+<h2 class="post-h">The result</h2>
+<p>The ice that lasts all year falls from about 5 to less than 3 million square kilometres. The winter extent changes less, from about 16 to 14. R and Python agree within 0.1 million. These numbers include all seas north of 45 degrees.</p>
+
+<figure class="code-figure"><img loading="lazy" decoding="async" src="/assets/images/code/arctic-sea-ice.webp" alt="Two polar maps showing summer sea ice shrinking towards the central Arctic" width="1600" height="928" /><figcaption>Arctic sea ice in 2010-2020 and in 2090-2100 under SSP3-7.0.</figcaption></figure>
+
+<h2 class="post-h">Make it yours</h2>
+<ul class="arrow-list">
+<li>Replace <code>ssp370</code> by <code>ssp119</code> to see the future under the Paris Agreement.</li>
+<li>For the Antarctic, change the latitudes in the address and use the projection <code>EPSG:3031</code> in R or <code>SouthPolarStereo</code> in Python.</li>
+</ul>
 
 
+			</div>
+		</div>
+	</div>
+
+	<script>
+		// Animate the article text, headings and figures as they scroll into view (same effect as the rest of the site)
+		(function () {
+			var items = document.querySelectorAll('.post-content > *');
+			for (var i = 0; i < items.length; i++) {
+				var el = items[i], tag = el.tagName;
+				if (tag === 'SCRIPT' || tag === 'STYLE' || el.hasAttribute('data-sal')) continue;
+				el.setAttribute('data-sal', 'slide-up');
+				el.setAttribute('data-sal-duration', '600');
+			}
+		})();
+	</script>
+
+	<div class="container"><hr class="site-divider"></div>
+
+
+	<div class="container">
+		<div data-sal="slide-up" data-sal-duration="700">
+			<h2 class="section-title">More open code</h2>
+			<p class="font-family-primary margin-top-10">Other scripts and tools shared by our team.</p>
+		</div>
+		<div class="row margin-top-30">
+			<div class="col-12 col-sm-6 col-md-4 post-card" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+	<a href="/clean-species-records/" tabindex="-1" aria-hidden="true">
+		<img class="post-card-img box-shadow border-radius-05" src="/assets/images/cards/kristin-hoel-GvFpLsrKkn0-unsplash.jpg.webp" alt="" width="800" height="540" loading="lazy" decoding="async">
+	</a>
+	<h3 class="post-card-title"><a href="/clean-species-records/">Clean species records from OBIS and GBIF</a></h3>
+	<p class="post-card-text">Download, check and thin the records of a species from the two main open databases, ready for modelling.</p>
+</div>
+
+			<div class="col-12 col-sm-6 col-md-4 post-card" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
+	<a href="/species-distribution-model-machine-learning/" tabindex="-1" aria-hidden="true">
+		<img class="post-card-img box-shadow border-radius-05" src="/assets/images/cards/garibaldiia-ryba-vodorosli-okean.jpg.webp" alt="" width="800" height="540" loading="lazy" decoding="async">
+	</a>
+	<h3 class="post-card-title"><a href="/species-distribution-model-machine-learning/">Species distribution model with machine learning</a></h3>
+	<p class="post-card-text">Predict where a species can live with boosted trees, realistic responses and an honest test of accuracy.</p>
+</div>
+
+			<div class="col-12 col-sm-6 col-md-4 post-card" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
+	<a href="/project-species-future-climate/" tabindex="-1" aria-hidden="true">
+		<img class="post-card-img box-shadow border-radius-05" src="/assets/images/cards/C6.webp.webp" alt="" width="800" height="540" loading="lazy" decoding="async">
+	</a>
+	<h3 class="post-card-title"><a href="/project-species-future-climate/">Project a species into future climates</a></h3>
+	<p class="post-card-text">Map where a species may be lost, gained or kept by 2100 under two climate scenarios, and find its refugia.</p>
+</div>
+
+		</div>
+		<div class="button-row"><a class="button button-sm button-font-2 button-yellow button-radius" href="/code/">Explore all code</a></div>
+	</div>
+
+</article>
+<script src="/assets/js/code.js?v=1797969276" defer></script>
+
+</main>
+
+	<!-- Footer -->
+	<footer class="site-footer">
+		<div class="container">
+			<hr class="site-divider">
+			<div class="site-footer-grid">
+				<div class="site-footer-brand">
+					<h2>biodiversityDS<span class="brand-dot">.</span></h2>
+					<p>Centre of Marine Sciences<br>Faro, Portugal</p>
+				</div>
+				<nav aria-labelledby="ft-team">
+					<h2 id="ft-team">Team</h2>
+					<ul>
+						<li><a href="/about/">About</a></li>
+						<li><a href="/services/">Services</a></li>
+						<li><a href="/our-team/">Who we are</a></li>
+						<li><a href="/our-team/#opportunities">Opportunities</a></li>
+					</ul>
+				</nav>
+				<nav aria-labelledby="ft-outreach">
+					<h2 id="ft-outreach">Outreach</h2>
+					<ul>
+						<li><a href="/publications/">Publications</a></li>
+						<li><a href="/podcast/">Podcast</a></li>
+						<li><a href="/code/">R and Python code</a></li>
+						<li><a href="/llm-research/">LLMs for research</a></li>
+						<li><a href="/bio-oracle-climate-layers-ecological-distribution-modelling/">Climate data</a></li>
+						<li><a href="/biodiversity-data/">Biodiversity data</a></li>
+					</ul>
+				</nav>
+				<nav aria-labelledby="ft-connect">
+					<h2 id="ft-connect">Connect with us</h2>
+					<ul>
+						<li><a href="/contact/">Send a message</a></li>
+						<li><a href="https://bsky.app/profile/biodiversityds.bsky.social" target="_blank" rel="noopener">Follow on Bluesky</a></li>
+						<li><a href="https://x.com/jorgemfassis" target="_blank" rel="noopener">Follow on X</a></li>
+					</ul>
+				</nav>
+			</div>
+			<p class="site-footer-legal">&copy; 2026 Biodiversity Data Science</p>
+		</div>
+	</footer>
+
+</div><!-- end .wrapper -->
+
+<div class="scrolltotop">
+	<a class="button-circle button-circle-md button-circle-dark" href="#top" aria-label="Back to top"><i class="fa fa-angle-up" aria-hidden="true"></i></a>
+</div>
+
+<script src="/assets/js/site.js?v=1797969276"></script>
 
 	<!-- Google Analytics -->
 	<!-- Global site tag (gtag.js) - Google Analytics -->
@@ -419,78 +488,6 @@ grid.arrange(iceMapPresent, iceMapFuture, ncol=2)<br />
 	</script>
 	<!-- End Google Analytics -->
 
-
-	<!-- Footer -->
-	<div class="section" style="margin-top: -60px">
-
-		<div class="container">
-			<div class="row">
-				<div class="col-12 col-lg-12 col-xl-12 text-center">
-
-					<hr>
-					
-				</div>
-			</div>
-
-			<div class="row margin-top-40">
-				<div class="col-3">
-
-					<h5>biodiversityDS<span style="color: #A22A2A">.</span></h5>
-					Centre of Marine Sciences<br>
-					Faro, Portugal
-				</div>
-				<div class="col-3">
-
-					<h5>Team</h5>
-					<a href="/about">About</a><br>
-					<a href="/services/">Services</a><br>
-					<a href="/our-team">Who we are</a><br>
-					<a href="/our-team#opportunities">Opportunities</a><br>
-					</p>
-
-				</div>
-				<div class="col-3">
-
-					<p>
-					<h5>Outreach</h5>
-					<a href="/publications">Publications</a><br>
-					<a href="/podcast">Podcast</a><br>
-					<a href="/code">R and Python code</a><br>
-					<a href="/bio-oracle-climate-layers-ecological-distribution-modelling/">Climate data</a><br>
-					<a href="/biodiversity-data">Biodiversity data</a><br>
-					</p>
-					
-				</div>				
-				<div class="col-3">
-
-					<h5>Connect with us</h5>			
-					<a href="/contact">Send an email</a><br>
-					<a href="https://bsky.app/profile/biodiversityds.bsky.social" target="_blank">Follow on Bluesky</a><br>
-					<a href="https://x.com/jorgemfassis" target="_blank">Follow on X</a>
-
-					
-
-					</p>
-
-				</div>
-
-			</div>
-		</div>
-
-	</div>
-
-<!-- end wrapper of header -->
-
-<div class="scrolltotop">
-  <a class="button-circle button-circle-md button-circle-dark" href="#">
-    <i class="fa fa-angle-up"></i>
-  </a>
-</div>
-
-<!-- JAVASCRIPTS -->
-<script src="/assets/plugins/jquery.min.js"></script>
-<script src="/assets/plugins/plugins.js"></script>
-<script src="/assets/js/functions.js"></script>
 </body>
 </html>
 

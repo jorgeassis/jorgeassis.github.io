@@ -6,6 +6,7 @@
   <url><loc>https://www.biodiversitydatascience.com/courses/</loc></url>
   <url><loc>https://www.biodiversitydatascience.com/biodiversity-data/</loc></url>
   <url><loc>https://www.biodiversitydatascience.com/</loc></url>
+  <url><loc>https://www.biodiversitydatascience.com/llm-research/</loc></url>
   <url><loc>https://www.biodiversitydatascience.com/our-team/</loc></url>
   <url><loc>https://www.biodiversitydatascience.com/podcast/</loc></url>
   <url><loc>https://www.biodiversitydatascience.com/projects/</loc></url>
@@ -14,25 +15,38 @@
   <url><loc>https://www.biodiversitydatascience.com/white-paper-paris-agreement-benefits-biodiversity/</loc></url>
   <url><loc>https://www.biodiversitydatascience.com/tag/artificial-intelligence/</loc></url>
   <url><loc>https://www.biodiversitydatascience.com/tag/biodiversity/</loc></url>
-  <url><loc>https://www.biodiversitydatascience.com/tag/biodiversity/tag/biodiversity/2/</loc></url>
-  <url><loc>https://www.biodiversitydatascience.com/tag/biodiversity/tag/biodiversity/3/</loc></url>
+  <url><loc>https://www.biodiversitydatascience.com/tag/biodiversity/2/</loc></url>
+  <url><loc>https://www.biodiversitydatascience.com/tag/biodiversity/3/</loc></url>
+  <url><loc>https://www.biodiversitydatascience.com/tag/biodiversity/4/</loc></url>
   <url><loc>https://www.biodiversitydatascience.com/tag/climate-change/</loc></url>
-  <url><loc>https://www.biodiversitydatascience.com/tag/climate-change/tag/climate-change/2/</loc></url>
-  <url><loc>https://www.biodiversitydatascience.com/tag/climate-change/tag/climate-change/3/</loc></url>
+  <url><loc>https://www.biodiversitydatascience.com/tag/climate-change/2/</loc></url>
+  <url><loc>https://www.biodiversitydatascience.com/tag/climate-change/3/</loc></url>
   <url><loc>https://www.biodiversitydatascience.com/code/</loc></url>
   <url><loc>https://www.biodiversitydatascience.com/tag/connectivity/</loc></url>
   <url><loc>https://www.biodiversitydatascience.com/tag/conservation/</loc></url>
   <url><loc>https://www.biodiversitydatascience.com/tag/kelp-forests/</loc></url>
+  <url><loc>https://www.biodiversitydatascience.com/tag/kelp-forests/2/</loc></url>
   <url><loc>https://www.biodiversitydatascience.com/tag/machine-learning/</loc></url>
-  <url><loc>https://www.biodiversitydatascience.com/tag/machine-learning/tag/machine-learning/2/</loc></url>
+  <url><loc>https://www.biodiversitydatascience.com/tag/machine-learning/2/</loc></url>
+  <url><loc>https://www.biodiversitydatascience.com/tag/machine-learning/3/</loc></url>
   <url><loc>https://www.biodiversitydatascience.com/tag/macroecology/</loc></url>
   <url><loc>https://www.biodiversitydatascience.com/tag/mangrove-forests/</loc></url>
   <url><loc>https://www.biodiversitydatascience.com/tag/paris-agreement/</loc></url>
-  <url><loc>https://www.biodiversitydatascience.com/tag/paris-agreement/tag/paris-agreement/2/</loc></url>
+  <url><loc>https://www.biodiversitydatascience.com/tag/paris-agreement/2/</loc></url>
   <url><loc>https://www.biodiversitydatascience.com/publications/</loc></url>
-  <url><loc>https://www.biodiversitydatascience.com/publications/publications/2/</loc></url>
-  <url><loc>https://www.biodiversitydatascience.com/publications/publications/3/</loc></url>
+  <url><loc>https://www.biodiversitydatascience.com/publications/2/</loc></url>
+  <url><loc>https://www.biodiversitydatascience.com/publications/3/</loc></url>
   <url><loc>https://www.biodiversitydatascience.com/tag/seagrass/</loc></url>
+  <url><loc>https://www.biodiversitydatascience.com/clean-species-records/</loc><lastmod>2026-12-22T08:00:00+00:00</lastmod></url>
+  <url><loc>https://www.biodiversitydatascience.com/species-distribution-model-machine-learning/</loc><lastmod>2026-12-22T07:00:00+00:00</lastmod></url>
+  <url><loc>https://www.biodiversitydatascience.com/project-species-future-climate/</loc><lastmod>2026-12-22T06:00:00+00:00</lastmod></url>
+  <url><loc>https://www.biodiversitydatascience.com/reachable-future-habitats-dispersal/</loc><lastmod>2026-12-22T05:00:00+00:00</lastmod></url>
+  <url><loc>https://www.biodiversitydatascience.com/detect-marine-heatwaves/</loc><lastmod>2026-12-22T04:00:00+00:00</lastmod></url>
+  <url><loc>https://www.biodiversitydatascience.com/novel-climates-marine-protected-areas/</loc><lastmod>2026-12-22T03:00:00+00:00</lastmod></url>
+  <url><loc>https://www.biodiversitydatascience.com/larval-drift-simulation/</loc><lastmod>2026-12-22T02:00:00+00:00</lastmod></url>
+  <url><loc>https://www.biodiversitydatascience.com/connectivity-network-hubs/</loc><lastmod>2026-12-22T01:00:00+00:00</lastmod></url>
+  <url><loc>https://www.biodiversitydatascience.com/marine-reserve-network-design/</loc><lastmod>2026-12-22T00:00:00+00:00</lastmod></url>
+  <url><loc>https://www.biodiversitydatascience.com/kelp-satellite-mapping/</loc><lastmod>2026-12-21T23:00:00+00:00</lastmod></url>
   <url><loc>https://www.biodiversitydatascience.com/connectivity-debt-marine-protected-areas/</loc><lastmod>2026-12-08T02:30:00+00:00</lastmod></url>
   <url><loc>https://www.biodiversitydatascience.com/global-biogeography-marine-sponges-climate-change/</loc><lastmod>2026-12-08T02:20:00+00:00</lastmod></url>
   <url><loc>https://www.biodiversitydatascience.com/subsurface-oxygen-extremes-marine-life/</loc><lastmod>2026-12-08T02:10:00+00:00</lastmod></url>
@@ -86,14 +100,10 @@
   <url><loc>https://www.biodiversitydatascience.com/global-seaweed-productivity/</loc><lastmod>2022-04-18T03:30:00+01:00</lastmod></url>
   <url><loc>https://www.biodiversitydatascience.com/expansion-marine-forests-warmer-arctic/</loc><lastmod>2022-04-18T03:30:00+01:00</lastmod></url>
   <url><loc>https://www.biodiversitydatascience.com/global-biodiversity-patterns-marine-forests/</loc><lastmod>2022-04-18T03:30:00+01:00</lastmod></url>
-  <url><loc>https://www.biodiversitydatascience.com/tweet-5/</loc><lastmod>2022-03-23T10:00:00+00:00</lastmod></url>
   <url><loc>https://www.biodiversitydatascience.com/european-network-marine-reserves-weak-protecting-biodiversity/</loc><lastmod>2021-06-15T03:30:00+01:00</lastmod></url>
   <url><loc>https://www.biodiversitydatascience.com/biodiversity-connectivity-western-africa/</loc><lastmod>2021-04-20T03:30:00+01:00</lastmod></url>
   <url><loc>https://www.biodiversitydatascience.com/vulnerability-species-oxygen-climate-change/</loc><lastmod>2021-04-18T03:30:00+01:00</lastmod></url>
   <url><loc>https://www.biodiversitydatascience.com/paris-agreement-demersal-fishing-targets/</loc><lastmod>2021-04-18T03:30:00+01:00</lastmod></url>
-  <url><loc>https://www.biodiversitydatascience.com/tweet-4/</loc><lastmod>2021-03-23T10:00:00+00:00</lastmod></url>
-  <url><loc>https://www.biodiversitydatascience.com/tweet-3/</loc><lastmod>2021-03-23T10:00:00+00:00</lastmod></url>
-  <url><loc>https://www.biodiversitydatascience.com/tweet-1/</loc><lastmod>2021-03-23T10:00:00+00:00</lastmod></url>
   <url><loc>https://www.biodiversitydatascience.com/beautiful-maps-programmatically/</loc><lastmod>2021-03-23T10:00:00+00:00</lastmod></url>
   <url><loc>https://www.biodiversitydatascience.com/mapping-arctic-sea-ice-extent/</loc><lastmod>2021-03-23T10:00:00+00:00</lastmod></url>
   <url><loc>https://www.biodiversitydatascience.com/download-biodiversity-records-iNaturalist/</loc><lastmod>2021-03-23T10:00:00+00:00</lastmod></url>
@@ -104,5 +114,4 @@
   <url><loc>https://www.biodiversitydatascience.com/global-map-sea-surface-oxygen/</loc><lastmod>2021-03-23T10:00:00+00:00</lastmod></url>
   <url><loc>https://www.biodiversitydatascience.com/reducing-autocorrelation-species-distribution-modelling/</loc><lastmod>2021-03-23T10:00:00+00:00</lastmod></url>
   <url><loc>https://www.biodiversitydatascience.com/fine-tuned-global-dataset-marine-forests/</loc><lastmod>2020-04-18T03:30:00+01:00</lastmod></url>
-  <url><loc>https://www.biodiversitydatascience.com/natural-hybridization-predicting-range-overlap/</loc><lastmod>2020-04-18T03:30:00+01:00</lastmod></url>
 </urlset>

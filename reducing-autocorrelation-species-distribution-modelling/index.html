@@ -7,21 +7,22 @@
 		<meta name="google-site-verification" content="bk_G_7OoYI8N9v856DPvFsz4-FtC0ahvjuZJXRyYHnU" />
 
 		<!-- SEO -->
-		<title>Biodiversity Data Science | Reducing spatial autocorrelation in Species Distribution Modelling</title>
-		<meta name="description" content="A simple implementation in R to reduce the negative effect of spatial autocorrelation in distribution models.">
+		<title>Reduce spatial autocorrelation in species distribution models</title>
+		<meta name="description" content="Find the distance at which records become independent, and thin them so that crowded areas do not dominate a model.">
 		<link rel="canonical" href="https://www.biodiversitydatascience.com/reducing-autocorrelation-species-distribution-modelling/">
 		<meta property="og:site_name" content="Biodiversity Data Science" />
-		<meta property="og:title" content="Biodiversity Data Science | Reducing spatial autocorrelation in Species Distribution Modelling" />
-		<meta property="og:description" content="A simple implementation in R to reduce the negative effect of spatial autocorrelation in distribution models." />
+		<meta property="og:title" content="Reduce spatial autocorrelation in species distribution models" />
+		<meta property="og:description" content="Find the distance at which records become independent, and thin them so that crowded areas do not dominate a model." />
 		<meta property="og:url" content="https://www.biodiversitydatascience.com/reducing-autocorrelation-species-distribution-modelling/" />
 		<meta property="og:type" content="article" />
 		<meta property="og:image" content="https://www.biodiversitydatascience.com/assets/images/posts/C1.webp" />
+		<meta property="og:image:alt" content="Forest of palm trees seen from above" />
 		<meta property="og:locale" content="en_US" />
 		<meta property="article:published_time" content="2021-03-23T10:00:00+00:00" />
 		<meta name="twitter:card" content="summary_large_image" />
 		<meta name="twitter:site" content="@jorgemfassis" />
-		<meta name="twitter:title" content="Biodiversity Data Science | Reducing spatial autocorrelation in Species Distribution Modelling" />
-		<meta name="twitter:description" content="A simple implementation in R to reduce the negative effect of spatial autocorrelation in distribution models." />
+		<meta name="twitter:title" content="Reduce spatial autocorrelation in species distribution models" />
+		<meta name="twitter:description" content="Find the distance at which records become independent, and thin them so that crowded areas do not dominate a model." />
 		<meta name="twitter:image" content="https://www.biodiversitydatascience.com/assets/images/posts/C1.webp" />
 		<meta name="keywords" content="Biodiversity Data Science, Conservation Data Analysis, UN 2030 Sustainable Development, Marine Biodiversity Conservation, Environmental Data Science">
 		<meta name="author" content="Jorge Assis">
@@ -32,18 +33,27 @@
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "Reducing spatial autocorrelation in Species Distribution Modelling",
-  "name": "Reducing spatial autocorrelation in Species Distribution Modelling",
-  "description": "A simple implementation in R to reduce the negative effect of spatial autocorrelation in distribution models.",
+  "headline": "Reducing spatial autocorrelation in species distribution modelling",
+  "author": { "@type": "ResearchOrganization", "@id": "https://www.biodiversitydatascience.com/#organization", "name": "Biodiversity Data Science", "url": "https://www.biodiversitydatascience.com/" },
+  "publisher": { "@type": "ResearchOrganization", "@id": "https://www.biodiversitydatascience.com/#organization", "name": "Biodiversity Data Science", "url": "https://www.biodiversitydatascience.com/" },
+  "name": "Reducing spatial autocorrelation in species distribution modelling",
+  "description": "Find the distance at which records become independent, and thin them so that crowded areas do not dominate a model.",
   "url": "https://www.biodiversitydatascience.com/reducing-autocorrelation-species-distribution-modelling/",
   "image": "https://www.biodiversitydatascience.com/assets/images/posts/C1.webp",
   "datePublished": "2021-03-23T10:00:00+00:00",
-  "sameAs": "https://doi.org/10.1111/jbi.12677",
-  "identifier": "https://doi.org/10.1111/jbi.12677",
-  "creditText": "Assis, J., Coelho, N. C., Lamy, T., Valero, M., Alberto, F., & Serrão, E. A. (2016). Deep reefs are climatic refugia for genetic diversity of marine forests. Journal of Biogeography, (43), 833–844.",
-  "publisher": { "@id": "https://www.biodiversitydatascience.com/#organization", "@type": "ResearchOrganization", "name": "Biodiversity Data Science" },
-  "keywords": ["code"],
+  "keywords": ["machine learning","macroecology"],
   "mainEntityOfPage": "https://www.biodiversitydatascience.com/reducing-autocorrelation-species-distribution-modelling/"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.biodiversitydatascience.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Open code", "item": "https://www.biodiversitydatascience.com/code/" },
+    { "@type": "ListItem", "position": 3, "name": "Reducing spatial autocorrelation in species distribution modelling", "item": "https://www.biodiversitydatascience.com/reducing-autocorrelation-species-distribution-modelling/" }
+  ]
 }
 </script>
 		<!-- End SEO -->
@@ -51,20 +61,25 @@
 		<!-- Favicon -->
     	<link href="/assets/images/bears.png" rel="shortcut icon">
 
+		<!-- Fonts -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+
 		<!-- CSS -->
 		<link href="/assets/plugins/bootstrap/bootstrap.min.css" rel="stylesheet">
-		<link href="/assets/plugins/magnific-popup/magnific-popup.min.css" rel="stylesheet">
-		<link href="/assets/plugins/owl-carousel/owl.carousel.min.css" rel="stylesheet">
-		<link href="/assets/plugins/owl-carousel/owl.theme.default.min.css" rel="stylesheet">
-		<link href="/assets/plugins/justified-gallery/justified-gallery.min.css" rel="stylesheet">
 		<link href="/assets/plugins/sal/sal.min.css" rel="stylesheet">
 		<link href="/assets/css/main.css" rel="stylesheet">
+		<link href="/assets/css/site.css?v=1797969276" rel="stylesheet">
 
-		<!-- Fonts/Icons -->
-		<link href="/assets/plugins/font-awesome/css/all.css" rel="stylesheet">
-		<link href="/assets/plugins/themify/themify-icons.min.css" rel="stylesheet">
-		<link href="/assets/plugins/simple-line-icons/css/simple-line-icons.css" rel="stylesheet">
+		<link href="/assets/css/design.css?v=1797969276" rel="stylesheet">
 
+		<!-- Icons (loaded without holding up the page) -->
+		<link href="/assets/plugins/font-awesome/css/all.css" rel="stylesheet" media="print" onload="this.media='all'">
+		<noscript>
+			<link href="/assets/plugins/font-awesome/css/all.css" rel="stylesheet">
+			<style>[data-sal] { opacity: 1 !important; transform: none !important; }</style>
+		</noscript>
 
 <!-- Hover effect shared across the site: linked images grow slightly (about 7.5 px), buttons a little less (about 4.2 px), and both gain a soft shadow -->
 <style>
@@ -155,203 +170,370 @@
 </head>
 
 
-	<body data-preloader="4">
+	<body id="top">
+		<a class="skip-link" href="#main">Skip to content</a>
 		<div class="wrapper">
 
-			<!-- Header // sticky -->
-
-			
-
-			<div class="header">
-
-				<div class="container margin-top-10">
+			<header class="header">
+				<div class="container">
 
 					<div class="logo">
-						<h4><a href="/">biodiversityDS</a><span style="color: #A22A2A">.</span></h4>
+						<a class="logo-text" href="/">biodiversityDS<span class="brand-dot">.</span></a>
 					</div>
 
-					<div class="header-menu-wrapper">
+					<nav class="header-menu-wrapper" id="site-menu" aria-label="Main">
 						<ul class="header-menu">
+							<li class="m-item"><a class="m-link m-link-box" href="/about/">About</a></li>
+							<li class="m-item"><a class="m-link m-link-box" href="/services/">Services</a></li>
+							<li class="m-item"><a class="m-link m-link-box" href="/projects/">Projects</a></li>
+							<li class="m-item"><a class="m-link m-link-box" href="/publications/">Publications</a></li>
+							<li class="m-item"><a class="m-link m-link-box" href="/podcast/">Podcast</a></li>
 							<li class="m-item">
-								<a class="m-link m-link-box" href="/about/">About</a>
-							</li>
-							<li class="m-item">
-								<a class="m-link m-link-box" href="/services/">Services</a>
-							</li>
-							<li class="m-item">
-								<a class="m-link m-link-box" href="/projects/">Projects</a>
-							</li>
-
-							<li class="m-item">
-								<a class="m-link m-link-box" href="/publications/">Publications</a>
-							</li>
-
-							<li class="m-item">
-								<a class="m-link m-link-box" href="/podcast/" >Podcast</a>
-							</li>
-
-							<li class="m-item">
-								<!-- <a class="m-link" href="/data-science-academy/">Data Science Academy</a> -->
-								<a class="m-link" href="#">Data Science Academy</a>
-								<ul class="m-dropdown">
-
+								<button type="button" class="m-link m-dropdown-toggle" aria-expanded="false" aria-controls="academy-menu">Data Science Academy</button>
+								<ul class="m-dropdown" id="academy-menu">
 									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/code/">R and Python code</a></li>
 									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/courses/">Data science courses</a></li>
-
-									<hr>
-
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/llm-research/">LLMs for research</a></li>
+									<li class="m-dropdown-sep" role="separator"></li>
 									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/bio-oracle-climate-layers-ecological-distribution-modelling/">Climate data</a></li>
 									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/biodiversity-data/">Biodiversity data</a></li>
 									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/global-estimates-ocean-current-connectivity/">Connectivity data</a></li>
-
-
-
-
 								</ul>
 							</li>
 						</ul>
+						<a class="button button-xs button-ink header-cta" href="/contact/">Contact</a>
+						<button type="button" class="close-button" aria-label="Close menu"><span></span></button>
+					</nav>
 
-						<!-- Close Button -->
-						<button class="close-button">
-							<span></span>
-						</button>
-					</div>
-
-					<!-- Menu Toggle on Mobile -->
-					<button class="m-toggle">
-						<span></span>
-					</button>
+					<button type="button" class="m-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span></span></button>
 
 				</div>
-			</div>
-
-			<!-- end Header -->
+			</header>
 
 
-<div class="section">
+<main id="main" tabindex="-1">
+<article class="section">
 
-  	<div class="container">
+	<div class="container">
 		<div class="row margin-top-40">
-			<div class="col-10 col-lg-10 col-xl-10 offset-lg-1 text-left" data-sal="fade" data-sal-duration="800">
+			<div class="col-12 col-lg-10 offset-lg-1">
 
-        <h3>Reducing spatial autocorrelation in Species Distribution Modelling</h3>
+				<h1 class="section-title">Reducing spatial autocorrelation in species distribution modelling</h1>
+				<p class="font-family-secondary text-dark margin-top-10">Find the distance at which records become independent, and thin them so that crowded areas do not dominate a model.</p>
 
-        <div class="margin-top-10">
-          <p class="font-family-secondary text-dark">A simple implementation in R to reduce the negative effect of spatial autocorrelation in distribution models.</p>
-        </div>
-
-        <div class="margin-bottom-10">
-
-         
-
-          
-          
-			  	<a href="/tag/code"><span style="margin-right: 7px" class="button button-xs button-font-2 button-yellow button-radius mt-4">code</span></a>
-			    
-          
-          
-          
-
-        </div>
+				<div class="post-tags">
+					<a class="button button-xs button-font-2 button-yellow button-radius" href="/code/">open code</a>
+					<a class="button button-xs button-font-2 button-yellow button-radius" href="/tag/machine-learning/">machine learning</a>
+					<a class="button button-xs button-font-2 button-yellow button-radius" href="/tag/macroecology/">macroecology</a>
+				</div>
 
 			</div>
 		</div>
+		<div class="row margin-top-30">
+			<div class="col-12 col-lg-10 offset-lg-1">
+				<img class="post-hero box-shadow border-radius-05" src="/assets/images/posts/C1.webp" alt="Forest of palm trees seen from above" width="1600" height="730" fetchpriority="high">
+			</div>
+		</div>
 
-		<div class="row" style="margin-top: 30px">
-			<div class="col-12 col-lg-10 offset-lg-1" data-sal="zoom-in" data-sal-duration="800">
+		<div class="row margin-top-30">
+			<div class="col-12 col-lg-10 offset-lg-1 post-content text-justify">
 
-          <div class="bg-image box-shadow border-radius-05 margin-bottom-10" data-bg-src="/assets/images/posts/C1.webp" style="height: 425px; background-position: center"></div>
+<p>Records of a species that are close together tend to share the same environment. A model that sees them as independent becomes too confident, and learns the habits of divers and researchers instead of the needs of the species. This is spatial autocorrelation, and it is present in most ecological datasets.</p>
 
-          <div class="margin-top-20">
+<ul class="code-facts">
+<li><b>You get:</b> a correlogram, and a table of records that are far enough apart</li>
+<li><b>Data:</b> records from <a href="https://obis.org" target="_blank" rel="noopener">OBIS</a> and layers from <a href="https://www.bio-oracle.org" target="_blank" rel="noopener">Bio-ORACLE</a></li>
+<li><b>Time:</b> less than a minute</li>
+</ul>
 
-            
+<h2 class="post-h">How it works</h2>
+<p>For each variable, the code asks up to which distance the environmental difference between two records still depends on how far apart they are. The first distance without a significant correlation is the distance of independence. The average across variables is then used to thin the records, keeping only those at least that far apart.</p>
 
-            
+<h2 class="post-h">The code</h2>
+<p>Choose your language. Both versions do the same steps, in the same order.</p>
 
-            
+<div class="code-tabs" data-name="reducing-spatial-autocorrelation">
+<div class="code-bar">
+<div class="code-choice" role="tablist" aria-label="Programming language"><button type="button" role="tab" id="tab-r" aria-controls="code-r" aria-selected="true" data-lang="R">R</button><button type="button" role="tab" id="tab-py" aria-controls="code-py" aria-selected="false" tabindex="-1" data-lang="py">Python</button></div>
+<div class="code-actions"><button type="button" data-code-copy="" aria-live="polite">Copy</button><button type="button" data-code-download="">Download</button></div>
+</div>
+<div class="code-panel" role="tabpanel" id="code-r" aria-labelledby="tab-r" data-lang="R">
+<p class="code-install"><b>Install once:</b> <code>install.packages(c("robis", "terra", "ggplot2"))</code></p>
 
-          </div>
+<figure class="highlight"><pre><code class="language-r" data-lang="r"><span class="c1"># Reduce spatial autocorrelation in species records</span><span class="w">
+</span><span class="n">library</span><span class="p">(</span><span class="n">robis</span><span class="p">)</span><span class="w">
+</span><span class="n">library</span><span class="p">(</span><span class="n">terra</span><span class="p">)</span><span class="w">
+</span><span class="n">library</span><span class="p">(</span><span class="n">ggplot2</span><span class="p">)</span><span class="w">
 
-        </div>
-      </div>
+</span><span class="c1"># 1. Records of the golden kelp in the northeast Atlantic (OBIS)</span><span class="w">
+</span><span class="n">records</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">occurrence</span><span class="p">(</span><span class="s2">"Laminaria ochroleuca"</span><span class="p">,</span><span class="w"> </span><span class="n">geometry</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"POLYGON((-20 25, 5 25, 5 62, -20 62, -20 25))"</span><span class="p">)</span><span class="w">
+</span><span class="n">records</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">as.data.frame</span><span class="p">(</span><span class="n">records</span><span class="p">[</span><span class="nf">c</span><span class="p">(</span><span class="s2">"decimalLongitude"</span><span class="p">,</span><span class="w"> </span><span class="s2">"decimalLatitude"</span><span class="p">)])</span><span class="w">
 
-      <div class="row" style="margin-top: 25px">
-			  <div class="col-12 col-lg-10 offset-lg-1 post-content text-justify">
-          
-          <p>Species distribution models (SDM; for review and definition see, e.g., Peterson et al., 2011) are a dominant paradigm to quantify the relationship between environmental dynamics and several manifestations of species biogeography. These statistical approaches pushed an emerging body of research describing the global distribution of species, addressing niche-based questions, supporting biodiversity conservation and ecosystem-based management, as well as inferring the likely anthropogenic pressures leading to population turnover and extinction.</p>
+</span><span class="c1"># 2. Environment from Bio-ORACLE, and one record per cell with data</span><span class="w">
+</span><span class="n">get_layer</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="k">function</span><span class="p">(</span><span class="n">dataset</span><span class="p">,</span><span class="w"> </span><span class="n">variable</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">
+  </span><span class="n">file</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">paste0</span><span class="p">(</span><span class="n">variable</span><span class="p">,</span><span class="w"> </span><span class="s2">".nc"</span><span class="p">)</span><span class="w">
+  </span><span class="n">url</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">paste0</span><span class="p">(</span><span class="s2">"https://erddap.bio-oracle.org/erddap/griddap/"</span><span class="p">,</span><span class="w"> </span><span class="n">dataset</span><span class="p">,</span><span class="w"> </span><span class="s2">".nc?"</span><span class="p">,</span><span class="w"> </span><span class="n">variable</span><span class="p">,</span><span class="w">
+                </span><span class="s2">"%5B(2010-01-01T00:00:00Z)%5D%5B(25.025):(61.975)%5D%5B(-19.975):(4.975)%5D"</span><span class="p">)</span><span class="w">
+  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="n">file.exists</span><span class="p">(</span><span class="n">file</span><span class="p">))</span><span class="w"> </span><span class="n">download.file</span><span class="p">(</span><span class="n">url</span><span class="p">,</span><span class="w"> </span><span class="n">file</span><span class="p">,</span><span class="w"> </span><span class="n">mode</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"wb"</span><span class="p">,</span><span class="w"> </span><span class="n">quiet</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">TRUE</span><span class="p">)</span><span class="w">
+  </span><span class="n">rast</span><span class="p">(</span><span class="n">file</span><span class="p">)</span><span class="w">
+</span><span class="p">}</span><span class="w">
+</span><span class="n">layers</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="n">get_layer</span><span class="p">(</span><span class="s2">"thetao_baseline_2000_2019_depthsurf"</span><span class="p">,</span><span class="w"> </span><span class="s2">"thetao_ltmax"</span><span class="p">),</span><span class="w"> </span><span class="n">get_layer</span><span class="p">(</span><span class="s2">"so_baseline_2000_2019_depthsurf"</span><span class="p">,</span><span class="w"> </span><span class="s2">"so_mean"</span><span class="p">),</span><span class="w">
+            </span><span class="n">get_layer</span><span class="p">(</span><span class="s2">"no3_baseline_2000_2018_depthsurf"</span><span class="p">,</span><span class="w"> </span><span class="s2">"no3_mean"</span><span class="p">),</span><span class="w"> </span><span class="n">get_layer</span><span class="p">(</span><span class="s2">"chl_baseline_2000_2018_depthsurf"</span><span class="p">,</span><span class="w"> </span><span class="s2">"chl_mean"</span><span class="p">))</span><span class="w">
+</span><span class="nf">names</span><span class="p">(</span><span class="n">layers</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="s2">"Temperature"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Salinity"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Nitrate"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Chlorophyll"</span><span class="p">)</span><span class="w">
+</span><span class="n">cells</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">unique</span><span class="p">(</span><span class="n">cellFromXY</span><span class="p">(</span><span class="n">layers</span><span class="p">,</span><span class="w"> </span><span class="n">records</span><span class="p">))</span><span class="w">
+</span><span class="n">data</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">na.omit</span><span class="p">(</span><span class="n">data.frame</span><span class="p">(</span><span class="n">xyFromCell</span><span class="p">(</span><span class="n">layers</span><span class="p">,</span><span class="w"> </span><span class="n">cells</span><span class="p">),</span><span class="w"> </span><span class="n">layers</span><span class="p">[</span><span class="n">cells</span><span class="p">]))</span><span class="w">
+</span><span class="n">data</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">data</span><span class="p">[</span><span class="n">order</span><span class="p">(</span><span class="n">data</span><span class="o">$</span><span class="n">y</span><span class="p">,</span><span class="w"> </span><span class="n">data</span><span class="o">$</span><span class="n">x</span><span class="p">),</span><span class="w"> </span><span class="p">]</span><span class="w">
 
-<p>Spatial autocorrelation (SA) is a common challenge while modelling the distribution and abundance of species. This phenomenon, likely present in most ecological datasets, denotes the situation where the values of variables sampled at nearby locations are not independent due to correlation with values at nearby locations (i.e., the value of a predictor variable at a given site can be partially predicted by the values at neighbouring sites).</p>
+</span><span class="c1"># 3. Distance between every pair of records, in km</span><span class="w">
+</span><span class="n">km</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">distance</span><span class="p">(</span><span class="n">as.matrix</span><span class="p">(</span><span class="n">data</span><span class="p">[</span><span class="nf">c</span><span class="p">(</span><span class="s2">"x"</span><span class="p">,</span><span class="w"> </span><span class="s2">"y"</span><span class="p">)]),</span><span class="w"> </span><span class="n">lonlat</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">TRUE</span><span class="p">)</span><span class="w">
+</span><span class="n">km</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">as.vector</span><span class="p">(</span><span class="n">km</span><span class="p">)</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="m">1000</span><span class="w">
 
-<p>Accounting for SA has not received much attention in applied SDM studies, however, when present, it may result in poorly specified models and inappropriate spatial inference and prediction. Recent studies proposed to incorporate SA into the actual models while predicting distributions (coined ‘spatial models’; Dormann, 2007), however, this approach does not allow to transfer models to new independent data (e.g., temporal and spatial transferability).</p>
+</span><span class="c1"># 4. Up to which distance do close records also have a similar environment?</span><span class="w">
+</span><span class="c1">#    In each distance class, test if the environmental difference still grows with distance</span><span class="w">
+</span><span class="n">width</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="m">50</span><span class="w">
+</span><span class="n">classes</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">seq</span><span class="p">(</span><span class="n">width</span><span class="p">,</span><span class="w"> </span><span class="m">1000</span><span class="p">,</span><span class="w"> </span><span class="n">width</span><span class="p">)</span><span class="w">
+</span><span class="n">correlogram</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">do.call</span><span class="p">(</span><span class="n">rbind</span><span class="p">,</span><span class="w"> </span><span class="n">lapply</span><span class="p">(</span><span class="nf">names</span><span class="p">(</span><span class="n">layers</span><span class="p">),</span><span class="w"> </span><span class="k">function</span><span class="p">(</span><span class="n">variable</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">
+  </span><span class="n">difference</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">as.vector</span><span class="p">(</span><span class="n">dist</span><span class="p">(</span><span class="n">data</span><span class="p">[[</span><span class="n">variable</span><span class="p">]]))</span><span class="w">
+  </span><span class="n">do.call</span><span class="p">(</span><span class="n">rbind</span><span class="p">,</span><span class="w"> </span><span class="n">lapply</span><span class="p">(</span><span class="n">classes</span><span class="p">,</span><span class="w"> </span><span class="k">function</span><span class="p">(</span><span class="n">top</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">
+    </span><span class="n">pairs</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">km</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="n">top</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">width</span><span class="w"> </span><span class="o">&amp;</span><span class="w"> </span><span class="n">km</span><span class="w"> </span><span class="o">&lt;=</span><span class="w"> </span><span class="n">top</span><span class="w">
+    </span><span class="n">test</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">cor.test</span><span class="p">(</span><span class="n">km</span><span class="p">[</span><span class="n">pairs</span><span class="p">],</span><span class="w"> </span><span class="n">difference</span><span class="p">[</span><span class="n">pairs</span><span class="p">])</span><span class="w">
+    </span><span class="n">data.frame</span><span class="p">(</span><span class="n">variable</span><span class="p">,</span><span class="w"> </span><span class="n">distance</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">top</span><span class="p">,</span><span class="w"> </span><span class="n">correlation</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">unname</span><span class="p">(</span><span class="n">test</span><span class="o">$</span><span class="n">estimate</span><span class="p">),</span><span class="w"> </span><span class="n">correlated</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">test</span><span class="o">$</span><span class="n">p.value</span><span class="w"> </span><span class="o">&lt;</span><span class="w"> </span><span class="m">0.05</span><span class="p">)</span><span class="w">
+  </span><span class="p">}))</span><span class="w">
+</span><span class="p">}))</span><span class="w">
+</span><span class="n">independent</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">sapply</span><span class="p">(</span><span class="n">split</span><span class="p">(</span><span class="n">correlogram</span><span class="p">,</span><span class="w"> </span><span class="n">correlogram</span><span class="o">$</span><span class="n">variable</span><span class="p">),</span><span class="w"> </span><span class="k">function</span><span class="p">(</span><span class="n">test</span><span class="p">)</span><span class="w"> </span><span class="p">{</span><span class="w">
+  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nf">all</span><span class="p">(</span><span class="n">test</span><span class="o">$</span><span class="n">correlated</span><span class="p">))</span><span class="w"> </span><span class="nf">max</span><span class="p">(</span><span class="n">classes</span><span class="p">)</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="n">test</span><span class="o">$</span><span class="n">distance</span><span class="p">[</span><span class="n">which</span><span class="p">(</span><span class="o">!</span><span class="n">test</span><span class="o">$</span><span class="n">correlated</span><span class="p">)[</span><span class="m">1</span><span class="p">]]</span><span class="w">
+</span><span class="p">})</span><span class="w">
+</span><span class="n">print</span><span class="p">(</span><span class="n">independent</span><span class="p">)</span><span class="w">
+</span><span class="n">thinning</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">mean</span><span class="p">(</span><span class="n">independent</span><span class="p">)</span><span class="w">
 
-<p>We propose a straightforward approach to reduce the effect of SA in SDM (see also Boavida et al., 2016 for more details). I use a simple example bellow focused on a brown algae species capable of producing marine forests and a set of environmental predictors known to largely explain its distribution.</p>
+</span><span class="c1"># 5. Keep records that are at least that distance apart</span><span class="w">
+</span><span class="n">km</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="n">distance</span><span class="p">(</span><span class="n">as.matrix</span><span class="p">(</span><span class="n">data</span><span class="p">[</span><span class="nf">c</span><span class="p">(</span><span class="s2">"x"</span><span class="p">,</span><span class="w"> </span><span class="s2">"y"</span><span class="p">)]),</span><span class="w"> </span><span class="n">as.matrix</span><span class="p">(</span><span class="n">data</span><span class="p">[</span><span class="nf">c</span><span class="p">(</span><span class="s2">"x"</span><span class="p">,</span><span class="w"> </span><span class="s2">"y"</span><span class="p">)]),</span><span class="w"> </span><span class="n">lonlat</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">TRUE</span><span class="p">)</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="m">1000</span><span class="w">
+</span><span class="n">kept</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="nf">c</span><span class="p">()</span><span class="w">
+</span><span class="k">for</span><span class="w"> </span><span class="p">(</span><span class="n">i</span><span class="w"> </span><span class="k">in</span><span class="w"> </span><span class="nf">seq_len</span><span class="p">(</span><span class="n">nrow</span><span class="p">(</span><span class="n">data</span><span class="p">)))</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="nf">all</span><span class="p">(</span><span class="n">km</span><span class="p">[</span><span class="n">i</span><span class="p">,</span><span class="w"> </span><span class="n">kept</span><span class="p">]</span><span class="w"> </span><span class="o">&gt;=</span><span class="w"> </span><span class="n">thinning</span><span class="p">))</span><span class="w"> </span><span class="n">kept</span><span class="w"> </span><span class="o">&lt;-</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="n">kept</span><span class="p">,</span><span class="w"> </span><span class="n">i</span><span class="p">)</span><span class="w">
+</span><span class="n">cat</span><span class="p">(</span><span class="n">sprintf</span><span class="p">(</span><span class="s2">"Mean distance: %.0f km. Records: %d before, %d after thinning\n"</span><span class="p">,</span><span class="w"> </span><span class="n">thinning</span><span class="p">,</span><span class="w"> </span><span class="n">nrow</span><span class="p">(</span><span class="n">data</span><span class="p">),</span><span class="w"> </span><span class="nf">length</span><span class="p">(</span><span class="n">kept</span><span class="p">)))</span><span class="w">
+</span><span class="n">write.csv</span><span class="p">(</span><span class="n">data</span><span class="p">[</span><span class="n">kept</span><span class="p">,</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="s2">"x"</span><span class="p">,</span><span class="w"> </span><span class="s2">"y"</span><span class="p">)],</span><span class="w"> </span><span class="s2">"thinned_records.csv"</span><span class="p">,</span><span class="w"> </span><span class="n">row.names</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">FALSE</span><span class="p">)</span><span class="w">
 
-<div style="padding: 20px" class="border-radius-05 bg-gray font-family-secondary font-small text-dark">
-
-Get the R code: Reducing spatial autocorrelation<br />
-<a target="_blank" href="https://github.com/jorgeassis/spatialAutocorrelation">https://github.com/jorgeassis/spatialAutocorrelation</a>
+</span><span class="c1"># 6. Correlogram</span><span class="w">
+</span><span class="n">ggplot</span><span class="p">(</span><span class="n">correlogram</span><span class="p">,</span><span class="w"> </span><span class="n">aes</span><span class="p">(</span><span class="n">distance</span><span class="p">,</span><span class="w"> </span><span class="n">correlation</span><span class="p">))</span><span class="w"> </span><span class="o">+</span><span class="w">
+  </span><span class="n">geom_hline</span><span class="p">(</span><span class="n">yintercept</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">0</span><span class="p">,</span><span class="w"> </span><span class="n">colour</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"grey60"</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">geom_line</span><span class="p">(</span><span class="n">colour</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"#6d40c6"</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w">
+  </span><span class="n">geom_point</span><span class="p">(</span><span class="n">aes</span><span class="p">(</span><span class="n">shape</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="n">correlated</span><span class="p">),</span><span class="w"> </span><span class="n">colour</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"#6d40c6"</span><span class="p">,</span><span class="w"> </span><span class="n">fill</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"white"</span><span class="p">,</span><span class="w"> </span><span class="n">size</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">2</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w">
+  </span><span class="n">scale_shape_manual</span><span class="p">(</span><span class="n">values</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="m">21</span><span class="p">,</span><span class="w"> </span><span class="m">16</span><span class="p">),</span><span class="w"> </span><span class="n">labels</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nf">c</span><span class="p">(</span><span class="s2">"Independent"</span><span class="p">,</span><span class="w"> </span><span class="s2">"Autocorrelated"</span><span class="p">),</span><span class="w"> </span><span class="n">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="kc">NULL</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w">
+  </span><span class="n">facet_wrap</span><span class="p">(</span><span class="o">~</span><span class="n">variable</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">labs</span><span class="p">(</span><span class="n">x</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Distance between records (km)"</span><span class="p">,</span><span class="w"> </span><span class="n">y</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"Correlation"</span><span class="p">)</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="n">theme_minimal</span><span class="p">()</span><span class="w">
+</span><span class="n">ggsave</span><span class="p">(</span><span class="s2">"figure.png"</span><span class="p">,</span><span class="w"> </span><span class="n">width</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">8</span><span class="p">,</span><span class="w"> </span><span class="n">height</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">5</span><span class="p">,</span><span class="w"> </span><span class="n">dpi</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">200</span><span class="p">,</span><span class="w"> </span><span class="n">bg</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"white"</span><span class="p">)</span></code></pre></figure>
 
 </div>
+<div class="code-panel" role="tabpanel" id="code-py" aria-labelledby="tab-py" data-lang="py">
+<p class="code-install"><b>Install once:</b> <code>pip install matplotlib numpy pandas requests xarray pyobis scipy scikit-learn netcdf4</code></p>
 
-<p><img src="/assets/images/posts/C1_1.png" alt="image" /></p>
+<figure class="highlight"><pre><code class="language-python" data-lang="python"><span class="c1"># Reduce spatial autocorrelation in species records
+</span><span class="kn">import</span> <span class="n">os</span>
+<span class="kn">import</span> <span class="n">matplotlib.pyplot</span> <span class="k">as</span> <span class="n">plt</span>
+<span class="kn">import</span> <span class="n">numpy</span> <span class="k">as</span> <span class="n">np</span>
+<span class="kn">import</span> <span class="n">pandas</span> <span class="k">as</span> <span class="n">pd</span>
+<span class="kn">import</span> <span class="n">requests</span>
+<span class="kn">import</span> <span class="n">xarray</span> <span class="k">as</span> <span class="n">xr</span>
+<span class="kn">from</span> <span class="n">pyobis</span> <span class="kn">import</span> <span class="n">occurrences</span> <span class="k">as</span> <span class="n">obis</span>
+<span class="kn">from</span> <span class="n">scipy.stats</span> <span class="kn">import</span> <span class="n">pearsonr</span>
+<span class="kn">from</span> <span class="n">sklearn.metrics.pairwise</span> <span class="kn">import</span> <span class="n">haversine_distances</span>
 
-<ol>
-  <li>
-    <p>A correlogram is produced to assess the correlation of each variable predictor within a range of geographic distances.</p>
-  </li>
-  <li>
-    <p>For each distance class, a linear model tests the effect of correlation with geographic distance. This finds the minimum non-significant autocorrelated distance.</p>
-  </li>
-  <li>
-    <p>The average of the minimum non-significant distances found per variable is used to prune the occurrence records, by leaving only one record within such distance.</p>
-  </li>
-</ol>
+<span class="c1"># 1. Records of the golden kelp in the northeast Atlantic (OBIS)
+</span><span class="n">records</span> <span class="o">=</span> <span class="n">obis</span><span class="p">.</span><span class="nf">search</span><span class="p">(</span><span class="n">scientificname</span><span class="o">=</span><span class="sh">"</span><span class="s">Laminaria ochroleuca</span><span class="sh">"</span><span class="p">,</span>
+                      <span class="n">geometry</span><span class="o">=</span><span class="sh">"</span><span class="s">POLYGON((-20 25, 5 25, 5 62, -20 62, -20 25))</span><span class="sh">"</span><span class="p">).</span><span class="nf">execute</span><span class="p">()</span>
 
-<p><img src="/assets/images/posts/C1_2.png" alt="image" /></p>
+<span class="c1"># 2. Environment from Bio-ORACLE, and one record per cell with data
+</span><span class="k">def</span> <span class="nf">get_layer</span><span class="p">(</span><span class="n">dataset</span><span class="p">,</span> <span class="n">variable</span><span class="p">):</span>
+    <span class="nb">file</span> <span class="o">=</span> <span class="sa">f</span><span class="sh">"</span><span class="si">{</span><span class="n">variable</span><span class="si">}</span><span class="s">.nc</span><span class="sh">"</span>
+    <span class="n">url</span> <span class="o">=</span> <span class="p">(</span><span class="sa">f</span><span class="sh">"</span><span class="s">https://erddap.bio-oracle.org/erddap/griddap/</span><span class="si">{</span><span class="n">dataset</span><span class="si">}</span><span class="s">.nc?</span><span class="si">{</span><span class="n">variable</span><span class="si">}</span><span class="sh">"</span>
+           <span class="sh">"</span><span class="s">%5B(2010-01-01T00:00:00Z)%5D%5B(25.025):(61.975)%5D%5B(-19.975):(4.975)%5D</span><span class="sh">"</span><span class="p">)</span>
+    <span class="k">if</span> <span class="ow">not</span> <span class="n">os</span><span class="p">.</span><span class="n">path</span><span class="p">.</span><span class="nf">exists</span><span class="p">(</span><span class="nb">file</span><span class="p">):</span>
+        <span class="nf">open</span><span class="p">(</span><span class="nb">file</span><span class="p">,</span> <span class="sh">"</span><span class="s">wb</span><span class="sh">"</span><span class="p">).</span><span class="nf">write</span><span class="p">(</span><span class="n">requests</span><span class="p">.</span><span class="nf">get</span><span class="p">(</span><span class="n">url</span><span class="p">,</span> <span class="n">timeout</span><span class="o">=</span><span class="mi">300</span><span class="p">).</span><span class="n">content</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">xr</span><span class="p">.</span><span class="nf">open_dataset</span><span class="p">(</span><span class="nb">file</span><span class="p">)[</span><span class="n">variable</span><span class="p">].</span><span class="nf">squeeze</span><span class="p">(</span><span class="n">drop</span><span class="o">=</span><span class="bp">True</span><span class="p">)</span>
 
+<span class="n">layers</span> <span class="o">=</span> <span class="n">xr</span><span class="p">.</span><span class="nc">Dataset</span><span class="p">({</span><span class="sh">"</span><span class="s">Temperature</span><span class="sh">"</span><span class="p">:</span> <span class="nf">get_layer</span><span class="p">(</span><span class="sh">"</span><span class="s">thetao_baseline_2000_2019_depthsurf</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">thetao_ltmax</span><span class="sh">"</span><span class="p">),</span>
+                     <span class="sh">"</span><span class="s">Salinity</span><span class="sh">"</span><span class="p">:</span> <span class="nf">get_layer</span><span class="p">(</span><span class="sh">"</span><span class="s">so_baseline_2000_2019_depthsurf</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">so_mean</span><span class="sh">"</span><span class="p">),</span>
+                     <span class="sh">"</span><span class="s">Nitrate</span><span class="sh">"</span><span class="p">:</span> <span class="nf">get_layer</span><span class="p">(</span><span class="sh">"</span><span class="s">no3_baseline_2000_2018_depthsurf</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">no3_mean</span><span class="sh">"</span><span class="p">),</span>
+                     <span class="sh">"</span><span class="s">Chlorophyll</span><span class="sh">"</span><span class="p">:</span> <span class="nf">get_layer</span><span class="p">(</span><span class="sh">"</span><span class="s">chl_baseline_2000_2018_depthsurf</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">chl_mean</span><span class="sh">"</span><span class="p">)})</span>
+<span class="n">data</span> <span class="o">=</span> <span class="n">layers</span><span class="p">.</span><span class="nf">sel</span><span class="p">(</span><span class="n">longitude</span><span class="o">=</span><span class="n">xr</span><span class="p">.</span><span class="nc">DataArray</span><span class="p">(</span><span class="n">records</span><span class="p">.</span><span class="n">decimalLongitude</span><span class="p">,</span> <span class="n">dims</span><span class="o">=</span><span class="sh">"</span><span class="s">record</span><span class="sh">"</span><span class="p">),</span>
+                  <span class="n">latitude</span><span class="o">=</span><span class="n">xr</span><span class="p">.</span><span class="nc">DataArray</span><span class="p">(</span><span class="n">records</span><span class="p">.</span><span class="n">decimalLatitude</span><span class="p">,</span> <span class="n">dims</span><span class="o">=</span><span class="sh">"</span><span class="s">record</span><span class="sh">"</span><span class="p">),</span> <span class="n">method</span><span class="o">=</span><span class="sh">"</span><span class="s">nearest</span><span class="sh">"</span><span class="p">).</span><span class="nf">to_dataframe</span><span class="p">()</span>
+<span class="n">data</span> <span class="o">=</span> <span class="n">data</span><span class="p">.</span><span class="nf">dropna</span><span class="p">().</span><span class="nf">drop_duplicates</span><span class="p">([</span><span class="sh">"</span><span class="s">longitude</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">latitude</span><span class="sh">"</span><span class="p">]).</span><span class="nf">sort_values</span><span class="p">([</span><span class="sh">"</span><span class="s">latitude</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">longitude</span><span class="sh">"</span><span class="p">])</span>
 
-        </div>
-      </div>
+<span class="c1"># 3. Distance between every pair of records, in km
+</span><span class="n">km</span> <span class="o">=</span> <span class="nf">haversine_distances</span><span class="p">(</span><span class="n">np</span><span class="p">.</span><span class="nf">radians</span><span class="p">(</span><span class="n">data</span><span class="p">[[</span><span class="sh">"</span><span class="s">latitude</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">longitude</span><span class="sh">"</span><span class="p">]].</span><span class="nf">astype</span><span class="p">(</span><span class="nb">float</span><span class="p">)))</span> <span class="o">*</span> <span class="mi">6371</span>
+<span class="n">pairs</span> <span class="o">=</span> <span class="n">np</span><span class="p">.</span><span class="nf">triu_indices</span><span class="p">(</span><span class="nf">len</span><span class="p">(</span><span class="n">data</span><span class="p">),</span> <span class="mi">1</span><span class="p">)</span>
 
-      <script>
-        // Animate the article text, headings and figures as they scroll into view (same effect as the rest of the site)
-        (function () {
-          var items = document.querySelectorAll('.post-content > *');
-          for (var i = 0; i < items.length; i++) {
-            var el = items[i], tag = el.tagName;
-            if (tag === 'SCRIPT' || tag === 'STYLE' || el.hasAttribute('data-sal')) continue;
-            el.setAttribute('data-sal', tag === 'IMG' || tag === 'FIGURE' ? 'zoom-in' : 'slide-up');
-            el.setAttribute('data-sal-duration', '600');
-          }
-        })();
-      </script>
+<span class="c1"># 4. Up to which distance do close records also have a similar environment?
+#    In each distance class, test if the environmental difference still grows with distance
+</span><span class="n">width</span> <span class="o">=</span> <span class="mi">50</span>
+<span class="n">classes</span> <span class="o">=</span> <span class="n">np</span><span class="p">.</span><span class="nf">arange</span><span class="p">(</span><span class="n">width</span><span class="p">,</span> <span class="mi">1001</span><span class="p">,</span> <span class="n">width</span><span class="p">)</span>
+<span class="n">rows</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">for</span> <span class="n">variable</span> <span class="ow">in</span> <span class="n">layers</span><span class="p">:</span>
+    <span class="n">value</span> <span class="o">=</span> <span class="n">data</span><span class="p">[</span><span class="n">variable</span><span class="p">].</span><span class="nf">to_numpy</span><span class="p">()</span>
+    <span class="n">difference</span> <span class="o">=</span> <span class="n">np</span><span class="p">.</span><span class="nf">abs</span><span class="p">(</span><span class="n">value</span><span class="p">[</span><span class="n">pairs</span><span class="p">[</span><span class="mi">0</span><span class="p">]]</span> <span class="o">-</span> <span class="n">value</span><span class="p">[</span><span class="n">pairs</span><span class="p">[</span><span class="mi">1</span><span class="p">]])</span>
+    <span class="k">for</span> <span class="n">top</span> <span class="ow">in</span> <span class="n">classes</span><span class="p">:</span>
+        <span class="n">near</span> <span class="o">=</span> <span class="p">(</span><span class="n">km</span><span class="p">[</span><span class="n">pairs</span><span class="p">]</span> <span class="o">&gt;</span> <span class="n">top</span> <span class="o">-</span> <span class="n">width</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">km</span><span class="p">[</span><span class="n">pairs</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="n">top</span><span class="p">)</span>
+        <span class="n">correlation</span><span class="p">,</span> <span class="n">p</span> <span class="o">=</span> <span class="nf">pearsonr</span><span class="p">(</span><span class="n">km</span><span class="p">[</span><span class="n">pairs</span><span class="p">][</span><span class="n">near</span><span class="p">],</span> <span class="n">difference</span><span class="p">[</span><span class="n">near</span><span class="p">])</span>
+        <span class="n">rows</span><span class="p">.</span><span class="nf">append</span><span class="p">([</span><span class="n">variable</span><span class="p">,</span> <span class="n">top</span><span class="p">,</span> <span class="n">correlation</span><span class="p">,</span> <span class="n">p</span> <span class="o">&lt;</span> <span class="mf">0.05</span><span class="p">])</span>
+<span class="n">correlogram</span> <span class="o">=</span> <span class="n">pd</span><span class="p">.</span><span class="nc">DataFrame</span><span class="p">(</span><span class="n">rows</span><span class="p">,</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="sh">"</span><span class="s">variable</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">distance</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">correlation</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">correlated</span><span class="sh">"</span><span class="p">])</span>
+<span class="n">independent</span> <span class="o">=</span> <span class="p">{</span><span class="n">variable</span><span class="p">:</span> <span class="n">test</span><span class="p">.</span><span class="n">distance</span><span class="p">[</span><span class="o">~</span><span class="n">test</span><span class="p">.</span><span class="n">correlated</span><span class="p">].</span><span class="nf">min</span><span class="p">()</span> <span class="k">if</span> <span class="ow">not</span> <span class="n">test</span><span class="p">.</span><span class="n">correlated</span><span class="p">.</span><span class="nf">all</span><span class="p">()</span> <span class="k">else</span> <span class="n">classes</span><span class="p">.</span><span class="nf">max</span><span class="p">()</span>
+               <span class="k">for</span> <span class="n">variable</span><span class="p">,</span> <span class="n">test</span> <span class="ow">in</span> <span class="n">correlogram</span><span class="p">.</span><span class="nf">groupby</span><span class="p">(</span><span class="sh">"</span><span class="s">variable</span><span class="sh">"</span><span class="p">)}</span>
+<span class="nf">print</span><span class="p">({</span><span class="n">variable</span><span class="p">:</span> <span class="nf">int</span><span class="p">(</span><span class="n">distance</span><span class="p">)</span> <span class="k">for</span> <span class="n">variable</span><span class="p">,</span> <span class="n">distance</span> <span class="ow">in</span> <span class="n">independent</span><span class="p">.</span><span class="nf">items</span><span class="p">()})</span>
+<span class="n">thinning</span> <span class="o">=</span> <span class="n">np</span><span class="p">.</span><span class="nf">mean</span><span class="p">(</span><span class="nf">list</span><span class="p">(</span><span class="n">independent</span><span class="p">.</span><span class="nf">values</span><span class="p">()))</span>
 
-      
-      
-      <div class="row" style="margin-top: 35px">
-          <div style="padding: 30px; padding-bottom: 15px;" class="col-12 col-lg-10 offset-lg-1 border-radius-10 bg-light-purple" data-sal="slide-up" data-sal-duration="700">
-            
-              <h3>Main reference</h3>
-              <p>Assis, J., Coelho, N. C., Lamy, T., Valero, M., Alberto, F., & Serrão, E. A. (2016). Deep reefs are climatic refugia for genetic diversity of marine forests. Journal of Biogeography, (43), 833–844.</p>
+<span class="c1"># 5. Keep records that are at least that distance apart
+</span><span class="n">kept</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nf">range</span><span class="p">(</span><span class="nf">len</span><span class="p">(</span><span class="n">data</span><span class="p">)):</span>
+    <span class="nf">if </span><span class="p">(</span><span class="n">km</span><span class="p">[</span><span class="n">i</span><span class="p">,</span> <span class="n">kept</span><span class="p">]</span> <span class="o">&gt;=</span> <span class="n">thinning</span><span class="p">).</span><span class="nf">all</span><span class="p">():</span>
+        <span class="n">kept</span><span class="p">.</span><span class="nf">append</span><span class="p">(</span><span class="n">i</span><span class="p">)</span>
+<span class="nf">print</span><span class="p">(</span><span class="sa">f</span><span class="sh">"</span><span class="s">Mean distance: </span><span class="si">{</span><span class="n">thinning</span><span class="si">:</span><span class="p">.</span><span class="mi">0</span><span class="n">f</span><span class="si">}</span><span class="s"> km. Records: </span><span class="si">{</span><span class="nf">len</span><span class="p">(</span><span class="n">data</span><span class="p">)</span><span class="si">}</span><span class="s"> before, </span><span class="si">{</span><span class="nf">len</span><span class="p">(</span><span class="n">kept</span><span class="p">)</span><span class="si">}</span><span class="s"> after thinning</span><span class="sh">"</span><span class="p">)</span>
+<span class="n">data</span><span class="p">.</span><span class="n">iloc</span><span class="p">[</span><span class="n">kept</span><span class="p">][[</span><span class="sh">"</span><span class="s">longitude</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">latitude</span><span class="sh">"</span><span class="p">]].</span><span class="nf">to_csv</span><span class="p">(</span><span class="sh">"</span><span class="s">thinned_records.csv</span><span class="sh">"</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="bp">False</span><span class="p">)</span>
 
-            
-
-            
-
-          </div>
-      </div>
-
-      
-
-
-    
-    
-
-    
+<span class="c1"># 6. Correlogram
+</span><span class="n">fig</span><span class="p">,</span> <span class="n">axes</span> <span class="o">=</span> <span class="n">plt</span><span class="p">.</span><span class="nf">subplots</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">8</span><span class="p">,</span> <span class="mi">5</span><span class="p">),</span> <span class="n">sharex</span><span class="o">=</span><span class="bp">True</span><span class="p">,</span> <span class="n">sharey</span><span class="o">=</span><span class="bp">True</span><span class="p">,</span> <span class="n">layout</span><span class="o">=</span><span class="sh">"</span><span class="s">constrained</span><span class="sh">"</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">ax</span><span class="p">,</span> <span class="p">(</span><span class="n">variable</span><span class="p">,</span> <span class="n">test</span><span class="p">)</span> <span class="ow">in</span> <span class="nf">zip</span><span class="p">(</span><span class="n">axes</span><span class="p">.</span><span class="n">flat</span><span class="p">,</span> <span class="n">correlogram</span><span class="p">.</span><span class="nf">groupby</span><span class="p">(</span><span class="sh">"</span><span class="s">variable</span><span class="sh">"</span><span class="p">)):</span>
+    <span class="n">ax</span><span class="p">.</span><span class="nf">axhline</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="sh">"</span><span class="s">grey</span><span class="sh">"</span><span class="p">,</span> <span class="n">linewidth</span><span class="o">=</span><span class="mf">0.8</span><span class="p">)</span>
+    <span class="n">ax</span><span class="p">.</span><span class="nf">plot</span><span class="p">(</span><span class="n">test</span><span class="p">.</span><span class="n">distance</span><span class="p">,</span> <span class="n">test</span><span class="p">.</span><span class="n">correlation</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="sh">"</span><span class="s">#6d40c6</span><span class="sh">"</span><span class="p">)</span>
+    <span class="n">ax</span><span class="p">.</span><span class="nf">scatter</span><span class="p">(</span><span class="n">test</span><span class="p">.</span><span class="n">distance</span><span class="p">,</span> <span class="n">test</span><span class="p">.</span><span class="n">correlation</span><span class="p">,</span> <span class="n">s</span><span class="o">=</span><span class="mi">22</span><span class="p">,</span> <span class="n">zorder</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">edgecolor</span><span class="o">=</span><span class="sh">"</span><span class="s">#6d40c6</span><span class="sh">"</span><span class="p">,</span>
+               <span class="n">color</span><span class="o">=</span><span class="n">np</span><span class="p">.</span><span class="nf">where</span><span class="p">(</span><span class="n">test</span><span class="p">.</span><span class="n">correlated</span><span class="p">,</span> <span class="sh">"</span><span class="s">#6d40c6</span><span class="sh">"</span><span class="p">,</span> <span class="sh">"</span><span class="s">white</span><span class="sh">"</span><span class="p">))</span>
+    <span class="n">ax</span><span class="p">.</span><span class="nf">set_title</span><span class="p">(</span><span class="n">variable</span><span class="p">,</span> <span class="n">loc</span><span class="o">=</span><span class="sh">"</span><span class="s">left</span><span class="sh">"</span><span class="p">)</span>
+<span class="n">fig</span><span class="p">.</span><span class="nf">supxlabel</span><span class="p">(</span><span class="sh">"</span><span class="s">Distance between records (km). White points: independent</span><span class="sh">"</span><span class="p">)</span>
+<span class="n">fig</span><span class="p">.</span><span class="nf">supylabel</span><span class="p">(</span><span class="sh">"</span><span class="s">Correlation</span><span class="sh">"</span><span class="p">)</span>
+<span class="n">fig</span><span class="p">.</span><span class="nf">savefig</span><span class="p">(</span><span class="sh">"</span><span class="s">figure.png</span><span class="sh">"</span><span class="p">,</span> <span class="n">dpi</span><span class="o">=</span><span class="mi">200</span><span class="p">)</span></code></pre></figure>
 
 </div>
+</div>
+
+<h2 class="post-h">The result</h2>
+<p>For the golden kelp, records become independent between 100 and 400 km, depending on the variable, and 134 cells are reduced to 21. The average is 188 km in R and 175 km in Python: the test for salinity is very close to the limit, and small differences in how distance is computed tip it. Both keep 21 records.</p>
+
+<figure class="code-figure"><img loading="lazy" decoding="async" src="/assets/images/code/reducing-spatial-autocorrelation.webp" alt="Four correlograms where correlation falls quickly with distance" width="1600" height="1000" /><figcaption>Correlation between distance and environmental difference. White points are not significant.</figcaption></figure>
+
+<h2 class="post-h">Make it yours</h2>
+<ul class="arrow-list">
+<li>Change <code>width</code>. Classes that are too narrow have few pairs and noisy results.</li>
+<li>Thinning is strict and discards data. An alternative is to keep all the records and test the model in separate regions, as in <a href="/species-distribution-model-machine-learning/">this example</a>.</li>
+</ul>
 
 
+			</div>
+		</div>
+		<div class="row margin-top-40">
+			<div class="col-12 col-lg-10 offset-lg-1" data-sal="slide-up" data-sal-duration="700">
+				<div class="reference-box border-radius-10 bg-light-purple">
+					<h2 class="section-title">Main reference</h2>
+					<p>Assis, J., Coelho, N. C., Lamy, T., Valero, M., Alberto, F., & Serrão, E. A. (2016). Deep reefs are climatic refugia for genetic diversity of marine forests. Journal of Biogeography, (43), 833–844.</p>
+					<div class="button-row">
+						<a class="button button-xs button-font-2 button-purple button-radius" target="_blank" rel="noopener" href="https://doi.org/10.1111/jbi.12677">Access publication</a>
+						<button type="button" class="button button-xs button-font-2 button-yellow button-radius" data-copy="Assis, J., Coelho, N. C., Lamy, T., Valero, M., Alberto, F., &amp; Serrão, E. A. (2016). Deep reefs are climatic refugia for genetic diversity of marine forests. Journal of Biogeography, (43), 833–844. https://doi.org/10.1111/jbi.12677" aria-live="polite">Copy citation</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<script>
+		// Animate the article text, headings and figures as they scroll into view (same effect as the rest of the site)
+		(function () {
+			var items = document.querySelectorAll('.post-content > *');
+			for (var i = 0; i < items.length; i++) {
+				var el = items[i], tag = el.tagName;
+				if (tag === 'SCRIPT' || tag === 'STYLE' || el.hasAttribute('data-sal')) continue;
+				el.setAttribute('data-sal', 'slide-up');
+				el.setAttribute('data-sal-duration', '600');
+			}
+		})();
+	</script>
+
+	<div class="container"><hr class="site-divider"></div>
+
+
+	<div class="container">
+		<div data-sal="slide-up" data-sal-duration="700">
+			<h2 class="section-title">More open code</h2>
+			<p class="font-family-primary margin-top-10">Other scripts and tools shared by our team.</p>
+		</div>
+		<div class="row margin-top-30">
+			<div class="col-12 col-sm-6 col-md-4 post-card" data-sal="slide-up" data-sal-duration="600" data-sal-delay="0">
+	<a href="/clean-species-records/" tabindex="-1" aria-hidden="true">
+		<img class="post-card-img box-shadow border-radius-05" src="/assets/images/cards/kristin-hoel-GvFpLsrKkn0-unsplash.jpg.webp" alt="" width="800" height="540" loading="lazy" decoding="async">
+	</a>
+	<h3 class="post-card-title"><a href="/clean-species-records/">Clean species records from OBIS and GBIF</a></h3>
+	<p class="post-card-text">Download, check and thin the records of a species from the two main open databases, ready for modelling.</p>
+</div>
+
+			<div class="col-12 col-sm-6 col-md-4 post-card" data-sal="slide-up" data-sal-duration="600" data-sal-delay="90">
+	<a href="/species-distribution-model-machine-learning/" tabindex="-1" aria-hidden="true">
+		<img class="post-card-img box-shadow border-radius-05" src="/assets/images/cards/garibaldiia-ryba-vodorosli-okean.jpg.webp" alt="" width="800" height="540" loading="lazy" decoding="async">
+	</a>
+	<h3 class="post-card-title"><a href="/species-distribution-model-machine-learning/">Species distribution model with machine learning</a></h3>
+	<p class="post-card-text">Predict where a species can live with boosted trees, realistic responses and an honest test of accuracy.</p>
+</div>
+
+			<div class="col-12 col-sm-6 col-md-4 post-card" data-sal="slide-up" data-sal-duration="600" data-sal-delay="180">
+	<a href="/project-species-future-climate/" tabindex="-1" aria-hidden="true">
+		<img class="post-card-img box-shadow border-radius-05" src="/assets/images/cards/C6.webp.webp" alt="" width="800" height="540" loading="lazy" decoding="async">
+	</a>
+	<h3 class="post-card-title"><a href="/project-species-future-climate/">Project a species into future climates</a></h3>
+	<p class="post-card-text">Map where a species may be lost, gained or kept by 2100 under two climate scenarios, and find its refugia.</p>
+</div>
+
+		</div>
+		<div class="button-row"><a class="button button-sm button-font-2 button-yellow button-radius" href="/code/">Explore all code</a></div>
+	</div>
+
+</article>
+<script src="/assets/js/code.js?v=1797969276" defer></script>
+
+</main>
+
+	<!-- Footer -->
+	<footer class="site-footer">
+		<div class="container">
+			<hr class="site-divider">
+			<div class="site-footer-grid">
+				<div class="site-footer-brand">
+					<h2>biodiversityDS<span class="brand-dot">.</span></h2>
+					<p>Centre of Marine Sciences<br>Faro, Portugal</p>
+				</div>
+				<nav aria-labelledby="ft-team">
+					<h2 id="ft-team">Team</h2>
+					<ul>
+						<li><a href="/about/">About</a></li>
+						<li><a href="/services/">Services</a></li>
+						<li><a href="/our-team/">Who we are</a></li>
+						<li><a href="/our-team/#opportunities">Opportunities</a></li>
+					</ul>
+				</nav>
+				<nav aria-labelledby="ft-outreach">
+					<h2 id="ft-outreach">Outreach</h2>
+					<ul>
+						<li><a href="/publications/">Publications</a></li>
+						<li><a href="/podcast/">Podcast</a></li>
+						<li><a href="/code/">R and Python code</a></li>
+						<li><a href="/llm-research/">LLMs for research</a></li>
+						<li><a href="/bio-oracle-climate-layers-ecological-distribution-modelling/">Climate data</a></li>
+						<li><a href="/biodiversity-data/">Biodiversity data</a></li>
+					</ul>
+				</nav>
+				<nav aria-labelledby="ft-connect">
+					<h2 id="ft-connect">Connect with us</h2>
+					<ul>
+						<li><a href="/contact/">Send a message</a></li>
+						<li><a href="https://bsky.app/profile/biodiversityds.bsky.social" target="_blank" rel="noopener">Follow on Bluesky</a></li>
+						<li><a href="https://x.com/jorgemfassis" target="_blank" rel="noopener">Follow on X</a></li>
+					</ul>
+				</nav>
+			</div>
+			<p class="site-footer-legal">&copy; 2026 Biodiversity Data Science</p>
+		</div>
+	</footer>
+
+</div><!-- end .wrapper -->
+
+<div class="scrolltotop">
+	<a class="button-circle button-circle-md button-circle-dark" href="#top" aria-label="Back to top"><i class="fa fa-angle-up" aria-hidden="true"></i></a>
+</div>
+
+<script src="/assets/js/site.js?v=1797969276"></script>
 
 	<!-- Google Analytics -->
 	<!-- Global site tag (gtag.js) - Google Analytics -->
@@ -365,78 +547,6 @@ Get the R code: Reducing spatial autocorrelation<br />
 	</script>
 	<!-- End Google Analytics -->
 
-
-	<!-- Footer -->
-	<div class="section" style="margin-top: -60px">
-
-		<div class="container">
-			<div class="row">
-				<div class="col-12 col-lg-12 col-xl-12 text-center">
-
-					<hr>
-					
-				</div>
-			</div>
-
-			<div class="row margin-top-40">
-				<div class="col-3">
-
-					<h5>biodiversityDS<span style="color: #A22A2A">.</span></h5>
-					Centre of Marine Sciences<br>
-					Faro, Portugal
-				</div>
-				<div class="col-3">
-
-					<h5>Team</h5>
-					<a href="/about">About</a><br>
-					<a href="/services/">Services</a><br>
-					<a href="/our-team">Who we are</a><br>
-					<a href="/our-team#opportunities">Opportunities</a><br>
-					</p>
-
-				</div>
-				<div class="col-3">
-
-					<p>
-					<h5>Outreach</h5>
-					<a href="/publications">Publications</a><br>
-					<a href="/podcast">Podcast</a><br>
-					<a href="/code">R and Python code</a><br>
-					<a href="/bio-oracle-climate-layers-ecological-distribution-modelling/">Climate data</a><br>
-					<a href="/biodiversity-data">Biodiversity data</a><br>
-					</p>
-					
-				</div>				
-				<div class="col-3">
-
-					<h5>Connect with us</h5>			
-					<a href="/contact">Send an email</a><br>
-					<a href="https://bsky.app/profile/biodiversityds.bsky.social" target="_blank">Follow on Bluesky</a><br>
-					<a href="https://x.com/jorgemfassis" target="_blank">Follow on X</a>
-
-					
-
-					</p>
-
-				</div>
-
-			</div>
-		</div>
-
-	</div>
-
-<!-- end wrapper of header -->
-
-<div class="scrolltotop">
-  <a class="button-circle button-circle-md button-circle-dark" href="#">
-    <i class="fa fa-angle-up"></i>
-  </a>
-</div>
-
-<!-- JAVASCRIPTS -->
-<script src="/assets/plugins/jquery.min.js"></script>
-<script src="/assets/plugins/plugins.js"></script>
-<script src="/assets/js/functions.js"></script>
 </body>
 </html>
 

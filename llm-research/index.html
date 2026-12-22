@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+		<meta name="google-site-verification" content="bk_G_7OoYI8N9v856DPvFsz4-FtC0ahvjuZJXRyYHnU" />
+
+		<!-- SEO -->
+		<title>LLMs for research: habits and prompts | Biodiversity Data Science</title>
+		<meta name="description" content="Good habits and ready-to-use prompts to work with large language models in research: literature, proposals, papers and reviews.">
+		<link rel="canonical" href="https://www.biodiversitydatascience.com/llm-research/">
+		<meta property="og:site_name" content="Biodiversity Data Science" />
+		<meta property="og:title" content="LLMs for research: habits and prompts" />
+		<meta property="og:description" content="Good habits and ready-to-use prompts to work with large language models in research: literature, proposals, papers and reviews." />
+		<meta property="og:url" content="https://www.biodiversitydatascience.com/llm-research/" />
+		<meta property="og:type" content="website" />
+		<meta property="og:image" content="https://www.biodiversitydatascience.com/assets/images/posts/20.jpg" />
+		<meta property="og:locale" content="en_US" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:site" content="@jorgemfassis" />
+		<meta name="twitter:title" content="LLMs for research: habits and prompts" />
+		<meta name="twitter:description" content="Good habits and ready-to-use prompts to work with large language models in research: literature, proposals, papers and reviews." />
+		<meta name="twitter:image" content="https://www.biodiversitydatascience.com/assets/images/posts/20.jpg" />
+		<meta name="keywords" content="Biodiversity Data Science, Conservation Data Analysis, UN 2030 Sustainable Development, Marine Biodiversity Conservation, Environmental Data Science">
+		<meta name="author" content="Jorge Assis">
+		<meta name="generator" content="Jekyll v4.3.3" />
+		<link rel="alternate" type="application/rss+xml" title="Biodiversity Data Science" href="https://www.biodiversitydatascience.com/feed.xml">
+		
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.biodiversitydatascience.com/" },
+    { "@type": "ListItem", "position": 2, "name": "LLMs for research", "item": "https://www.biodiversitydatascience.com/llm-research/" }
+  ]
+}
+</script>
+		<!-- End SEO -->
+
+		<!-- Favicon -->
+    	<link href="/assets/images/bears.png" rel="shortcut icon">
+
+		<!-- Fonts -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+
+		<!-- CSS -->
+		<link href="/assets/plugins/bootstrap/bootstrap.min.css" rel="stylesheet">
+		<link href="/assets/plugins/sal/sal.min.css" rel="stylesheet">
+		<link href="/assets/css/main.css" rel="stylesheet">
+		<link href="/assets/css/site.css?v=1797969276" rel="stylesheet">
+
+		<link href="/assets/css/design.css?v=1797969276" rel="stylesheet">
+
+		<!-- Icons (loaded without holding up the page) -->
+		<link href="/assets/plugins/font-awesome/css/all.css" rel="stylesheet" media="print" onload="this.media='all'">
+		<noscript>
+			<link href="/assets/plugins/font-awesome/css/all.css" rel="stylesheet">
+			<style>[data-sal] { opacity: 1 !important; transform: none !important; }</style>
+		</noscript>
+
+<!-- Hover effect shared across the site: linked images grow slightly (about 7.5 px), buttons a little less (about 4.2 px), and both gain a soft shadow -->
+<style>
+	.button,
+	a:not([href="#"]) > img,
+	a:not([href="#"]) > .bg-image,
+	a > .tag-tile {
+		position: relative;
+		transition: transform 0.11s ease-out, box-shadow 0.11s ease-out, background-color 0.14s ease-out, color 0.14s ease-out;
+	}
+
+	/* Linked images and tiles */
+	a:not([href="#"]):hover > img,
+	a:not([href="#"]):focus-visible > img,
+	a:not([href="#"]):hover > .bg-image,
+	a:not([href="#"]):focus-visible > .bg-image,
+	a:hover > .tag-tile,
+	a:focus-visible > .tag-tile {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.03));
+		box-shadow: 0 18px 40px -8px rgba(24, 27, 30, 0.35);
+	}
+
+	/* Buttons (smaller shadow to suit their size) */
+	.button:hover,
+	.button:focus-visible,
+	a:hover > .button,
+	a:focus-visible > .button {
+		z-index: 2;
+		transform: scale(var(--lift-scale, 1.028));
+		box-shadow: 0 8px 18px -6px rgba(24, 27, 30, 0.35);
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.button, a > img, a > .bg-image, a > .tag-tile { transition: box-shadow 0.11s ease-out; }
+		.button:hover, .button:focus-visible, a:hover > .button, a:focus-visible > .button,
+		a:hover > img, a:focus-visible > img, a:hover > .bg-image, a:focus-visible > .bg-image,
+		a:hover > .tag-tile, a:focus-visible > .tag-tile { transform: none; }
+	}
+	/* Main menu items (except Data Science Academy): rounded box on hover, like the dropdown items */
+	@media (min-width: 992px) {
+		.header-menu .m-link.m-link-box { position: relative; z-index: 0; }
+		.header-menu .m-link.m-link-box::before {
+			content: "";
+			position: absolute;
+			left: -12px;
+			right: -12px;
+			top: 50%;
+			height: 36px;
+			transform: translateY(-50%);
+			background: #e8ecf1;
+			border-radius: 0.375em;
+			opacity: 0;
+			transition: opacity 0.14s ease-out;
+			z-index: -1;
+		}
+		.header-menu .m-link.m-link-box:hover::before,
+		.header-menu .m-link.m-link-box:focus-visible::before { opacity: 1; }
+	}
+</style>
+
+<script>
+	// Size the zoom of each element so it grows by a fixed amount in width, whatever its size
+	(function () {
+		var SEL = '.button, a:not([href="#"]) > img, a:not([href="#"]) > .bg-image, a > .tag-tile';
+		var GROW = 7.5;          // linked images and tiles
+		var GROW_BUTTON = 4.22;  // buttons
+		function prep(el) {
+			var w = el.offsetWidth;
+			var g = el.classList.contains('button') ? GROW_BUTTON : GROW;
+			if (w > 0) el.style.setProperty('--lift-scale', ((w + g) / w).toFixed(4));
+		}
+		function handle(e) {
+			var t = e.target;
+			if (!t || !t.closest) return;
+			var el = t.closest(SEL);
+			if (el) prep(el);
+			if (t.tagName === 'A') {
+				var kids = t.querySelectorAll(SEL);
+				for (var i = 0; i < kids.length; i++) prep(kids[i]);
+			}
+		}
+		document.addEventListener('mouseover', handle);
+		document.addEventListener('focusin', handle);
+	})();
+</script>
+
+</head>
+
+
+	<body id="top">
+		<a class="skip-link" href="#main">Skip to content</a>
+		<div class="wrapper">
+
+			<header class="header">
+				<div class="container">
+
+					<div class="logo">
+						<a class="logo-text" href="/">biodiversityDS<span class="brand-dot">.</span></a>
+					</div>
+
+					<nav class="header-menu-wrapper" id="site-menu" aria-label="Main">
+						<ul class="header-menu">
+							<li class="m-item"><a class="m-link m-link-box" href="/about/">About</a></li>
+							<li class="m-item"><a class="m-link m-link-box" href="/services/">Services</a></li>
+							<li class="m-item"><a class="m-link m-link-box" href="/projects/">Projects</a></li>
+							<li class="m-item"><a class="m-link m-link-box" href="/publications/">Publications</a></li>
+							<li class="m-item"><a class="m-link m-link-box" href="/podcast/">Podcast</a></li>
+							<li class="m-item">
+								<button type="button" class="m-link m-dropdown-toggle" aria-expanded="false" aria-controls="academy-menu">Data Science Academy</button>
+								<ul class="m-dropdown" id="academy-menu">
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/code/">R and Python code</a></li>
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/courses/">Data science courses</a></li>
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/llm-research/">LLMs for research</a></li>
+									<li class="m-dropdown-sep" role="separator"></li>
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/bio-oracle-climate-layers-ecological-distribution-modelling/">Climate data</a></li>
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/biodiversity-data/">Biodiversity data</a></li>
+									<li class="m-dropdown-item"><a class="m-dropdown-link" href="/global-estimates-ocean-current-connectivity/">Connectivity data</a></li>
+								</ul>
+							</li>
+						</ul>
+						<a class="button button-xs button-ink header-cta" href="/contact/">Contact</a>
+						<button type="button" class="close-button" aria-label="Close menu"><span></span></button>
+					</nav>
+
+					<button type="button" class="m-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu"><span></span></button>
+
+				</div>
+			</header>
+
+
+<main id="main" tabindex="-1">
+<div class="section">
+
+	<div class="container">
+		<div class="row margin-top-40">
+			<div class="col-12 page-intro">
+				<h1 class="page-title">LLMs for research</h1>
+				<p>Large language models can search, compare, criticise and rewrite. They can also be wrong with complete confidence. Here are prompts to start from, and the habits that keep the science yours.</p>
+				<div class="button-row">
+					<a class="button button-sm button-purple" href="#prompts">Go to the prompts</a>
+					<a class="button button-sm button-outline" href="/llm-research/prompts.md" download="research-prompts.md">Download all (.md)</a>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="container section-gap">
+		<h2 class="section-title">Six habits that matter more than the prompt</h2>
+		<div class="habits">
+			<div><h3>Give material, not instructions</h3><p>Attach the call, the data, the papers and an example you like. Real context improves the answer more than telling the model that it is an expert.</p></div>
+			<div><h3>Say who will read it, and why</h3><p>"For a manager who must decide on a closure" guides hundreds of small choices that no list of rules can cover.</p></div>
+			<div><h3>Leave a way out</h3><p>Allow "not found" and "I am not sure". A model that must always answer will fill the gaps by itself.</p></div>
+			<div><h3>Ask for the source beside the claim</h3><p>A quote and a page number can be checked in seconds. A confident paragraph cannot.</p></div>
+			<div><h3>Work in steps</h3><p>Agree on the plan, then on one section, then on the next. Correcting an outline is faster than correcting ten pages.</p></div>
+			<div><h3>Review in a new conversation</h3><p>The conversation that wrote the text will defend it. Open another, or use another model, to criticise.</p></div>
+		</div>
+	</div>
+
+	<div class="container section-gap" id="prompts">
+		<h2 class="section-title">The prompts</h2>
+		<p class="llm-lead">Open one, fill in the blanks and copy it. Text in square brackets that has no box is for you to paste in the conversation. What you write here stays in your browser.</p>
+		<section class="prompt-group">
+			<div class="prompt-group-head">
+				<h3>Find and read</h3>
+				<p>Let the model search and compare. You decide what is true.</p>
+			</div>
+			<div>
+				<details class="prompt" id="find-literature">
+					<summary><h4>Find peer-reviewed papers</h4></summary>
+					<div class="prompt-body">
+						<p><b>When.</b> At the start of a review, with a model that can search the web. Research or deep research modes work best.</p>
+						<div class="prompt-fields">
+							<div>
+								<label for="find-literature-1">Topic</label>
+								<input id="find-literature-1" type="text" data-field="topic" placeholder="effects of marine heatwaves on kelp forests" autocomplete="off">
+							</div>
+							<div>
+								<label for="find-literature-2">Period</label>
+								<input id="find-literature-2" type="text" data-field="period" placeholder="2020 to today" autocomplete="off">
+							</div>
+							<div>
+								<label for="find-literature-3">Number</label>
+								<input id="find-literature-3" type="text" data-field="number" placeholder="20" autocomplete="off">
+							</div>
+						</div>
+						<div class="prompt-box">
+							<button type="button" class="button button-xs button-yellow" data-prompt-copy aria-live="polite">Copy prompt</button>
+							<pre>I am reviewing the literature on [topic]. Find the peer-reviewed journal articles that matter most, published in this period: [period]. Aim for [number] articles.
+
+Search for them now. Do not cite from memory. Use several searches with different wording, including the terms that neighbouring fields use, and follow the references of the best reviews you find. Open the page of each article before you include it.
+
+Leave out preprints, theses, conference abstracts and reports. If you cannot confirm that an article was peer reviewed, leave it out.
+
+Return a table with these columns:
+- Reference, with its DOI link
+- Study system and method, in one sentence
+- Main finding, in one sentence, with its numbers
+- What you read: full text, or abstract only
+
+A short list of confirmed articles is more useful to me than a full list with doubtful ones, so return fewer if that is what you find, and write &quot;not found&quot; for any detail you could not confirm.
+
+After the table, tell me in a few lines which searches you used, where the studies disagree, and what this search may have missed.</pre>
+						</div>
+						<p><b>Check afterwards.</b> Open every DOI. Models can still attach a real DOI to the wrong claim.</p>
+					</div>
+				</details>
+				<details class="prompt" id="synthesise-papers">
+					<summary><h4>Synthesise a set of papers</h4></summary>
+					<div class="prompt-body">
+						<p><b>When.</b> When you have already chosen the papers. Attach the PDFs, or a table of references and findings.</p>
+						<div class="prompt-fields">
+							<div>
+								<label for="synthesise-papers-1">Question</label>
+								<input id="synthesise-papers-1" type="text" data-field="question" placeholder="Do ocean currents limit range shifts of marine forests?" autocomplete="off">
+							</div>
+							<div>
+								<label for="synthesise-papers-2">Length</label>
+								<input id="synthesise-papers-2" type="text" data-field="length" placeholder="500 words" autocomplete="off">
+							</div>
+						</div>
+						<div class="prompt-box">
+							<button type="button" class="button button-xs button-yellow" data-prompt-copy aria-live="polite">Copy prompt</button>
+							<pre>The attached papers are the evidence for a literature review. The question is: [question]
+
+Write a synthesis of about [length], organised by ideas and not paper by paper. Cover what is well established, where the studies disagree and why (methods, regions, scales), and which gap remains open. Include the strongest evidence against our expectations.
+
+Use only the attached papers. After each claim, cite the paper and the page or section that supports it. Keep each finding within the limits of its study: a result for one species or region is not a general rule. If the papers do not answer part of the question, say so.
+
+Finish with a list of the claims you are least sure about, so I can check those first.</pre>
+						</div>
+						<p><b>Check afterwards.</b> Compare three or four statements with the original papers. If one is wrong, check them all.</p>
+					</div>
+				</details>
+				<details class="prompt" id="check-citations">
+					<summary><h4>Check that citations support the text</h4></summary>
+					<div class="prompt-body">
+						<p><b>When.</b> Before you submit. Use a new conversation, with the draft and the cited papers attached.</p>
+						<div class="prompt-box">
+							<button type="button" class="button button-xs button-yellow" data-prompt-copy aria-live="polite">Copy prompt</button>
+							<pre>Attached are a draft and the papers it cites. Check whether each cited paper supports the sentence that cites it.
+
+For every citation, give me the sentence, the passage of the paper that is closest to it, quoted with its page, and one verdict: supported, partly supported, not supported, or cannot check because the paper is missing.
+
+Look with special care for numbers that differ, findings credited to the wrong paper, results stretched beyond the species, region or scenario studied, and reviews cited as if they were the original source.
+
+Show the problems first, from most to least serious. Report them only, and do not rewrite the text.</pre>
+						</div>
+						<p><b>Check afterwards.</b> Read the passages it quotes. The decision is yours.</p>
+					</div>
+				</details>
+			</div>
+		</section>
+		<section class="prompt-group">
+			<div class="prompt-group-head">
+				<h3>Plan a project</h3>
+				<p>The model is a good partner for questions and options. Give it the real call, the real budget and the real team.</p>
+			</div>
+			<div>
+				<details class="prompt" id="proposal-outline">
+					<summary><h4>Outline a proposal from the call</h4></summary>
+					<div class="prompt-body">
+						<p><b>When.</b> Before you write. Attach the call text, the evaluation criteria and one page with your idea.</p>
+						<div class="prompt-box">
+							<button type="button" class="button button-xs button-yellow" data-prompt-copy aria-live="polite">Copy prompt</button>
+							<pre>Attached are the text of a funding call, its evaluation criteria, and a page about my project idea.
+
+First, list what the call requires: sections, limits, eligibility and the weight of each criterion. Quote the source of each one. If two documents disagree, show me both.
+
+Then propose an outline. For each section, give its length, the single message the evaluator should remember, the evidence it needs, and the criterion it answers. Give more space to what weighs more in the evaluation.
+
+End with two short lists: where my idea fits the call poorly, and what information you still need from me. Do not fill gaps with invented details.</pre>
+						</div>
+						<p><b>Check afterwards.</b> Confirm limits and mandatory sections in the original call.</p>
+					</div>
+				</details>
+				<details class="prompt" id="problem-statement">
+					<summary><h4>Write the problem statement</h4></summary>
+					<div class="prompt-body">
+						<p><b>When.</b> When you have the evidence but not yet the story.</p>
+						<div class="prompt-fields">
+							<div>
+								<label for="problem-statement-1">Length</label>
+								<input id="problem-statement-1" type="text" data-field="length" placeholder="300 words" autocomplete="off">
+							</div>
+							<div>
+								<label for="problem-statement-2">Reader</label>
+								<input id="problem-statement-2" type="text" data-field="reader" placeholder="a panel of ecologists, few of them marine" autocomplete="off">
+							</div>
+						</div>
+						<div class="prompt-box">
+							<button type="button" class="button button-xs button-yellow" data-prompt-copy aria-live="polite">Copy prompt</button>
+							<pre>Write the problem statement of a grant proposal, in about [length]. The reader is [reader].
+
+Attached are my notes on the problem, the evidence, the priorities of the funder, and our previous work.
+
+Move from what is happening, to why it matters now, to what is not known, to what that gap prevents. The reader should finish convinced that this gap must be closed, and see the direction of the solution without its details.
+
+Use only the evidence in my notes and keep its numbers exact. Where the argument needs evidence I did not provide, write [EVIDENCE NEEDED: what is missing] in the text. Connect to the priorities of the funder through the content, not by repeating their words.
+
+Give me two versions that open in different ways, and tell me in one sentence what each one gains and loses.</pre>
+						</div>
+						<p><b>Check afterwards.</b> Every number must be in the evidence you provided.</p>
+					</div>
+				</details>
+				<details class="prompt" id="methodology">
+					<summary><h4>Design and test a methodology</h4></summary>
+					<div class="prompt-body">
+						<p><b>When.</b> Early, when the plan can still change.</p>
+						<div class="prompt-fields">
+							<div>
+								<label for="methodology-1">Goal</label>
+								<input id="methodology-1" type="text" data-field="goal" placeholder="map climate refugia for European seagrasses" autocomplete="off">
+							</div>
+							<div>
+								<label for="methodology-2">Resources</label>
+								<input id="methodology-2" type="text" data-field="resources" placeholder="3 years, 250,000 euros, one postdoc and one PhD student" autocomplete="off">
+							</div>
+						</div>
+						<div class="prompt-box">
+							<button type="button" class="button button-xs button-yellow" data-prompt-copy aria-live="polite">Copy prompt</button>
+							<pre>Help me design the methodology of a research project. The goal is: [goal]. We have: [resources].
+
+Attached are the problem statement and notes about our data, tools and experience.
+
+Before you design anything, ask me the questions whose answers would change the design, at most five, and wait for my reply.
+
+Then compare two or three realistic approaches, including the simplest one that could answer the question, and recommend one. For the approach you recommend, describe the phases, with their tasks, person responsible, duration, data and result. For each phase, say what is most likely to go wrong, how we would notice early, and what we would do instead.
+
+Check that every objective has a method that answers it, that every method serves an objective, and that the total work fits our time and people. If it does not fit, say what you would cut.</pre>
+						</div>
+						<p><b>Check afterwards.</b> Ask someone who has done the work whether the times and costs are realistic.</p>
+					</div>
+				</details>
+				<details class="prompt" id="stakeholders">
+					<summary><h4>Identify who should be involved</h4></summary>
+					<div class="prompt-body">
+						<p><b>When.</b> Before the partnership is closed.</p>
+						<div class="prompt-fields">
+							<div>
+								<label for="stakeholders-1">Project</label>
+								<input id="stakeholders-1" type="text" data-field="project" placeholder="a network of seagrass reserves in West Africa" autocomplete="off">
+							</div>
+						</div>
+						<div class="prompt-box">
+							<button type="button" class="button button-xs button-yellow" data-prompt-copy aria-live="polite">Copy prompt</button>
+							<pre>Help me identify who should be involved in this project: [project]. A summary and the current team are attached.
+
+Think about who will use the results, who holds the data or permits, who is affected by the decisions, who could block the project, and which skills the team lacks.
+
+Return a table, ordered by how much the project depends on each one, with: the group or role, what they gain, what we need from them, when to contact them, and how to involve them (inform, consult, or decide with us).
+
+Suggest roles and types of organisation. Name a specific organisation only if you have found its page, and include the link. Mark those that must agree before we submit.</pre>
+						</div>
+						<p><b>Check afterwards.</b> The model does not know your relationships. Remove, add and correct.</p>
+					</div>
+				</details>
+			</div>
+		</section>
+		<section class="prompt-group">
+			<div class="prompt-group-head">
+				<h3>Write</h3>
+				<p>Give the model your facts and your voice. Without them, it writes like everyone else.</p>
+			</div>
+			<div>
+				<details class="prompt" id="draft-paper">
+					<summary><h4>Draft a paper, one section at a time</h4></summary>
+					<div class="prompt-body">
+						<p><b>When.</b> When the results are final. Attach the results tables, a table of references with the finding of each one, and a paper with the structure you like.</p>
+						<div class="prompt-fields">
+							<div>
+								<label for="draft-paper-1">Paper topic</label>
+								<input id="draft-paper-1" type="text" data-field="paper topic" placeholder="climate-driven redistribution of cold-water corals" autocomplete="off">
+							</div>
+							<div>
+								<label for="draft-paper-2">Journal</label>
+								<input id="draft-paper-2" type="text" data-field="journal" placeholder="Global Change Biology" autocomplete="off">
+							</div>
+						</div>
+						<div class="prompt-box">
+							<button type="button" class="button button-xs button-yellow" data-prompt-copy aria-live="polite">Copy prompt</button>
+							<pre>We are writing a paper together on [paper topic], for [journal]. Attached are the results tables, a table of references with the finding of each one, and a published paper as a model of structure.
+
+We will work on one section at a time, in the order I choose, in a single document that you keep up to date. For each section, first tell me in three or four lines what it will argue and which results and references it will use. Write it after I agree. When I ask for a change, edit only that part.
+
+Take numbers only from the results tables, exactly as they are. Take citations only from the reference table, and keep each finding with its own paper. If a sentence needs a result or a reference that is not there, write [MISSING: what is needed] and continue. If my instructions disagree with the tables, tell me.
+
+Start now by listing the sections you suggest and anything in the files that looks inconsistent or incomplete. Do not write the text yet.</pre>
+						</div>
+						<p><b>Check afterwards.</b> Compare every number with your tables, and every citation with its source.</p>
+					</div>
+				</details>
+				<details class="prompt" id="writing-style">
+					<summary><h4>Teach the model your writing style</h4></summary>
+					<div class="prompt-body">
+						<p><b>When.</b> Once. Save the result and attach it whenever you ask for text.</p>
+						<div class="prompt-box">
+							<button type="button" class="button button-xs button-yellow" data-prompt-copy aria-live="polite">Copy prompt</button>
+							<pre>Attached are several texts that I wrote. Describe my writing style in a guide that another writer could follow without seeing them.
+
+Cover tone, sentence length and rhythm, how paragraphs open and close, how I present numbers, how I express uncertainty, the words I prefer, and the words I never use. Illustrate each point with a short example from my texts. Describe what I do, not what good writing should be, and ignore habits that appear only once.
+
+Point out the habits that make my texts harder to read, and leave them out of the guide.
+
+Keep the guide under one page. Then test it: rewrite the paragraph below with the guide, keeping every fact, number and citation unchanged, and list any place where you had to choose between my style and clarity.
+
+&lt;paragraph&gt;
+[paste a paragraph that is not in your style]
+&lt;/paragraph&gt;</pre>
+						</div>
+						<p><b>Check afterwards.</b> Is it how you write, or how you would like to write? Edit it.</p>
+					</div>
+				</details>
+				<details class="prompt" id="abstract">
+					<summary><h4>Refine an abstract</h4></summary>
+					<div class="prompt-body">
+						<p><b>When.</b> When the text is finished. An abstract written earlier describes another project.</p>
+						<div class="prompt-fields">
+							<div>
+								<label for="abstract-1">Limit</label>
+								<input id="abstract-1" type="text" data-field="limit" placeholder="250 words" autocomplete="off">
+							</div>
+							<div>
+								<label for="abstract-2">Reader</label>
+								<input id="abstract-2" type="text" data-field="reader" placeholder="evaluators from several fields" autocomplete="off">
+							</div>
+						</div>
+						<div class="prompt-box">
+							<button type="button" class="button button-xs button-yellow" data-prompt-copy aria-live="polite">Copy prompt</button>
+							<pre>Improve the abstract below. The limit is [limit], and the reader is [reader]. The full document is attached, and so are the priorities of the funder or the scope of the journal.
+
+The reader should understand, in this order: the problem, what is missing, what we do and why it is new, what we find or will deliver, and what changes because of it. Start with the problem itself, not with a general statement about its importance.
+
+Everything in the abstract must be in the full document, with the same strength. Do not add claims, and do not make them bolder than the evidence.
+
+Give me the new abstract and its length, counted with a tool if you have one. Then list what you removed and any sentence where the document itself is unclear.
+
+&lt;abstract&gt;
+[paste your abstract]
+&lt;/abstract&gt;</pre>
+						</div>
+						<p><b>Check afterwards.</b> Read it to someone outside the project and ask what it is about.</p>
+					</div>
+				</details>
+				<details class="prompt" id="plain-language">
+					<summary><h4>Make technical text clear</h4></summary>
+					<div class="prompt-body">
+						<p><b>When.</b> For evaluators, managers or readers from other fields.</p>
+						<div class="prompt-fields">
+							<div>
+								<label for="plain-language-1">Reader</label>
+								<input id="plain-language-1" type="text" data-field="reader" placeholder="a marine manager with no training in modelling" autocomplete="off">
+							</div>
+							<div>
+								<label for="plain-language-2">Terms to keep</label>
+								<input id="plain-language-2" type="text" data-field="terms to keep" placeholder="stepping-stone connectivity, SSP3-7.0" autocomplete="off">
+							</div>
+						</div>
+						<div class="prompt-box">
+							<button type="button" class="button button-xs button-yellow" data-prompt-copy aria-live="polite">Copy prompt</button>
+							<pre>Rewrite the text below so that [reader] understands it in one reading. Keep these terms, and explain each one the first time: [terms to keep].
+
+Prefer common words and shorter sentences, and say who does what. Use an example or a comparison only where it explains more than it adds. Keep all numbers, conditions and uncertainty: the text should become simpler, not more certain. A specialist should still find it correct.
+
+After the text, list every place where simplifying changed or lost some meaning, so I can decide.
+
+&lt;text&gt;
+[paste your text]
+&lt;/text&gt;</pre>
+						</div>
+						<p><b>Check afterwards.</b> Make sure that a simpler sentence is still a correct one.</p>
+					</div>
+				</details>
+				<details class="prompt" id="shorten">
+					<summary><h4>Shorten without losing content</h4></summary>
+					<div class="prompt-body">
+						<p><b>When.</b> When a section is over the limit.</p>
+						<div class="prompt-fields">
+							<div>
+								<label for="shorten-1">Limit</label>
+								<input id="shorten-1" type="text" data-field="limit" placeholder="3,000 characters with spaces" autocomplete="off">
+							</div>
+						</div>
+						<div class="prompt-box">
+							<button type="button" class="button button-xs button-yellow" data-prompt-copy aria-live="polite">Copy prompt</button>
+							<pre>Shorten the text below to at most [limit].
+
+Cut in this order: repetition, words that announce instead of saying, details the reader does not need to follow the argument, and only then examples. Keep every number, citation and commitment, and keep my voice. Do not replace precise terms with vague ones.
+
+Count the length with a tool if you have one, and correct the text until it fits. If you cannot count exactly, say so and aim for 5% below the limit.
+
+Return the shorter text, its length, and a list of anything with real content that you had to remove.
+
+&lt;text&gt;
+[paste your text]
+&lt;/text&gt;</pre>
+						</div>
+						<p><b>Check afterwards.</b> Count again in the official form. Forms and models count in different ways.</p>
+					</div>
+				</details>
+			</div>
+		</section>
+		<section class="prompt-group">
+			<div class="prompt-group-head">
+				<h3>Review</h3>
+				<p>Use a new conversation for each review. A model is kinder to a text it helped to write.</p>
+			</div>
+			<div>
+				<details class="prompt" id="red-team">
+					<summary><h4>Get a tough review before the real one</h4></summary>
+					<div class="prompt-body">
+						<p><b>When.</b> With a complete draft, and time to act on the answer. Attach the draft and the evaluation criteria.</p>
+						<div class="prompt-fields">
+							<div>
+								<label for="red-team-1">Programme</label>
+								<input id="red-team-1" type="text" data-field="programme" placeholder="the FCT call for R&amp;D projects" autocomplete="off">
+							</div>
+							<div>
+								<label for="red-team-2">Expertise</label>
+								<input id="red-team-2" type="text" data-field="expertise" placeholder="marine conservation and spatial planning" autocomplete="off">
+							</div>
+							<div>
+								<label for="red-team-3">Outside expertise</label>
+								<input id="red-team-3" type="text" data-field="outside expertise" placeholder="modelling, macroecology and genetics" autocomplete="off">
+							</div>
+						</div>
+						<div class="prompt-box">
+							<button type="button" class="button button-xs button-yellow" data-prompt-copy aria-live="polite">Copy prompt</button>
+							<pre>Review the attached proposal as a demanding member of the panel of [programme]. The evaluation criteria are attached. You know [expertise] well, but you are not a specialist in [outside expertise], and you have many other proposals to read.
+
+First, read it once and write what you understood: the question, what is new, and what will be delivered. Say where you got lost.
+
+Then give the weaknesses that would cost the most points, from most to least serious. For each one, quote the passage, name the criterion it affects, explain the doubt it creates, and propose replacement text or the information that is missing. Include terms that are not explained, claims without support, tasks that do not fit the time or the team, and risks without an alternative.
+
+Give each criterion a score with a one-sentence reason. Say what is truly strong, so I do not lose it in the revision. If a part is good, say so and move on: do not invent problems to fill the list.
+
+Finish with the three changes that would improve the score the most.</pre>
+						</div>
+						<p><b>Check afterwards.</b> Some criticisms will be wrong. If a careful reader could make the same mistake, the text still needs work.</p>
+					</div>
+				</details>
+				<details class="prompt" id="cohesion">
+					<summary><h4>Check that all the parts agree</h4></summary>
+					<div class="prompt-body">
+						<p><b>When.</b> After several people have edited the text, or after a large cut.</p>
+						<div class="prompt-box">
+							<button type="button" class="button button-xs button-yellow" data-prompt-copy aria-live="polite">Copy prompt</button>
+							<pre>Read the attached document from start to end and check that its parts agree with each other.
+
+First, make a table that follows each objective through the document: the problem it answers, the method, the result, and the impact. Mark every empty cell.
+
+Then list the contradictions in numbers, dates, names, sample sizes and terms, quoting both passages and their sections. Include promises that are never picked up again, and ideas that appear without introduction.
+
+Finally, show what is repeated, and where it should stay.
+
+Order each list by importance. Suggest a specific correction for each point, but do not rewrite the document.</pre>
+						</div>
+						<p><b>Check afterwards.</b> Correct the sections in order, and run the check again.</p>
+					</div>
+				</details>
+			</div>
+		</section>
+	</div>
+
+	<div class="container section-gap">
+		<div class="feature-panel bg-light-purple llm-rules">
+			<div>
+				<h2>What stays with you</h2>
+				<ul class="arrow-list">
+					<li><b>Responsibility.</b> You sign the text, so you answer for every number, citation and claim.</li>
+					<li><b>Confidentiality.</b> Never upload manuscripts or proposals that you are reviewing for others. For your own unpublished data, check how the service stores and uses it, and the rules of your institution.</li>
+					<li><b>Transparency.</b> Journals and funders have their own rules on the use of AI, and they change. Read them before you submit, and declare the use when they ask.</li>
+					<li><b>The question.</b> A model can give you ten ideas. Knowing which one is worth three years of work is still your job.</li>
+				</ul>
+				<div class="button-row"><a class="button button-sm button-yellow" href="/code/">See our R and Python code</a></div>
+			</div>
+		</div>
+	</div>
+
+</div>
+
+<script>
+	(function () {
+		document.querySelectorAll('.prompt').forEach(function (box) {
+			var pre = box.querySelector('pre'), original = pre.textContent, fields = box.querySelectorAll('[data-field]'), copy = box.querySelector('[data-prompt-copy]');
+			// Show the prompt with the blanks marked and the answers in place
+			function draw() {
+				var values = {};
+				fields.forEach(function (f) { values[f.dataset.field] = f.value.trim(); });
+				pre.textContent = '';
+				original.split(/(\[[^\]]+\])/).forEach(function (part) {
+					var name = part.slice(1, -1), blank = part.charAt(0) === '[';
+					if (!blank) { pre.appendChild(document.createTextNode(part)); return; }
+					var mark = document.createElement('mark');
+					mark.textContent = values[name] || part;
+					if (values[name]) mark.className = 'filled';
+					else if (/^(EVIDENCE|MISSING)/.test(name)) { pre.appendChild(document.createTextNode(part)); return; }
+					pre.appendChild(mark);
+				});
+			}
+			fields.forEach(function (f) { f.addEventListener('input', draw); });
+			draw();
+			copy.addEventListener('click', function () {
+				var say = function (t) { copy.textContent = t; setTimeout(function () { copy.textContent = 'Copy prompt'; }, 1800); };
+				if (!navigator.clipboard) return say('Copy not available');
+				navigator.clipboard.writeText(pre.textContent).then(function () { say('Copied'); }, function () { say('Copy failed'); });
+			});
+		});
+		// A link such as /llm-research/#red-team opens that prompt
+		function openLinked() {
+			var target = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+			if (target && target.tagName === 'DETAILS') { target.open = true; target.scrollIntoView(); }
+		}
+		window.addEventListener('hashchange', openLinked);
+		openLinked();
+	})();
+</script>
+
+</main>
+
+	<!-- Footer -->
+	<footer class="site-footer">
+		<div class="container">
+			<hr class="site-divider">
+			<div class="site-footer-grid">
+				<div class="site-footer-brand">
+					<h2>biodiversityDS<span class="brand-dot">.</span></h2>
+					<p>Centre of Marine Sciences<br>Faro, Portugal</p>
+				</div>
+				<nav aria-labelledby="ft-team">
+					<h2 id="ft-team">Team</h2>
+					<ul>
+						<li><a href="/about/">About</a></li>
+						<li><a href="/services/">Services</a></li>
+						<li><a href="/our-team/">Who we are</a></li>
+						<li><a href="/our-team/#opportunities">Opportunities</a></li>
+					</ul>
+				</nav>
+				<nav aria-labelledby="ft-outreach">
+					<h2 id="ft-outreach">Outreach</h2>
+					<ul>
+						<li><a href="/publications/">Publications</a></li>
+						<li><a href="/podcast/">Podcast</a></li>
+						<li><a href="/code/">R and Python code</a></li>
+						<li><a href="/llm-research/">LLMs for research</a></li>
+						<li><a href="/bio-oracle-climate-layers-ecological-distribution-modelling/">Climate data</a></li>
+						<li><a href="/biodiversity-data/">Biodiversity data</a></li>
+					</ul>
+				</nav>
+				<nav aria-labelledby="ft-connect">
+					<h2 id="ft-connect">Connect with us</h2>
+					<ul>
+						<li><a href="/contact/">Send a message</a></li>
+						<li><a href="https://bsky.app/profile/biodiversityds.bsky.social" target="_blank" rel="noopener">Follow on Bluesky</a></li>
+						<li><a href="https://x.com/jorgemfassis" target="_blank" rel="noopener">Follow on X</a></li>
+					</ul>
+				</nav>
+			</div>
+			<p class="site-footer-legal">&copy; 2026 Biodiversity Data Science</p>
+		</div>
+	</footer>
+
+</div><!-- end .wrapper -->
+
+<div class="scrolltotop">
+	<a class="button-circle button-circle-md button-circle-dark" href="#top" aria-label="Back to top"><i class="fa fa-angle-up" aria-hidden="true"></i></a>
+</div>
+
+<script src="/assets/js/site.js?v=1797969276"></script>
+
+	<!-- Google Analytics -->
+	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-4HVK8ZJMY6"></script>
+	<script>
+	  window.dataLayer = window.dataLayer || [];
+	  function gtag(){dataLayer.push(arguments);}
+	  gtag('js', new Date());
+
+	  gtag('config', 'G-4HVK8ZJMY6');
+	</script>
+	<!-- End Google Analytics -->
+
+</body>
+</html>
+
