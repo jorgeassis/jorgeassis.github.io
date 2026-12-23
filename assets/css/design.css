@@ -291,3 +291,31 @@ html { scroll-padding-top: 105px; }
 
 @media (max-width: 575.98px) { .stripes figcaption { flex-wrap: wrap; } .stripes figcaption span { order: 3; flex: 1 1 100%; text-align: left; } }
 @media print { .map-panel, .waves { display: none; } }
+
+/* White paper: lists and summary table */
+.prose ul { padding-left: 24px; line-height: 1.75; list-style: disc; }
+.prose ul li { margin-bottom: 12px; }
+.table-scroll { overflow-x: auto; margin: 8px 0 24px; }
+.table-scroll table { width: 100%; border-collapse: collapse; font-size: 0.9375em; line-height: 1.5; }
+.table-scroll th, .table-scroll td { padding: 12px 16px 12px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.table-scroll tbody th { font-weight: 400; }
+.table-scroll td { font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (max-width: 575.98px) {
+  .table-scroll table { font-size: 0.8125em; }
+  .table-scroll th, .table-scroll td { padding-right: 8px; }
+  .table-scroll td { white-space: normal; }
+}
+
+/* ---------- Publications: browse by topic ---------- */
+.topic-browse h2 { margin: clamp(48px, 6vw, 80px) 0 28px; }
+.topic-browse .chips { justify-content: flex-start; }
+.topic-tiles { gap: 18px; grid-template-rows: 170px 70px 20px 150px; }
+.topic-tiles .tag-tile { border-radius: var(--radius); padding: 20px 22px; justify-content: flex-start; }
+.topic-tiles .tag-tile span { font-family: var(--font-display); font-size: 1.5rem; text-align: left; letter-spacing: -0.02em; }
+.topic-tiles .bg-yellow { background-color: var(--yellow) !important; }
+.topic-tiles .bg-purple { background-color: var(--purple) !important; }
+@media (max-width: 767.98px) {
+  .topic-tiles { gap: 12px; grid-template-rows: 200px 120px 90px 120px 120px; }
+  .topic-tiles .tag-tile { padding: 14px 16px; }
+  .topic-tiles .tag-tile span { font-size: 1.2rem; }
+}
