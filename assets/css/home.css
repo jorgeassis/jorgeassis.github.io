@@ -14,6 +14,12 @@
 .hero h1 { color: #fff; font-size: clamp(2.9rem, 8vw, 6.6rem); line-height: 0.98; letter-spacing: -0.045em; max-width: 10.5em; margin: 0; }
 .hero-lead { font-size: clamp(1.1rem, 1.7vw, 1.4rem); line-height: 1.5; color: rgba(255, 255, 255, 0.86); max-width: 620px; margin-top: 28px; }
 .hero .button-row { margin-top: 34px; }
+.hero .button-row { align-items: center; }
+.hero-social { display: flex; gap: 12px; list-style: none; margin: 0; padding: 0; }
+.hero-social li { margin: 0; padding: 0; }
+.hero-social a { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, 0.35); background: rgba(255, 255, 255, 0.1); color: #fff; transition: background 0.18s, color 0.18s; }
+.hero-social a:hover, .hero-social a:focus-visible { background: #fff; color: var(--ink); }
+.hero-social svg { width: 19px; height: 19px; fill: currentColor; }
 .hero-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 40px; font-size: 0.95rem; color: rgba(255, 255, 255, 0.78); }
 .hero-foot p { font-size: inherit; margin: 0; }
 .hero-foot a { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
