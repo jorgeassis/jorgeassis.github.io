@@ -139,6 +139,7 @@ article .section-title:first-child { font-size: clamp(2.1rem, 4.4vw, 3.6rem); li
 .pub-item { border-top: 1px solid var(--line); }
 .contact-form { margin: 0; max-width: 640px; }
 .episode iframe { border: 0; border-radius: var(--radius); }
+.episode + .episode { border-top: 1px solid var(--line); padding-top: 40px; }
 
 /* ---------- Footer ---------- */
 .site-footer { background: var(--ink); color: rgba(255, 255, 255, 0.74); padding: clamp(50px, 7vw, 90px) 0 40px; }
